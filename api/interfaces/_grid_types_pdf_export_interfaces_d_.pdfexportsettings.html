@@ -2375,7 +2375,7 @@ img {
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
 			<a href="_grid_types_pdf_export_interfaces_d_.pdfcellimage.html" class="tsd-kind-icon">Pdf<wbr>Cell<wbr>Image</a>
 		</li>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
 			<a href="_grid_types_pdf_export_interfaces_d_.pdfcellstyle.html" class="tsd-kind-icon">Pdf<wbr>Cell<wbr>Style</a>
 		</li>
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
@@ -2387,7 +2387,7 @@ img {
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter">
 			<a href="_grid_types_pdf_export_interfaces_d_.pdfexportbeforeevent.html" class="tsd-kind-icon">Pdf<wbr>Export<wbr>Before<wbr>Event</a>
 		</li>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
 			<a href="_grid_types_pdf_export_interfaces_d_.pdfexportcustomrange.html" class="tsd-kind-icon">Pdf<wbr>Export<wbr>Custom<wbr>Range</a>
 		</li>
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
@@ -2523,6 +2523,9 @@ img {
 const { pdfExport } = useGridPdfExport(options);
 await pdfExport(config);</code></pre>
 					</dd>
+					<dt>template</dt>
+					<dd><p>T - The type of the row data being exported.</p>
+					</dd>
 				</dl>
 			</div>
 		</section>
@@ -2576,7 +2579,7 @@ await pdfExport(config);</code></pre>
 				<div class="tsd-signature tsd-kind-icon">columns<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Partial</span><span class="tsd-signature-symbol">&lt;</span><a href="_grid_types_column_interfaces_d_.columnprops.html" class="tsd-signature-type">ColumnProps</a><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">[]</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:960</li>
+						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:967</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2627,7 +2630,7 @@ const config: PdfExportSettings = {
 				<div class="tsd-signature tsd-kind-icon">custom<wbr>Range<span class="tsd-signature-symbol">:</span> <a href="_grid_types_pdf_export_interfaces_d_.pdfexportcustomrange.html" class="tsd-signature-type">PdfExportCustomRange</a></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:717</li>
+						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:714</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2648,7 +2651,7 @@ const config: PdfExportSettings = {
 				<div class="tsd-signature tsd-kind-icon">file<wbr>Name<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:743</li>
+						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:742</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2669,7 +2672,7 @@ const config: PdfExportSettings = {
 				<div class="tsd-signature tsd-kind-icon">footer<span class="tsd-signature-symbol">:</span> <a href="_grid_types_pdf_export_interfaces_d_.pdffooter.html" class="tsd-signature-type">PdfFooter</a></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:805</li>
+						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:806</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2753,7 +2756,7 @@ const config: PdfExportSettings = {
 				<div class="tsd-signature tsd-kind-icon">is<wbr>Blob<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:866</li>
+						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:872</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2785,7 +2788,7 @@ if (result.promise) {
 				<div class="tsd-signature tsd-kind-icon">max<wbr>Rows<wbr>Warning<wbr>Threshold<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:735</li>
+						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:733</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2814,7 +2817,7 @@ if (result.promise) {
 				<div class="tsd-signature tsd-kind-icon">on<wbr>After<wbr>Pdf<wbr>Export<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>event<span class="tsd-signature-symbol">: </span><a href="_grid_types_pdf_export_interfaces_d_.pdfexportafterevent.html" class="tsd-signature-type">PdfExportAfterEvent</a><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:846</li>
+						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:851</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2856,7 +2859,7 @@ if (result.promise) {
 				<div class="tsd-signature tsd-kind-icon">on<wbr>Before<wbr>Pdf<wbr>Export<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>event<span class="tsd-signature-symbol">: </span><a href="_grid_types_pdf_export_interfaces_d_.pdfexportbeforeevent.html" class="tsd-signature-type">PdfExportBeforeEvent</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:838</li>
+						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:842</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2899,7 +2902,7 @@ if (result.promise) {
 				<div class="tsd-signature tsd-kind-icon">on<wbr>Pdf<wbr>Cell<wbr>Customize<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>event<span class="tsd-signature-symbol">: </span><a href="_grid_types_pdf_export_interfaces_d_.pdfcellcustomizeargs.html" class="tsd-signature-type">PdfCellCustomizeArgs</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:918</li>
+						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:924</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2986,7 +2989,7 @@ const config: PdfExportSettings = {
 				<div class="tsd-signature tsd-kind-icon">page<wbr>Orientation<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">"Portrait"</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">"Landscape"</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:813</li>
+						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:815</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -3007,7 +3010,7 @@ const config: PdfExportSettings = {
 				<div class="tsd-signature tsd-kind-icon">page<wbr>Size<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:821</li>
+						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:824</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -3028,7 +3031,7 @@ const config: PdfExportSettings = {
 				<div class="tsd-signature tsd-kind-icon">range<span class="tsd-signature-symbol">:</span> <a href="../modules/_grid_types_pdf_export_interfaces_d_.html#pdfexportrange" class="tsd-signature-type">PdfExportRange</a></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:709</li>
+						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:706</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -3055,7 +3058,7 @@ const config: PdfExportSettings = {
 				<div class="tsd-signature tsd-kind-icon">theme<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:829</li>
+						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:833</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">

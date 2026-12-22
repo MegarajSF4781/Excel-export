@@ -2363,10 +2363,10 @@ img {
 </header>
 <nav class="tsd-navigation secondary">
 	<ul>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
 			<a href="_grid_types_search_interfaces_d_.datecolumnmetadata.html" class="tsd-kind-icon">Date<wbr>Column<wbr>Metadata</a>
 		</li>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
 			<a href="_grid_types_search_interfaces_d_.datesearchmetadata.html" class="tsd-kind-icon">Date<wbr>Search<wbr>Metadata</a>
 		</li>
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
@@ -2419,10 +2419,6 @@ img {
 	<div class="content-wrap">
 		<section class="tsd-panel tsd-comment">
 			<div class="tsd-comment tsd-typography">
-				<div class="lead">
-					<p>Return value of the immediate-search hook.
-					Exposes toolbar input handlers and pending-search state to Grid internals.</p>
-				</div>
 			</div>
 		</section>
 		<section class="tsd-panel tsd-hierarchy">
@@ -2461,18 +2457,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">clear<wbr>Search<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/search.interfaces.d.ts:70</li>
+						<li>Defined in src/grid/types/search.interfaces.d.ts:29</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Clears the search and cancels its pending submission.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>returns</dt>
-						<dd></dd>
-					</dl>
-				</div>
 				<div class="tsd-type-declaration">
 					<h4>Type declaration</h4>
 					<ul class="tsd-parameters">
@@ -2495,18 +2482,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">get<wbr>Pending<wbr>Value<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">string</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/search.interfaces.d.ts:89</li>
+						<li>Defined in src/grid/types/search.interfaces.d.ts:32</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Returns the input value scheduled for submission.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>returns</dt>
-						<dd></dd>
-					</dl>
-				</div>
 				<div class="tsd-type-declaration">
 					<h4>Type declaration</h4>
 					<ul class="tsd-parameters">
@@ -2529,18 +2507,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">handle<wbr>Escape<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/search.interfaces.d.ts:64</li>
+						<li>Defined in src/grid/types/search.interfaces.d.ts:28</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Cancels pending input and clears the search.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>returns</dt>
-						<dd></dd>
-					</dl>
-				</div>
 				<div class="tsd-type-declaration">
 					<h4>Type declaration</h4>
 					<ul class="tsd-parameters">
@@ -2563,21 +2532,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">handle<wbr>Explicit<wbr>Submit<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>value<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/search.interfaces.d.ts:58</li>
+						<li>Defined in src/grid/types/search.interfaces.d.ts:27</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Submits the current toolbar input immediately.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>param</dt>
-						<dd><p>Search value to submit.</p>
-						</dd>
-						<dt>returns</dt>
-						<dd></dd>
-					</dl>
-				</div>
 				<div class="tsd-type-declaration">
 					<h4>Type declaration</h4>
 					<ul class="tsd-parameters">
@@ -2606,21 +2563,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">handle<wbr>Input<wbr>Change<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>value<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/search.interfaces.d.ts:51</li>
+						<li>Defined in src/grid/types/search.interfaces.d.ts:26</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Updates the pending search when toolbar input changes.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>param</dt>
-						<dd><p>Current toolbar input.</p>
-						</dd>
-						<dt>returns</dt>
-						<dd></dd>
-					</dl>
-				</div>
 				<div class="tsd-type-declaration">
 					<h4>Type declaration</h4>
 					<ul class="tsd-parameters">
@@ -2649,14 +2594,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">is<wbr>Immediate<wbr>Mode<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/search.interfaces.d.ts:93</li>
+						<li>Defined in src/grid/types/search.interfaces.d.ts:33</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Indicates whether immediate submission mode is enabled.</p>
-					</div>
-				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
 				<a name="ispending" class="tsd-anchor"></a>
@@ -2664,18 +2604,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">is<wbr>Pending<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/search.interfaces.d.ts:83</li>
+						<li>Defined in src/grid/types/search.interfaces.d.ts:31</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Indicates whether a debounced search is pending.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>returns</dt>
-						<dd></dd>
-					</dl>
-				</div>
 				<div class="tsd-type-declaration">
 					<h4>Type declaration</h4>
 					<ul class="tsd-parameters">
@@ -2698,21 +2629,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">submit<wbr>Immediate<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>value<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/search.interfaces.d.ts:77</li>
+						<li>Defined in src/grid/types/search.interfaces.d.ts:30</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Cancels the pending timer and submits the value.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>param</dt>
-						<dd><p>Search value to submit.</p>
-						</dd>
-						<dt>returns</dt>
-						<dd></dd>
-					</dl>
-				</div>
 				<div class="tsd-type-declaration">
 					<h4>Type declaration</h4>
 					<ul class="tsd-parameters">

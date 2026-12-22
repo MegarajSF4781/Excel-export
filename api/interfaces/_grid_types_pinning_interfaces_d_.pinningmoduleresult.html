@@ -2366,10 +2366,10 @@ img {
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
 			<a href="_grid_types_pinning_interfaces_d_.pinningactioninfo.html" class="tsd-kind-icon">Pinning<wbr>Action<wbr>Info</a>
 		</li>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private">
 			<a href="_grid_types_pinning_interfaces_d_.pinningmoduleoptions.html" class="tsd-kind-icon">Pinning<wbr>Module<wbr>Options</a>
 		</li>
-		<li class="current tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter">
+		<li class="current tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private">
 			<a href="_grid_types_pinning_interfaces_d_.pinningmoduleresult.html" class="tsd-kind-icon">Pinning<wbr>Module<wbr>Result</a>
 			<ul>
 				<li class=" tsd-kind-property tsd-parent-kind-interface">
@@ -2416,12 +2416,6 @@ img {
 	<div class="content-wrap">
 		<section class="tsd-panel tsd-comment">
 			<div class="tsd-comment tsd-typography">
-				<div class="lead">
-					<p>Defines the row pinning module API.
-						Manages pinned row state and pinning operations for the grid.
-						Also exposes column pinning helpers used when the user pins/unpins a column
-					via context menu (<code>pinColumn(field, direction)</code> and <code>unpinColumn(field)</code>).</p>
-				</div>
 			</div>
 		</section>
 		<section class="tsd-panel tsd-type-parameters">
@@ -2538,27 +2532,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">pin<wbr>Column<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>field<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">string</span>, direction<span class="tsd-signature-symbol">: </span><a href="../enums/_grid_types_enum_d_.columnpindirection.html#left" class="tsd-signature-type">Left</a><span class="tsd-signature-symbol"> | </span><a href="../enums/_grid_types_enum_d_.columnpindirection.html#right" class="tsd-signature-type">Right</a><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pinning.interfaces.d.ts:133</li>
+						<li>Defined in src/grid/types/pinning.interfaces.d.ts:123</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Pins a column by <code>field</code> (matching <code>ColumnProps.field</code>) to the given side.
-							Updates <code>uiColumns.current</code> in place and bumps <code>setColumnChooserState</code> so
-							<code>prepareColumns</code> reruns for the new pin direction. The sticky offset maps
-						and pinned-cell CSS classes take effect on the next paint.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>param</dt>
-						<dd><p>Field name of the column to pin (e.g. <code>&#39;OrderID&#39;</code>).</p>
-						</dd>
-						<dt>param</dt>
-						<dd><p>Side to pin to (<code>Left</code> or <code>Right</code>).</p>
-						</dd>
-						<dt>returns</dt>
-						<dd></dd>
-					</dl>
-				</div>
 				<div class="tsd-type-declaration">
 					<h4>Type declaration</h4>
 					<ul class="tsd-parameters">
@@ -2600,7 +2576,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">pinning<wbr>Action<wbr>Info<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">RefObject</span><span class="tsd-signature-symbol">&lt;</span><a href="_grid_types_pinning_interfaces_d_.pinningactioninfo.html" class="tsd-signature-type">PinningActionInfo</a><span class="tsd-signature-symbol">&gt;</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pinning.interfaces.d.ts:143</li>
+						<li>Defined in src/grid/types/pinning.interfaces.d.ts:125</li>
 					</ul>
 				</aside>
 			</section>
@@ -2610,23 +2586,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">unpin<wbr>Column<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>field<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pinning.interfaces.d.ts:142</li>
+						<li>Defined in src/grid/types/pinning.interfaces.d.ts:124</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Unpins a column by <code>field</code>, collapsing its pin direction to <code>None</code>.
-							Bumps <code>setColumnChooserState</code> so <code>prepareColumns</code> reruns and the column
-						flows back into the main virtual order with sticky CSS offsets dropped.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>param</dt>
-						<dd><p>Field name of the column to unpin.</p>
-						</dd>
-						<dt>returns</dt>
-						<dd></dd>
-					</dl>
-				</div>
 				<div class="tsd-type-declaration">
 					<h4>Type declaration</h4>
 					<ul class="tsd-parameters">

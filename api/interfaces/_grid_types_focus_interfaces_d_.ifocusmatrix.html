@@ -2428,11 +2428,6 @@ img {
 	<div class="content-wrap">
 		<section class="tsd-panel tsd-comment">
 			<div class="tsd-comment tsd-typography">
-				<div class="lead">
-					<p>Represents the matrix object for managing focusable cells in the Data Grid.
-						Provides a grid-like structure to track and navigate focusable cells in content, header, or aggregate sections.
-					Used internally to facilitate keyboard navigation and cell focus operations.</p>
-				</div>
 			</div>
 		</section>
 		<section class="tsd-panel tsd-hierarchy">
@@ -2474,13 +2469,13 @@ img {
 				<div class="tsd-signature tsd-kind-icon">columns<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:35</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:29</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
 						<p>Indicates the total number of columns in the focus matrix.
-							Reflects the width of the grid’s focusable structure, corresponding to visible columns.
+							Reflects the width of the grid&#39;s focusable structure, corresponding to visible columns.
 						Used to define boundaries for navigation calculations.</p>
 					</div>
 					<dl class="tsd-comment-tags">
@@ -2496,13 +2491,13 @@ img {
 				<div class="tsd-signature tsd-kind-icon">current<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">[]</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:27</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:21</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
 						<p>Specifies the current position in the matrix as an array of [rowIndex, columnIndex].
-							Tracks the currently focused cell’s coordinates for navigation operations.
+							Tracks the currently focused cell&#39;s coordinates for navigation operations.
 						Updated dynamically as focus moves within the grid.</p>
 					</div>
 					<dl class="tsd-comment-tags">
@@ -2518,7 +2513,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">find<wbr>Cell<wbr>Index<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>checkCellIndex<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">[]</span>, next<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">[]</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:121</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:115</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2570,7 +2565,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">first<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>vector<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">[]</span>, index<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">number</span>, navigator<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">[]</span>, moveTo<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-type">boolean</span>, action<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">number</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:111</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:105</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2640,12 +2635,12 @@ img {
 				<div class="tsd-signature tsd-kind-icon">generate<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>rowsData<span class="tsd-signature-symbol">: </span><a href="_grid_types_interfaces_d_.irow.html" class="tsd-signature-type">IRow</a><span class="tsd-signature-symbol">&lt;</span><a href="_grid_types_column_interfaces_d_.columnprops.html" class="tsd-signature-type">ColumnProps</a><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">[]</span>, selector<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">Function</span>, isRowTemplate<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol">[]</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:89</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:83</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Generates a focus matrix from the grid’s row data.
+						<p>Generates a focus matrix from the grid&#39;s row data.
 							Creates a two-dimensional array of focusable states based on row data and a selector function.
 						Supports row templates for customized focus behavior in complex grid layouts.</p>
 					</div>
@@ -2698,7 +2693,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">get<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>rowIndex<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">number</span>, columnIndex<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">number</span>, navigator<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">[]</span>, action<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-type">string</span>, validator<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-type">Function</span>, active<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-type">Object</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">[]</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:68</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:62</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2774,12 +2769,12 @@ img {
 				<div class="tsd-signature tsd-kind-icon">in<wbr>Valid<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>value<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:98</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:92</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Checks whether a cell’s value in the matrix is invalid (0 or undefined).
+						<p>Checks whether a cell&#39;s value in the matrix is invalid (0 or undefined).
 							Determines if the cell at the given value is non-focusable, aiding navigation logic.
 						Used to skip non-focusable cells during focus traversal.</p>
 					</div>
@@ -2820,14 +2815,14 @@ img {
 				<div class="tsd-signature tsd-kind-icon">matrix<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol">[]</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:19</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:13</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
 						<p>Stores a two-dimensional array representing the focusable state of cells in the grid.
 							Each element indicates whether a cell at [rowIndex, columnIndex] is focusable (e.g., 1 for focusable, 0 for not).
-						Used to map the grid’s structure for navigation and focus management.</p>
+						Used to map the grid&#39;s structure for navigation and focus management.</p>
 					</div>
 					<dl class="tsd-comment-tags">
 						<dt>default</dt>
@@ -2842,13 +2837,13 @@ img {
 				<div class="tsd-signature tsd-kind-icon">rows<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:43</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:37</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
 						<p>Indicates the total number of rows in the focus matrix.
-							Reflects the height of the grid’s focusable structure, corresponding to visible rows.
+							Reflects the height of the grid&#39;s focusable structure, corresponding to visible rows.
 						Used to define boundaries for navigation calculations.</p>
 					</div>
 					<dl class="tsd-comment-tags">
@@ -2864,13 +2859,13 @@ img {
 				<div class="tsd-signature tsd-kind-icon">select<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>rowIndex<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">number</span>, columnIndex<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:78</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:72</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
 						<p>Selects a specific cell in the matrix to receive focus.
-							Updates the grid’s focus state to highlight the cell at the given row and column indices.
+							Updates the grid&#39;s focus state to highlight the cell at the given row and column indices.
 						Used for programmatic focus changes or user-driven navigation.</p>
 					</div>
 					<dl class="tsd-comment-tags">
@@ -2915,7 +2910,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">set<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>rowIndex<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">number</span>, columnIndex<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">number</span>, allow<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:54</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:48</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">

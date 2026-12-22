@@ -2363,13 +2363,13 @@ img {
 </header>
 <nav class="tsd-navigation secondary">
 	<ul>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
 			<a href="_grid_types_undoredo_interfaces_d_.redocompleteevent.html" class="tsd-kind-icon">Redo<wbr>Complete<wbr>Event</a>
 		</li>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
 			<a href="_grid_types_undoredo_interfaces_d_.redostartevent.html" class="tsd-kind-icon">Redo<wbr>Start<wbr>Event</a>
 		</li>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
 			<a href="_grid_types_undoredo_interfaces_d_.undocompleteevent.html" class="tsd-kind-icon">Undo<wbr>Complete<wbr>Event</a>
 		</li>
 		<li class="current tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private">
@@ -2404,7 +2404,7 @@ img {
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private">
 			<a href="_grid_types_undoredo_interfaces_d_.undoredostate.html" class="tsd-kind-icon">Undo<wbr>Redo<wbr>State</a>
 		</li>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
 			<a href="_grid_types_undoredo_interfaces_d_.undostartevent.html" class="tsd-kind-icon">Undo<wbr>Start<wbr>Event</a>
 		</li>
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
@@ -2419,10 +2419,6 @@ img {
 	<div class="content-wrap">
 		<section class="tsd-panel tsd-comment">
 			<div class="tsd-comment tsd-typography">
-				<div class="lead">
-					<p>Represents a single undoable action in the grid&#39;s undo/redo history.
-					Stores the action type, affected data, and state information for reversal or reapplication.</p>
-				</div>
 			</div>
 		</section>
 		<section class="tsd-panel tsd-type-parameters">
@@ -2468,14 +2464,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">action<wbr>Type<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">"edit"</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">"add"</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">"delete"</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">"paste"</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">"cut"</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">"autofill"</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">"fill-handle"</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">"batch-save"</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/undoredo.interfaces.d.ts:13</li>
+						<li>Defined in src/grid/types/undoredo.interfaces.d.ts:6</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Type of action (edit, add, delete, paste, cut, autofill, batch-save).</p>
-					</div>
-				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
 				<a name="batchrows" class="tsd-anchor"></a>
@@ -2483,14 +2474,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">batch<wbr>Rows<span class="tsd-signature-symbol">:</span> <a href="_grid_types_batch_edit_interfaces_d_.stagedrowdata.html" class="tsd-signature-type">StagedRowData</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">[]</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/undoredo.interfaces.d.ts:21</li>
+						<li>Defined in src/grid/types/undoredo.interfaces.d.ts:10</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>For batch operations, contains all rows affected in the batch.</p>
-					</div>
-				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
 				<a name="currentstate" class="tsd-anchor"></a>
@@ -2498,14 +2484,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">current<wbr>State<span class="tsd-signature-symbol">:</span> <a href="_grid_types_undoredo_interfaces_d_.undoredostate.html" class="tsd-signature-type">UndoRedoState</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">&gt;</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/undoredo.interfaces.d.ts:19</li>
+						<li>Defined in src/grid/types/undoredo.interfaces.d.ts:9</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>New state after the action was committed.</p>
-					</div>
-				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
 				<a name="id" class="tsd-anchor"></a>
@@ -2513,14 +2494,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">id<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/undoredo.interfaces.d.ts:11</li>
+						<li>Defined in src/grid/types/undoredo.interfaces.d.ts:5</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Unique identifier for this action.</p>
-					</div>
-				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
 				<a name="isstaged" class="tsd-anchor"></a>
@@ -2528,14 +2504,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">is<wbr>Staged<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/undoredo.interfaces.d.ts:23</li>
+						<li>Defined in src/grid/types/undoredo.interfaces.d.ts:11</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Indicates whether this action is a staged batch edit that has not yet been committed.</p>
-					</div>
-				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
 				<a name="previousstate" class="tsd-anchor"></a>
@@ -2543,14 +2514,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">previous<wbr>State<span class="tsd-signature-symbol">:</span> <a href="_grid_types_undoredo_interfaces_d_.undoredostate.html" class="tsd-signature-type">UndoRedoState</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">&gt;</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/undoredo.interfaces.d.ts:17</li>
+						<li>Defined in src/grid/types/undoredo.interfaces.d.ts:8</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Previous state before the action was committed.</p>
-					</div>
-				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
 				<a name="timestamp" class="tsd-anchor"></a>
@@ -2558,14 +2524,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">timestamp<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/undoredo.interfaces.d.ts:15</li>
+						<li>Defined in src/grid/types/undoredo.interfaces.d.ts:7</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Timestamp when the action was recorded.</p>
-					</div>
-				</div>
 			</section>
 		</section>
 		<footer class="with-border-bottom">

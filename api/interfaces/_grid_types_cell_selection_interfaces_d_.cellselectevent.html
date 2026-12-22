@@ -2407,7 +2407,7 @@ img {
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private">
 			<a href="_grid_types_cell_selection_interfaces_d_.cellselectingevent.html" class="tsd-kind-icon">Cell<wbr>Selecting<wbr>Event</a>
 		</li>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
 			<a href="_grid_types_cell_selection_interfaces_d_.cellselectionmodel.html" class="tsd-kind-icon">Cell<wbr>Selection<wbr>Model</a>
 		</li>
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
@@ -2420,9 +2420,7 @@ img {
 		<section class="tsd-panel tsd-comment">
 			<div class="tsd-comment tsd-typography">
 				<div class="lead">
-					<p>Event arguments for cell selection events in the Data Grid component.
-						Provides detailed context about selected cells, ranges, data, and user interaction.
-					Used for handling post-selection logic or UI updates.</p>
+					<p>Describes the cells selected in the Grid.</p>
 				</div>
 			</div>
 		</section>
@@ -2473,20 +2471,13 @@ img {
 				<div class="tsd-signature tsd-kind-icon">active<wbr>Cell<span class="tsd-signature-symbol">:</span> <a href="_grid_types_cell_selection_interfaces_d_.cellidentifier.html" class="tsd-signature-type">CellIdentifier</a><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">null</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:178</li>
+						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:109</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>The currently active (focused) cell position in data-based format.
-							Represents the cell that has keyboard focus using primary key and field name.
-						Persists across paging, sorting, and filtering operations.</p>
+						<p>Currently focused cell identified by row key and field name.</p>
 					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>null</p>
-						</dd>
-					</dl>
 				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
@@ -2495,20 +2486,13 @@ img {
 				<div class="tsd-signature tsd-kind-icon">cells<span class="tsd-signature-symbol">:</span> <a href="_grid_types_cell_selection_interfaces_d_.cellidentifier.html" class="tsd-signature-type">CellIdentifier</a><span class="tsd-signature-symbol">[]</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:149</li>
+						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:85</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Array of selected cell positions in data-based format (rowKey and fieldName).
-							Provides persistent identification of cells across paging, sorting, and filtering.
-						Each position contains the primary key value and field name of a selected cell.</p>
+						<p>Selected cells identified by row key and field name.</p>
 					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>[]</p>
-						</dd>
-					</dl>
 				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
@@ -2517,19 +2501,13 @@ img {
 				<div class="tsd-signature tsd-kind-icon">data<span class="tsd-signature-symbol">:</span> <a href="_grid_types_cell_selection_interfaces_d_.celldata.html" class="tsd-signature-type">CellData</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">[]</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:163</li>
+						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:97</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Array of cell data values for all selected cells.
-						Contains the actual data from each selected cell.</p>
+						<p>Data for the selected cells.</p>
 					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>[]</p>
-						</dd>
-					</dl>
 				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
@@ -2538,19 +2516,13 @@ img {
 				<div class="tsd-signature tsd-kind-icon">event<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">MouseEvent</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">KeyboardEvent</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:170</li>
+						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:103</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>The browser event that triggered the cell selection.
-						Can be a mouse event (click, drag) or keyboard event (Shift+Arrow).</p>
+						<p>Browser event that triggered the selection.</p>
 					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>-</p>
-						</dd>
-					</dl>
 				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
@@ -2559,19 +2531,13 @@ img {
 				<div class="tsd-signature tsd-kind-icon">range<span class="tsd-signature-symbol">:</span> <a href="_grid_types_cell_selection_interfaces_d_.cellrange.html" class="tsd-signature-type">CellRange</a></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:156</li>
+						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:91</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>The cell range if range selection was performed.
-						Present only when user selects multiple cells via drag or Shift+Click.</p>
+						<p>Selected range, when the selection covers multiple cells.</p>
 					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>undefined</p>
-						</dd>
-					</dl>
 				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
@@ -2580,21 +2546,13 @@ img {
 				<div class="tsd-signature tsd-kind-icon">selected<wbr>Row<wbr>Cells<span class="tsd-signature-symbol">:</span> <a href="_grid_types_cell_selection_interfaces_d_.rowcellinfo.html" class="tsd-signature-type">RowCellInfo</a><span class="tsd-signature-symbol">[]</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:187</li>
+						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:115</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Array of selected cells grouped by row in the format appropriate for the current selection mode.
-							In index-based mode: contains <code>{ rowIndex, cellIndexes }</code> format.
-							In data-based mode: contains <code>{ rowKey, fieldNames }</code> format.
-						Populated when cellPersistSelection is enabled or when working with persistent key values.</p>
+						<p>Selected cells grouped by row, when row-grouped selection data is available.</p>
 					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>undefined</p>
-						</dd>
-					</dl>
 				</div>
 			</section>
 		</section>

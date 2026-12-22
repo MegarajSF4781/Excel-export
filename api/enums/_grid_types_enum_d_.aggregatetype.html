@@ -2398,19 +2398,6 @@ img {
 	<div class="content-wrap">
 		<section class="tsd-panel tsd-comment">
 			<div class="tsd-comment tsd-typography">
-				<div class="lead">
-					<p>Enumerates the types of aggregate calculations supported by the Data Grid component.
-						Defines the available aggregation methods for summarizing data in the grid’s footer sections.
-					Used to configure how data is aggregated for display in aggregate rows or columns.</p>
-					<pre><code class="language-props">* Sum :- Specifies sum aggregate type.
-* Average :- Specifies average aggregate type.
-* Max :- Specifies maximum aggregate type.
-* Min :- Specifies minimum aggregate type.
-* Count :- Specifies count aggregate type.
-* TrueCount :- Specifies true count aggregate type.
-* FalseCount :- Specifies false count aggregate type.
-* Custom :- Specifies custom aggregate type.</code></pre>
-				</div>
 			</div>
 		</section>
 		<section class="tsd-panel-group tsd-index-group">
@@ -2441,9 +2428,14 @@ img {
 				<div class="tsd-signature tsd-kind-icon">Average<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol"> = &quot;Average&quot;</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/enum.d.ts:847</li>
+						<li>Defined in src/grid/types/enum.d.ts:848</li>
 					</ul>
 				</aside>
+				<div class="tsd-comment tsd-typography">
+					<div class="lead">
+						<p>Calculates the arithmetic mean of the field values.</p>
+					</div>
+				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-enum-member tsd-parent-kind-enum">
 				<a name="count" class="tsd-anchor"></a>
@@ -2451,9 +2443,14 @@ img {
 				<div class="tsd-signature tsd-kind-icon">Count<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol"> = &quot;Count&quot;</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/enum.d.ts:850</li>
+						<li>Defined in src/grid/types/enum.d.ts:854</li>
 					</ul>
 				</aside>
+				<div class="tsd-comment tsd-typography">
+					<div class="lead">
+						<p>Counts the records contributing values to the aggregate.</p>
+					</div>
+				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-enum-member tsd-parent-kind-enum">
 				<a name="custom" class="tsd-anchor"></a>
@@ -2461,9 +2458,14 @@ img {
 				<div class="tsd-signature tsd-kind-icon">Custom<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol"> = &quot;Custom&quot;</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/enum.d.ts:853</li>
+						<li>Defined in src/grid/types/enum.d.ts:860</li>
 					</ul>
 				</aside>
+				<div class="tsd-comment tsd-typography">
+					<div class="lead">
+						<p>Uses the column&#39;s <code>customAggregate</code> callback to calculate the result.</p>
+					</div>
+				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-enum-member tsd-parent-kind-enum">
 				<a name="falsecount" class="tsd-anchor"></a>
@@ -2471,9 +2473,14 @@ img {
 				<div class="tsd-signature tsd-kind-icon">False<wbr>Count<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol"> = &quot;FalseCount&quot;</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/enum.d.ts:852</li>
+						<li>Defined in src/grid/types/enum.d.ts:858</li>
 					</ul>
 				</aside>
+				<div class="tsd-comment tsd-typography">
+					<div class="lead">
+						<p>Counts records whose field value is <code>false</code>.</p>
+					</div>
+				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-enum-member tsd-parent-kind-enum">
 				<a name="max" class="tsd-anchor"></a>
@@ -2481,9 +2488,14 @@ img {
 				<div class="tsd-signature tsd-kind-icon">Max<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol"> = &quot;Max&quot;</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/enum.d.ts:848</li>
+						<li>Defined in src/grid/types/enum.d.ts:850</li>
 					</ul>
 				</aside>
+				<div class="tsd-comment tsd-typography">
+					<div class="lead">
+						<p>Returns the largest field value.</p>
+					</div>
+				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-enum-member tsd-parent-kind-enum">
 				<a name="min" class="tsd-anchor"></a>
@@ -2491,9 +2503,14 @@ img {
 				<div class="tsd-signature tsd-kind-icon">Min<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol"> = &quot;Min&quot;</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/enum.d.ts:849</li>
+						<li>Defined in src/grid/types/enum.d.ts:852</li>
 					</ul>
 				</aside>
+				<div class="tsd-comment tsd-typography">
+					<div class="lead">
+						<p>Returns the smallest field value.</p>
+					</div>
+				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-enum-member tsd-parent-kind-enum">
 				<a name="sum" class="tsd-anchor"></a>
@@ -2504,6 +2521,11 @@ img {
 						<li>Defined in src/grid/types/enum.d.ts:846</li>
 					</ul>
 				</aside>
+				<div class="tsd-comment tsd-typography">
+					<div class="lead">
+						<p>Calculates the total of the field values.</p>
+					</div>
+				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-enum-member tsd-parent-kind-enum">
 				<a name="truecount" class="tsd-anchor"></a>
@@ -2511,9 +2533,14 @@ img {
 				<div class="tsd-signature tsd-kind-icon">True<wbr>Count<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol"> = &quot;TrueCount&quot;</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/enum.d.ts:851</li>
+						<li>Defined in src/grid/types/enum.d.ts:856</li>
 					</ul>
 				</aside>
+				<div class="tsd-comment tsd-typography">
+					<div class="lead">
+						<p>Counts records whose field value is <code>true</code>.</p>
+					</div>
+				</div>
 			</section>
 		</section>
 		<footer class="with-border-bottom">

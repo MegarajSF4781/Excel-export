@@ -2390,9 +2390,9 @@ img {
 		<section class="tsd-panel tsd-comment">
 			<div class="tsd-comment tsd-typography">
 				<div class="lead">
-					<p>Defines buffer settings for virtualization in the Data Grid component.
+					<p>Defines buffer settings for Grid virtualization.
 						Specifies the number of extra rows and columns rendered outside the viewport beyond the visible area.
-					This buffer improves perception of scrolling smoothness by pre-rendering content that will soon become visible.</p>
+					The buffer prepares upcoming content during scrolling to reduce blank areas as the viewport changes.</p>
 				</div>
 				<dl class="tsd-comment-tags">
 					<dt>example</dt>
@@ -2435,14 +2435,13 @@ img {
 				<div class="tsd-signature tsd-kind-icon">columns<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/virtualization.interface.d.ts:69</li>
+						<li>Defined in src/grid/types/virtualization.interface.d.ts:74</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
 						<p>Number of extra columns rendered to the left and right of the currently visible viewport.
-							Larger values improve horizontal scrolling smoothness at the cost of increased DOM size.
-						Helps reduce flickering and blank spaces during fast horizontal scrolling by pre-rendering upcoming columns.</p>
+						Larger values prepare more upcoming columns and reduce blank areas during horizontal scrolling.</p>
 					</div>
 					<dl class="tsd-comment-tags">
 						<dt>default</dt>
@@ -2457,14 +2456,13 @@ img {
 				<div class="tsd-signature tsd-kind-icon">rows<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/virtualization.interface.d.ts:61</li>
+						<li>Defined in src/grid/types/virtualization.interface.d.ts:66</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
 						<p>Number of extra rows rendered above and below the currently visible viewport.
-							Larger values improve scrolling smoothness at the cost of increased DOM size.
-						Helps reduce flickering and blank spaces during fast scrolling by pre-rendering upcoming rows.</p>
+						Larger values prepare more upcoming rows and reduce blank areas during vertical scrolling.</p>
 					</div>
 					<dl class="tsd-comment-tags">
 						<dt>default</dt>

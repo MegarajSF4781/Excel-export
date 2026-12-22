@@ -2396,7 +2396,9 @@ img {
 		<section class="tsd-panel tsd-comment">
 			<div class="tsd-comment tsd-typography">
 				<div class="lead">
-					<p>Defines the event arguments triggered by toolbar click actions in the Data Grid component. Includes details about the clicked item, the originating event, and support for preventing default behavior. Used to process user interactions with toolbar commands and apply custom logic before execution.</p>
+					<p>Provides the item and native browser event for a toolbar click handled by <code>onToolbarItemClick</code>.
+						Set <code>cancel</code> to <code>true</code> to stop the clicked item&#39;s associated Grid command from running.
+					The event data supports custom handling while preserving the original click action by default.</p>
 				</div>
 			</div>
 		</section>
@@ -2431,12 +2433,12 @@ img {
 				<div class="tsd-signature tsd-kind-icon">cancel<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/toolbar.interfaces.d.ts:26</li>
+						<li>Defined in src/grid/types/toolbar.interfaces.d.ts:34</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Indicates whether the default toolbar action should be cancelled. When props.cancel is set to true, the associated command is immediately prevented from executing.</p>
+						<p>Set to <code>true</code> to prevent the associated toolbar action.</p>
 					</div>
 				</div>
 			</section>
@@ -2446,7 +2448,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">event<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Event</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/toolbar.interfaces.d.ts:22</li>
+						<li>Defined in src/grid/types/toolbar.interfaces.d.ts:28</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2468,7 +2470,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">item<span class="tsd-signature-symbol">:</span> <a href="_grid_types_toolbar_interfaces_d_.toolbaritemprops.html" class="tsd-signature-type">ToolbarItemProps</a></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/toolbar.interfaces.d.ts:14</li>
+						<li>Defined in src/grid/types/toolbar.interfaces.d.ts:19</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">

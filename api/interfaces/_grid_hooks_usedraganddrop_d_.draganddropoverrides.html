@@ -2363,10 +2363,10 @@ img {
 </header>
 <nav class="tsd-navigation secondary">
 	<ul>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
 			<a href="_grid_hooks_usedraganddrop_d_.draganddrophandlers.html" class="tsd-kind-icon">Drag<wbr>And<wbr>Drop<wbr>Handlers</a>
 		</li>
-		<li class="current tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter">
+		<li class="current tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private">
 			<a href="_grid_hooks_usedraganddrop_d_.draganddropoverrides.html" class="tsd-kind-icon">Drag<wbr>And<wbr>Drop<wbr>Overrides</a>
 			<ul>
 				<li class=" tsd-kind-property tsd-parent-kind-interface">
@@ -2380,22 +2380,22 @@ img {
 				</li>
 			</ul>
 		</li>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private">
 			<a href="_grid_hooks_usedraganddrop_d_.draggridendpoint.html" class="tsd-kind-icon">Drag<wbr>Grid<wbr>Endpoint</a>
 		</li>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private">
 			<a href="_grid_hooks_usedraganddrop_d_.dragoverridecontext.html" class="tsd-kind-icon">Drag<wbr>Override<wbr>Context</a>
 		</li>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private">
 			<a href="_grid_hooks_usedraganddrop_d_.dropoverridecontext.html" class="tsd-kind-icon">Drop<wbr>Override<wbr>Context</a>
 		</li>
 		<li class=" tsd-kind-variable tsd-parent-kind-external-module">
 			<a href="../modules/_grid_hooks_usedraganddrop_d_.html#usedraganddrop" class="tsd-kind-icon">use<wbr>Drag<wbr>And<wbr>Drop</a>
 		</li>
-		<li class=" tsd-kind-variable tsd-parent-kind-external-module">
+		<li class=" tsd-kind-variable tsd-parent-kind-external-module tsd-is-private">
 			<a href="../modules/_grid_hooks_usedraganddrop_d_.html#userowreorder" class="tsd-kind-icon">use<wbr>Row<wbr>Reorder</a>
 		</li>
-		<li class=" tsd-kind-function tsd-parent-kind-external-module tsd-has-type-parameter">
+		<li class=" tsd-kind-function tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private">
 			<a href="../modules/_grid_hooks_usedraganddrop_d_.html#getdraggridendpoint" class="tsd-kind-icon">get<wbr>Drag<wbr>Grid<wbr>Endpoint</a>
 		</li>
 	</ul>
@@ -2404,19 +2404,6 @@ img {
 	<div class="content-wrap">
 		<section class="tsd-panel tsd-comment">
 			<div class="tsd-comment tsd-typography">
-				<div class="lead">
-					<p>Optional, opt-in extension point allowing an alternative row drag-and-drop
-					implementation to intercept drop resolution, application, and indicator cleanup.</p>
-				</div>
-				<p>The base hook owns drag transport (which row is dragged, the drag clone, autoscroll and the
-					event lifecycle). An override supplies drop semantics only. Every member is optional and the
-				entire object is optional, so omitting it preserves the existing flat behavior exactly.</p>
-				<p>This contract is intentionally free of any hierarchy or TreeGrid-specific logic.</p>
-				<dl class="tsd-comment-tags">
-					<dt>template</dt>
-					<dd><p>T - Data type for grid rows</p>
-					</dd>
-				</dl>
 			</div>
 		</section>
 		<section class="tsd-panel tsd-type-parameters">
@@ -2458,7 +2445,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">apply<wbr>Drop<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>context<span class="tsd-signature-symbol">: </span><a href="_grid_hooks_usedraganddrop_d_.dropoverridecontext.html" class="tsd-signature-type">DropOverrideContext</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">&gt;</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/hooks/useDragAndDrop.d.ts:124</li>
+						<li>Defined in src/grid/hooks/useDragAndDrop.d.ts:131</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2504,7 +2491,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">clear<wbr>Indicators<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/hooks/useDragAndDrop.d.ts:128</li>
+						<li>Defined in src/grid/hooks/useDragAndDrop.d.ts:135</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2534,7 +2521,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">resolve<wbr>Drop<wbr>Target<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>context<span class="tsd-signature-symbol">: </span><a href="_grid_hooks_usedraganddrop_d_.dragoverridecontext.html" class="tsd-signature-type">DragOverrideContext</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">Element</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">null</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/hooks/useDragAndDrop.d.ts:114</li>
+						<li>Defined in src/grid/hooks/useDragAndDrop.d.ts:121</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">

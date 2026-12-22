@@ -2404,7 +2404,7 @@ img {
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
 			<a href="_grid_types_pivot_interfaces_d_.pivotresultcolumn.html" class="tsd-kind-icon">Pivot<wbr>Result<wbr>Column</a>
 		</li>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
 			<a href="_grid_types_pivot_interfaces_d_.pivotresultrow.html" class="tsd-kind-icon">Pivot<wbr>Result<wbr>Row</a>
 		</li>
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter">
@@ -2431,10 +2431,10 @@ img {
 		<li class=" tsd-kind-type-alias tsd-parent-kind-external-module">
 			<a href="../modules/_grid_types_pivot_interfaces_d_.html#pivoterrorcode" class="tsd-kind-icon">Pivot<wbr>Error<wbr>Code</a>
 		</li>
-		<li class=" tsd-kind-type-alias tsd-parent-kind-external-module">
+		<li class=" tsd-kind-type-alias tsd-parent-kind-external-module tsd-is-private">
 			<a href="../modules/_grid_types_pivot_interfaces_d_.html#pivotresultcolumnid" class="tsd-kind-icon">Pivot<wbr>Result<wbr>Column<wbr>Id</a>
 		</li>
-		<li class=" tsd-kind-type-alias tsd-parent-kind-external-module">
+		<li class=" tsd-kind-type-alias tsd-parent-kind-external-module tsd-is-private">
 			<a href="../modules/_grid_types_pivot_interfaces_d_.html#pivotresultrowid" class="tsd-kind-icon">Pivot<wbr>Result<wbr>Row<wbr>Id</a>
 		</li>
 		<li class=" tsd-kind-event tsd-parent-kind-external-module tsd-has-type-parameter">
@@ -2450,7 +2450,7 @@ img {
 		<section class="tsd-panel tsd-comment">
 			<div class="tsd-comment tsd-typography">
 				<div class="lead">
-					<p>A named numeric aggregation available in pivot value menus.</p>
+					<p>Defines a custom numeric aggregation that can be selected in pivot value settings.</p>
 				</div>
 			</div>
 		</section>
@@ -2490,12 +2490,12 @@ img {
 				<div class="tsd-signature tsd-kind-icon">label<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pivot.interfaces.d.ts:77</li>
+						<li>Defined in src/grid/types/pivot.interfaces.d.ts:150</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Display caption; defaults to name.</p>
+						<p>Caption shown in the pivot value menu. Defaults to <code>name</code>.</p>
 					</div>
 				</div>
 			</section>
@@ -2505,12 +2505,12 @@ img {
 				<div class="tsd-signature tsd-kind-icon">name<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pivot.interfaces.d.ts:75</li>
+						<li>Defined in src/grid/types/pivot.interfaces.d.ts:144</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Unique, case-sensitive name. Built-in names are reserved.</p>
+						<p>Unique, case-sensitive name for the aggregation. Built-in names are reserved.</p>
 					</div>
 				</div>
 			</section>
@@ -2527,12 +2527,12 @@ img {
 					<li class="tsd-description">
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/grid/types/pivot.interfaces.d.ts:79</li>
+								<li>Defined in src/grid/types/pivot.interfaces.d.ts:156</li>
 							</ul>
 						</aside>
 						<div class="tsd-comment tsd-typography">
 							<div class="lead">
-								<p>Receives finite, non-null source values for this intersection, including totals.</p>
+								<p>Calculates a summary from the finite, non-null values for a pivot intersection, including totals.</p>
 							</div>
 						</div>
 						<h4 class="tsd-parameters-title">Parameters</h4>

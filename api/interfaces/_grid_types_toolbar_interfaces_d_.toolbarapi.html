@@ -2413,11 +2413,6 @@ img {
 	<div class="content-wrap">
 		<section class="tsd-panel tsd-comment">
 			<div class="tsd-comment tsd-typography">
-				<div class="lead">
-					<p>Defines methods and properties for managing toolbar behavior in the Data Grid.
-						Provides functionality to control toolbar rendering, item states, and click handling.
-					Used internally to encapsulate toolbar operations and state management.</p>
-				</div>
 			</div>
 		</section>
 		<section class="tsd-panel tsd-hierarchy">
@@ -2457,7 +2452,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">Grid<wbr>Toolbar<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">React.FC</span><span class="tsd-signature-symbol">&lt;</span><a href="_grid_types_toolbar_interfaces_d_.toolbarconfig.html" class="tsd-signature-type">ToolbarConfig</a><span class="tsd-signature-symbol">&gt;</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/toolbar.interfaces.d.ts:103</li>
+						<li>Defined in src/grid/types/toolbar.interfaces.d.ts:46</li>
 					</ul>
 				</aside>
 			</section>
@@ -2467,21 +2462,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">active<wbr>Items<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Set</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">&gt;</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/toolbar.interfaces.d.ts:86</li>
+						<li>Defined in src/grid/types/toolbar.interfaces.d.ts:43</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Stores a set of IDs for currently active toolbar items.
-							Tracks which items are in an active or highlighted state, such as during user interaction.
-						Enables dynamic management of toolbar item states.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>new Set()</p>
-						</dd>
-					</dl>
-				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
 				<a name="disableditems" class="tsd-anchor"></a>
@@ -2489,21 +2472,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">disabled<wbr>Items<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Set</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">&gt;</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/toolbar.interfaces.d.ts:94</li>
+						<li>Defined in src/grid/types/toolbar.interfaces.d.ts:44</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Stores a set of IDs for currently disabled toolbar items.
-							Tracks which items are disabled and non-interactive, reflecting their state in the UI.
-						Used to manage item availability during grid operations.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>new Set()</p>
-						</dd>
-					</dl>
-				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
 				<a name="enableitems" class="tsd-anchor"></a>
@@ -2511,26 +2482,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">enable<wbr>Items<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>items<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">[]</span>, isEnable<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/toolbar.interfaces.d.ts:53</li>
+						<li>Defined in src/grid/types/toolbar.interfaces.d.ts:39</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Enables or disables specified toolbar items based on their IDs.
-							Updates the interaction state of the items, affecting their appearance and functionality.
-						Useful for dynamically controlling toolbar item availability based on grid state.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>param</dt>
-						<dd><p>Array of item IDs to enable or disable.</p>
-						</dd>
-						<dt>param</dt>
-						<dd><p>Whether to enable or disable the items.</p>
-						</dd>
-						<dt>returns</dt>
-						<dd></dd>
-					</dl>
-				</div>
 				<div class="tsd-type-declaration">
 					<h4>Type declaration</h4>
 					<ul class="tsd-parameters">
@@ -2562,21 +2516,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">get<wbr>Toolbar<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">HTMLElement</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">null</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/toolbar.interfaces.d.ts:43</li>
+						<li>Defined in src/grid/types/toolbar.interfaces.d.ts:38</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Retrieves the DOM element of the toolbar in the grid.
-							Returns the HTMLElement representing the toolbar or null if not rendered.
-						Enables access to the toolbar for manipulation or inspection.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>returns</dt>
-						<dd><p>The toolbar element.</p>
-						</dd>
-					</dl>
-				</div>
 				<div class="tsd-type-declaration">
 					<h4>Type declaration</h4>
 					<ul class="tsd-parameters">
@@ -2599,23 +2541,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">handle<wbr>Toolbar<wbr>Click<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>event<span class="tsd-signature-symbol">: </span><a href="_grid_types_toolbar_interfaces_d_.toolbarclickevent.html" class="tsd-signature-type">ToolbarClickEvent</a><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/toolbar.interfaces.d.ts:70</li>
+						<li>Defined in src/grid/types/toolbar.interfaces.d.ts:41</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Processes click events on toolbar items to trigger associated actions.
-							Handles user interactions with the toolbar, passing event details for custom logic.
-						Updates the grid or toolbar state based on the clicked item.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>param</dt>
-						<dd><p>Click event arguments.</p>
-						</dd>
-						<dt>returns</dt>
-						<dd></dd>
-					</dl>
-				</div>
 				<div class="tsd-type-declaration">
 					<h4>Type declaration</h4>
 					<ul class="tsd-parameters">
@@ -2644,21 +2572,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">is<wbr>Rendered<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/toolbar.interfaces.d.ts:78</li>
+						<li>Defined in src/grid/types/toolbar.interfaces.d.ts:42</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Indicates whether the toolbar has been rendered in the grid.
-							When true, confirms the toolbar is visible and functional; when false, indicates it is not rendered.
-						Used to check the toolbar’s availability for operations.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>false</p>
-						</dd>
-					</dl>
-				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
 				<a name="refreshtoolbaritems" class="tsd-anchor"></a>
@@ -2666,20 +2582,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">refresh<wbr>Toolbar<wbr>Items<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/toolbar.interfaces.d.ts:61</li>
+						<li>Defined in src/grid/types/toolbar.interfaces.d.ts:40</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Refreshes the toolbar items to reflect the current grid state.
-							Updates the appearance and state of toolbar items, such as enabled or disabled status.
-						Ensures the toolbar UI remains consistent with grid actions or data changes.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>returns</dt>
-						<dd></dd>
-					</dl>
-				</div>
 				<div class="tsd-type-declaration">
 					<h4>Type declaration</h4>
 					<ul class="tsd-parameters">
@@ -2702,21 +2607,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">toolbar<wbr>Ref<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">RefObject</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">IToolbar</span><span class="tsd-signature-symbol">&gt;</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/toolbar.interfaces.d.ts:102</li>
+						<li>Defined in src/grid/types/toolbar.interfaces.d.ts:45</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>References the toolbar component for accessing its internal methods and properties.
-							Provides a React ref object to interact with the toolbar’s underlying functionality.
-						Used internally for advanced toolbar control and integration.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>null</p>
-						</dd>
-					</dl>
-				</div>
 			</section>
 		</section>
 		<footer class="with-border-bottom">

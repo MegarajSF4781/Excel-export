@@ -2450,8 +2450,8 @@ img {
 		<section class="tsd-panel tsd-comment">
 			<div class="tsd-comment tsd-typography">
 				<div class="lead">
-					<p>Settings for configuring CSV export behavior.
-					Reuses the common data, range, column, and callback configurations from ExcelExportSettings.</p>
+					<p>Configures CSV output behavior for Grid exports, including formatting, encoding, and formula sanitization.
+					Inherits the shared data, column, range, and callback options used by other Grid export operations.</p>
 				</div>
 				<dl class="tsd-comment-tags">
 					<dt>interface</dt>
@@ -2527,7 +2527,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">bom<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/csv-export.interfaces.d.ts:37</li>
+						<li>Defined in src/grid/types/csv-export.interfaces.d.ts:42</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2548,7 +2548,7 @@ img {
 				<aside class="tsd-sources">
 					<p>Inherited from <a href="_grid_types_csv_export_interfaces_d_.csvexportsettings.html">CsvExportSettings</a>.<a href="_grid_types_csv_export_interfaces_d_.csvexportsettings.html#columns">columns</a></p>
 					<ul>
-						<li>Defined in src/grid/types/excel-export.interfaces.ts:560</li>
+						<li>Defined in src/grid/types/excel-export.interfaces.ts:641</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2580,7 +2580,7 @@ img {
 				<aside class="tsd-sources">
 					<p>Inherited from <a href="_grid_types_csv_export_interfaces_d_.csvexportsettings.html">CsvExportSettings</a>.<a href="_grid_types_csv_export_interfaces_d_.csvexportsettings.html#customrange">customRange</a></p>
 					<ul>
-						<li>Defined in src/grid/types/excel-export.interfaces.ts:538</li>
+						<li>Defined in src/grid/types/excel-export.interfaces.ts:618</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2597,7 +2597,7 @@ img {
 				<aside class="tsd-sources">
 					<p>Inherited from <a href="_grid_types_csv_export_interfaces_d_.csvexportsettings.html">CsvExportSettings</a>.<a href="_grid_types_csv_export_interfaces_d_.csvexportsettings.html#data">data</a></p>
 					<ul>
-						<li>Defined in src/grid/types/excel-export.interfaces.ts:518</li>
+						<li>Defined in src/grid/types/excel-export.interfaces.ts:596</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2614,7 +2614,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">encoding<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/csv-export.interfaces.d.ts:30</li>
+						<li>Defined in src/grid/types/csv-export.interfaces.d.ts:34</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2635,7 +2635,7 @@ img {
 				<aside class="tsd-sources">
 					<p>Inherited from <a href="_grid_types_csv_export_interfaces_d_.csvexportsettings.html">CsvExportSettings</a>.<a href="_grid_types_csv_export_interfaces_d_.csvexportsettings.html#exportgrids">exportGrids</a></p>
 					<ul>
-						<li>Defined in src/grid/types/excel-export.interfaces.ts:750</li>
+						<li>Defined in src/grid/types/excel-export.interfaces.ts:844</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2645,6 +2645,9 @@ img {
 						Grids are exported sequentially as configured by <code>multipleExport</code> options.</p>
 					</div>
 					<dl class="tsd-comment-tags">
+						<dt>template</dt>
+						<dd><p>T</p>
+						</dd>
 						<dt>example</dt>
 						<dd><pre><code class="language-typescript"><span class="hljs-keyword">const</span> settings: ExcelExportSettings&lt;Employee&gt; = {
   isMultipleExport: <span class="hljs-literal">true</span>,
@@ -2665,7 +2668,7 @@ img {
 				<aside class="tsd-sources">
 					<p>Inherited from <a href="_grid_types_csv_export_interfaces_d_.csvexportsettings.html">CsvExportSettings</a>.<a href="_grid_types_csv_export_interfaces_d_.csvexportsettings.html#exportvisiblerowsonly">exportVisibleRowsOnly</a></p>
 					<ul>
-						<li>Defined in src/grid/types/excel-export.interfaces.ts:657</li>
+						<li>Defined in src/grid/types/excel-export.interfaces.ts:744</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2690,7 +2693,7 @@ img {
 				<aside class="tsd-sources">
 					<p>Inherited from <a href="_grid_types_csv_export_interfaces_d_.csvexportsettings.html">CsvExportSettings</a>.<a href="_grid_types_csv_export_interfaces_d_.csvexportsettings.html#filename">fileName</a></p>
 					<ul>
-						<li>Defined in src/grid/types/excel-export.interfaces.ts:569</li>
+						<li>Defined in src/grid/types/excel-export.interfaces.ts:651</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2712,7 +2715,7 @@ img {
 				<aside class="tsd-sources">
 					<p>Inherited from <a href="_grid_types_csv_export_interfaces_d_.csvexportsettings.html">CsvExportSettings</a>.<a href="_grid_types_csv_export_interfaces_d_.csvexportsettings.html#footer">footer</a></p>
 					<ul>
-						<li>Defined in src/grid/types/excel-export.interfaces.ts:701</li>
+						<li>Defined in src/grid/types/excel-export.interfaces.ts:791</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2740,7 +2743,7 @@ img {
 				<aside class="tsd-sources">
 					<p>Inherited from <a href="_grid_types_csv_export_interfaces_d_.csvexportsettings.html">CsvExportSettings</a>.<a href="_grid_types_csv_export_interfaces_d_.csvexportsettings.html#header">header</a></p>
 					<ul>
-						<li>Defined in src/grid/types/excel-export.interfaces.ts:684</li>
+						<li>Defined in src/grid/types/excel-export.interfaces.ts:773</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2769,7 +2772,7 @@ img {
 				<aside class="tsd-sources">
 					<p>Inherited from <a href="_grid_types_csv_export_interfaces_d_.csvexportsettings.html">CsvExportSettings</a>.<a href="_grid_types_csv_export_interfaces_d_.csvexportsettings.html#includehiddencolumns">includeHiddenColumns</a></p>
 					<ul>
-						<li>Defined in src/grid/types/excel-export.interfaces.ts:646</li>
+						<li>Defined in src/grid/types/excel-export.interfaces.ts:733</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2791,7 +2794,7 @@ img {
 				<aside class="tsd-sources">
 					<p>Inherited from <a href="_grid_types_csv_export_interfaces_d_.csvexportsettings.html">CsvExportSettings</a>.<a href="_grid_types_csv_export_interfaces_d_.csvexportsettings.html#isblob">isBlob</a></p>
 					<ul>
-						<li>Defined in src/grid/types/excel-export.interfaces.ts:720</li>
+						<li>Defined in src/grid/types/excel-export.interfaces.ts:811</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2822,7 +2825,7 @@ img {
 				<aside class="tsd-sources">
 					<p>Inherited from <a href="_grid_types_csv_export_interfaces_d_.csvexportsettings.html">CsvExportSettings</a>.<a href="_grid_types_csv_export_interfaces_d_.csvexportsettings.html#ismultipleexport">isMultipleExport</a></p>
 					<ul>
-						<li>Defined in src/grid/types/excel-export.interfaces.ts:730</li>
+						<li>Defined in src/grid/types/excel-export.interfaces.ts:822</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2845,7 +2848,7 @@ img {
 				<aside class="tsd-sources">
 					<p>Inherited from <a href="_grid_types_csv_export_interfaces_d_.csvexportsettings.html">CsvExportSettings</a>.<a href="_grid_types_csv_export_interfaces_d_.csvexportsettings.html#maxrowswarningthreshold">maxRowsWarningThreshold</a></p>
 					<ul>
-						<li>Defined in src/grid/types/excel-export.interfaces.ts:578</li>
+						<li>Defined in src/grid/types/excel-export.interfaces.ts:661</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2867,7 +2870,7 @@ img {
 				<aside class="tsd-sources">
 					<p>Inherited from <a href="_grid_types_csv_export_interfaces_d_.csvexportsettings.html">CsvExportSettings</a>.<a href="_grid_types_csv_export_interfaces_d_.csvexportsettings.html#multipleexport">multipleExport</a></p>
 					<ul>
-						<li>Defined in src/grid/types/excel-export.interfaces.ts:758</li>
+						<li>Defined in src/grid/types/excel-export.interfaces.ts:853</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2883,7 +2886,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">newline<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">""</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">""</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/csv-export.interfaces.d.ts:23</li>
+						<li>Defined in src/grid/types/csv-export.interfaces.d.ts:26</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2904,7 +2907,7 @@ img {
 				<aside class="tsd-sources">
 					<p>Inherited from <a href="_grid_types_csv_export_interfaces_d_.csvexportsettings.html">CsvExportSettings</a>.<a href="_grid_types_csv_export_interfaces_d_.csvexportsettings.html#onafterexcelexport">onAfterExcelExport</a></p>
 					<ul>
-						<li>Defined in src/grid/types/excel-export.interfaces.ts:637</li>
+						<li>Defined in src/grid/types/excel-export.interfaces.ts:723</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2954,7 +2957,7 @@ img {
 				<aside class="tsd-sources">
 					<p>Inherited from <a href="_grid_types_csv_export_interfaces_d_.csvexportsettings.html">CsvExportSettings</a>.<a href="_grid_types_csv_export_interfaces_d_.csvexportsettings.html#onbeforeexcelexport">onBeforeExcelExport</a></p>
 					<ul>
-						<li>Defined in src/grid/types/excel-export.interfaces.ts:597</li>
+						<li>Defined in src/grid/types/excel-export.interfaces.ts:681</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -3004,7 +3007,7 @@ img {
 				<aside class="tsd-sources">
 					<p>Inherited from <a href="_grid_types_csv_export_interfaces_d_.csvexportsettings.html">CsvExportSettings</a>.<a href="_grid_types_csv_export_interfaces_d_.csvexportsettings.html#onexcelcellcustomize">onExcelCellCustomize</a></p>
 					<ul>
-						<li>Defined in src/grid/types/excel-export.interfaces.ts:618</li>
+						<li>Defined in src/grid/types/excel-export.interfaces.ts:703</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -3012,7 +3015,7 @@ img {
 						<p>Callback invoked for each cell during export.
 							Allows customization of cell appearance, content, and behavior.
 							Supports both synchronous and asynchronous callbacks (async functions and Promises are awaited).
-							Handlers execute in this order: Image → Hyperlink → Spanning → Formatting → Grouping.
+							Handlers execute in this order: Image â†’ Hyperlink â†’ Spanning â†’ Formatting â†’ Grouping.
 						Set any of: image, hyperLink, colSpan, rowSpan, numberFormat, style.</p>
 					</div>
 					<dl class="tsd-comment-tags">
@@ -3056,7 +3059,7 @@ onExcelCellCustomize: <span class="hljs-keyword">async</span> (args) =&gt; {
 				<aside class="tsd-sources">
 					<p>Inherited from <a href="_grid_types_csv_export_interfaces_d_.csvexportsettings.html">CsvExportSettings</a>.<a href="_grid_types_csv_export_interfaces_d_.csvexportsettings.html#range">range</a></p>
 					<ul>
-						<li>Defined in src/grid/types/excel-export.interfaces.ts:530</li>
+						<li>Defined in src/grid/types/excel-export.interfaces.ts:609</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -3064,9 +3067,9 @@ onExcelCellCustomize: <span class="hljs-keyword">async</span> (args) =&gt; {
 						<p>Specifies which rows to include in the Excel export.</p>
 					</div>
 					<ul>
-						<li><code>All</code> (default) — Exports all rows from the full data source.</li>
-						<li><code>CurrentPage</code> — Exports only rows visible on the current page.</li>
-						<li><code>Custom</code> — Exports rows within the range defined by <code>customRange</code>.</li>
+						<li><code>All</code> (default) - Exports all rows from the full data source.</li>
+						<li><code>CurrentPage</code> - Exports only rows visible on the current page.</li>
+						<li><code>Custom</code> - Exports rows within the range defined by <code>customRange</code>.</li>
 					</ul>
 					<dl class="tsd-comment-tags">
 						<dt>default</dt>
@@ -3081,7 +3084,7 @@ onExcelCellCustomize: <span class="hljs-keyword">async</span> (args) =&gt; {
 				<div class="tsd-signature tsd-kind-icon">sanitize<wbr>Formulas<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/csv-export.interfaces.d.ts:44</li>
+						<li>Defined in src/grid/types/csv-export.interfaces.d.ts:50</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -3101,7 +3104,7 @@ onExcelCellCustomize: <span class="hljs-keyword">async</span> (args) =&gt; {
 				<div class="tsd-signature tsd-kind-icon">separator<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/csv-export.interfaces.d.ts:16</li>
+						<li>Defined in src/grid/types/csv-export.interfaces.d.ts:18</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -3122,7 +3125,7 @@ onExcelCellCustomize: <span class="hljs-keyword">async</span> (args) =&gt; {
 				<aside class="tsd-sources">
 					<p>Inherited from <a href="_grid_types_csv_export_interfaces_d_.csvexportsettings.html">CsvExportSettings</a>.<a href="_grid_types_csv_export_interfaces_d_.csvexportsettings.html#theme">theme</a></p>
 					<ul>
-						<li>Defined in src/grid/types/excel-export.interfaces.ts:666</li>
+						<li>Defined in src/grid/types/excel-export.interfaces.ts:754</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">

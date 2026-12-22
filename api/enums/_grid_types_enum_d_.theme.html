@@ -2383,26 +2383,6 @@ img {
 	<div class="content-wrap">
 		<section class="tsd-panel tsd-comment">
 			<div class="tsd-comment tsd-typography">
-				<div class="lead">
-					<p>Specifies the theme configuration for the Data Grid component.
-					Used internally to determine default values for theme-dependent properties (e.g., row height in virtualization).</p>
-				</div>
-				<p>The theme property defines static default values and calculations used during grid initialization and rendering,
-				such as the default rowHeight value when row DOM virtualization is enabled.</p>
-				<p>Grid styling and visual appearance are controlled by importing the corresponding theme CSS files for the Data Grid,
-				not by the theme property alone. The theme property must be coordinated with the appropriate CSS import.</p>
-				<dl class="tsd-comment-tags">
-					<dt>default</dt>
-					<dd><p>Theme.Material</p>
-					</dd>
-					<dt>example</dt>
-					<dd><pre><code class="language-tsx">// Import Material theme CSS for styling
-import &#39;@syncfusion/react-grids/styles/material.css&#39;;
-
-// Specify theme for internal default calculations
-&lt;Grid theme={Theme.Material} /&gt;</code></pre>
-					</dd>
-				</dl>
 			</div>
 		</section>
 		<section class="tsd-panel-group tsd-index-group">
@@ -2434,8 +2414,7 @@ import &#39;@syncfusion/react-grids/styles/material.css&#39;;
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
 						<p>Bootstrap theme configuration for the Data Grid component.
-							Used internally for Bootstrap default calculations such as row height (40px) in the Data Grid.
-						Requires importing Bootstrap theme CSS for the Data Grid: &#39;@syncfusion/react-grids/styles/bootstrap.css&#39;.</p>
+						Requires the matching Bootstrap theme CSS import.</p>
 					</div>
 					<dl class="tsd-comment-tags">
 						<dt>default</dt>
@@ -2450,14 +2429,13 @@ import &#39;@syncfusion/react-grids/styles/material.css&#39;;
 				<div class="tsd-signature tsd-kind-icon">Material<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol"> = &quot;Material&quot;</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/enum.d.ts:1008</li>
+						<li>Defined in src/grid/types/enum.d.ts:1009</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
 						<p>Material Design theme configuration for the Data Grid component.
-							Used internally for Material Design default calculations such as row height (50px) in the Data Grid.
-						Requires importing Material theme CSS for the Data Grid: &#39;@syncfusion/react-grids/styles/material.css&#39;.</p>
+						Requires the matching Material theme CSS import.</p>
 					</div>
 					<dl class="tsd-comment-tags">
 						<dt>default</dt>
@@ -2472,14 +2450,13 @@ import &#39;@syncfusion/react-grids/styles/material.css&#39;;
 				<div class="tsd-signature tsd-kind-icon">Tailwind<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol"> = &quot;Tailwind&quot;</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/enum.d.ts:1024</li>
+						<li>Defined in src/grid/types/enum.d.ts:1023</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
 						<p>Tailwind theme configuration for the Data Grid component.
-							Used internally for Tailwind default calculations such as row height (44px) in the Data Grid.
-						Requires importing Tailwind theme CSS for the Data Grid: &#39;@syncfusion/react-grids/styles/tailwind.css&#39;.</p>
+						Requires the matching Tailwind theme CSS import.</p>
 					</div>
 					<dl class="tsd-comment-tags">
 						<dt>default</dt>

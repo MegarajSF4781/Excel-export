@@ -2375,7 +2375,7 @@ img {
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
 			<a href="_grid_types_pdf_export_interfaces_d_.pdfcellimage.html" class="tsd-kind-icon">Pdf<wbr>Cell<wbr>Image</a>
 		</li>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
 			<a href="_grid_types_pdf_export_interfaces_d_.pdfcellstyle.html" class="tsd-kind-icon">Pdf<wbr>Cell<wbr>Style</a>
 		</li>
 		<li class="current tsd-kind-interface tsd-parent-kind-external-module">
@@ -2419,7 +2419,7 @@ img {
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter">
 			<a href="_grid_types_pdf_export_interfaces_d_.pdfexportbeforeevent.html" class="tsd-kind-icon">Pdf<wbr>Export<wbr>Before<wbr>Event</a>
 		</li>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
 			<a href="_grid_types_pdf_export_interfaces_d_.pdfexportcustomrange.html" class="tsd-kind-icon">Pdf<wbr>Export<wbr>Custom<wbr>Range</a>
 		</li>
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
@@ -2477,6 +2477,13 @@ img {
 </nav>
 <div class="container container-main">
 	<div class="content-wrap">
+		<section class="tsd-panel tsd-comment">
+			<div class="tsd-comment tsd-typography">
+				<div class="lead">
+					<p>Styles text, lines, and other content in a PDF header or footer.</p>
+				</div>
+			</div>
+		</section>
 		<section class="tsd-panel tsd-hierarchy">
 			<h3>Hierarchy</h3>
 			<ul class="tsd-hierarchy">
@@ -2515,12 +2522,12 @@ img {
 				<div class="tsd-signature tsd-kind-icon">bold<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:520</li>
+						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:418</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Defines the bold of theme style.</p>
+						<p>Renders text in bold.</p>
 					</div>
 				</div>
 			</section>
@@ -2530,12 +2537,12 @@ img {
 				<div class="tsd-signature tsd-kind-icon">dash<wbr>Style<span class="tsd-signature-symbol">:</span> <a href="../modules/_grid_types_pdf_export_interfaces_d_.html#pdfdashstyle" class="tsd-signature-type">PdfDashStyle</a></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:508</li>
+						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:382</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Defines the dash style.</p>
+						<p>Sets the line pattern.</p>
 					</div>
 				</div>
 			</section>
@@ -2545,12 +2552,12 @@ img {
 				<div class="tsd-signature tsd-kind-icon">font<wbr>Size<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:514</li>
+						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:400</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Defines the font size.</p>
+						<p>Sets the text size in points.</p>
 					</div>
 				</div>
 			</section>
@@ -2560,12 +2567,12 @@ img {
 				<div class="tsd-signature tsd-kind-icon">h<wbr>Align<span class="tsd-signature-symbol">:</span> <a href="../modules/_grid_types_pdf_export_interfaces_d_.html#pdfhalign" class="tsd-signature-type">PdfHAlign</a></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:516</li>
+						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:406</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Defines the horizontal alignment.</p>
+						<p>Aligns text horizontally.</p>
 					</div>
 				</div>
 			</section>
@@ -2575,12 +2582,12 @@ img {
 				<div class="tsd-signature tsd-kind-icon">italic<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:522</li>
+						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:424</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Defines the italic of theme style.</p>
+						<p>Renders text in italics.</p>
 					</div>
 				</div>
 			</section>
@@ -2590,12 +2597,12 @@ img {
 				<div class="tsd-signature tsd-kind-icon">pen<wbr>Color<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">]</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:504</li>
+						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:370</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Line color as hex string or RGB array.</p>
+						<p>Sets the line color as a hex string or RGB values.</p>
 					</div>
 				</div>
 			</section>
@@ -2605,12 +2612,12 @@ img {
 				<div class="tsd-signature tsd-kind-icon">pen<wbr>Size<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:506</li>
+						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:376</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Defines the pen size.</p>
+						<p>Sets the line width in points.</p>
 					</div>
 				</div>
 			</section>
@@ -2620,12 +2627,12 @@ img {
 				<div class="tsd-signature tsd-kind-icon">text<wbr>Brush<wbr>Color<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">]</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:510</li>
+						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:388</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Text color as RGB values <code>[R, G, B]</code> (0-255).</p>
+						<p>Sets the text color as RGB values from 0 to 255.</p>
 					</div>
 				</div>
 			</section>
@@ -2635,12 +2642,12 @@ img {
 				<div class="tsd-signature tsd-kind-icon">text<wbr>Pen<wbr>Color<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:512</li>
+						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:394</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Defines the text pen color.</p>
+						<p>Sets the text outline color.</p>
 					</div>
 				</div>
 			</section>
@@ -2650,12 +2657,12 @@ img {
 				<div class="tsd-signature tsd-kind-icon">v<wbr>Align<span class="tsd-signature-symbol">:</span> <a href="../modules/_grid_types_pdf_export_interfaces_d_.html#pdfvalign" class="tsd-signature-type">PdfVAlign</a></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:518</li>
+						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:412</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Defines the vertical alignment.</p>
+						<p>Aligns text vertically.</p>
 					</div>
 				</div>
 			</section>

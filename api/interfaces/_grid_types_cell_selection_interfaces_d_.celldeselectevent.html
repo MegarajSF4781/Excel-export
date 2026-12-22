@@ -2401,7 +2401,7 @@ img {
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private">
 			<a href="_grid_types_cell_selection_interfaces_d_.cellselectingevent.html" class="tsd-kind-icon">Cell<wbr>Selecting<wbr>Event</a>
 		</li>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
 			<a href="_grid_types_cell_selection_interfaces_d_.cellselectionmodel.html" class="tsd-kind-icon">Cell<wbr>Selection<wbr>Model</a>
 		</li>
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
@@ -2414,8 +2414,7 @@ img {
 		<section class="tsd-panel tsd-comment">
 			<div class="tsd-comment tsd-typography">
 				<div class="lead">
-					<p>Event arguments for cell deselection events.
-					Provides context about cells being removed from the selection.</p>
+					<p>Describes the cells removed from the Grid selection.</p>
 				</div>
 			</div>
 		</section>
@@ -2464,19 +2463,13 @@ img {
 				<div class="tsd-signature tsd-kind-icon">cells<span class="tsd-signature-symbol">:</span> <a href="_grid_types_cell_selection_interfaces_d_.cellidentifier.html" class="tsd-signature-type">CellIdentifier</a><span class="tsd-signature-symbol">[]</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:216</li>
+						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:133</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Array of cell positions being deselected in data-based format.
-						Uses primary key and field name for persistent identification.</p>
+						<p>Deselected cells identified by row key and field name.</p>
 					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>[]</p>
-						</dd>
-					</dl>
 				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
@@ -2485,18 +2478,13 @@ img {
 				<div class="tsd-signature tsd-kind-icon">data<span class="tsd-signature-symbol">:</span> <a href="_grid_types_cell_selection_interfaces_d_.celldata.html" class="tsd-signature-type">CellData</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">[]</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:222</li>
+						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:139</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Array of cell data values for cells being deselected.</p>
+						<p>Data for the deselected cells.</p>
 					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>[]</p>
-						</dd>
-					</dl>
 				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
@@ -2505,21 +2493,13 @@ img {
 				<div class="tsd-signature tsd-kind-icon">deselected<wbr>Row<wbr>Cells<span class="tsd-signature-symbol">:</span> <a href="_grid_types_cell_selection_interfaces_d_.rowcellinfo.html" class="tsd-signature-type">RowCellInfo</a><span class="tsd-signature-symbol">[]</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:237</li>
+						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:151</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Array of deselected cells grouped by row in the format appropriate for the current selection mode.
-							In index-based mode: contains <code>{ rowIndex, cellIndexes }</code> format.
-							In data-based mode: contains <code>{ rowKey, fieldNames }</code> format.
-						Populated when cellPersistSelection is enabled or when working with persistent key values.</p>
+						<p>Deselected cells grouped by row, when row-grouped data is available.</p>
 					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>undefined</p>
-						</dd>
-					</dl>
 				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
@@ -2528,18 +2508,13 @@ img {
 				<div class="tsd-signature tsd-kind-icon">event<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">MouseEvent</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">KeyboardEvent</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:228</li>
+						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:145</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>The browser event that triggered the deselection.</p>
+						<p>Browser event that triggered the deselection.</p>
 					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>-</p>
-						</dd>
-					</dl>
 				</div>
 			</section>
 		</section>

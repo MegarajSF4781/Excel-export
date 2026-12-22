@@ -2363,7 +2363,7 @@ img {
 </header>
 <nav class="tsd-navigation secondary">
 	<ul>
-		<li class="current tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
+		<li class="current tsd-kind-interface tsd-parent-kind-external-module">
 			<a href="_grid_types_infinite_scroll_interface_d_.dataresponse.html" class="tsd-kind-icon">Data<wbr>Response</a>
 			<ul>
 				<li class=" tsd-kind-property tsd-parent-kind-interface">
@@ -2441,26 +2441,25 @@ img {
 		<section class="tsd-panel tsd-comment">
 			<div class="tsd-comment tsd-typography">
 				<div class="lead">
-					<p>Represents the response structure expected from a remote data source when using infinite scroll.
-						Defines the contract for data returned by custom binding (<code>onDataRequest</code>) or server endpoints.
-					Backend implementations must include at least one continuation token property for Unknown/Estimated count modes.</p>
+					<p>Defines a remote data response accepted by the Grid, including continuation tokens for infinite-scroll pagination.
+					For unknown or estimated record counts, a continuation token indicates whether additional results are available.</p>
 				</div>
 				<dl class="tsd-comment-tags">
 					<dt>example</dt>
 					<dd><pre><code class="language-typescript"><span class="hljs-comment">// OData API response</span>
-<span class="hljs-keyword">const</span> response: DataResponse&lt;Order&gt; = {
+<span class="hljs-keyword">const</span> response: DataResponse = {
   result: [order1, order2, ..., order20],
   <span class="hljs-string">'@odata.nextLink'</span>: <span class="hljs-string">'https://api.example.com/data?$skip=20&amp;$top=20'</span>
 };
 
 <span class="hljs-comment">// REST API response</span>
-<span class="hljs-keyword">const</span> response: DataResponse&lt;Order&gt; = {
+<span class="hljs-keyword">const</span> response: DataResponse = {
   result: [order1, order2, ..., order20],
   next: <span class="hljs-string">'https://api.example.com/data?page=2'</span>
 };
 
 <span class="hljs-comment">// GraphQL response</span>
-<span class="hljs-keyword">const</span> response: DataResponse&lt;Order&gt; = {
+<span class="hljs-keyword">const</span> response: DataResponse = {
   result: [order1, order2, ..., order20],
   pageInfo: {
     hasNextPage: <span class="hljs-literal">true</span>,
@@ -2525,7 +2524,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">@odata.next<wbr>Link<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">null</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/infinite-scroll.interface.d.ts:112</li>
+						<li>Defined in src/grid/types/infinite-scroll.interface.d.ts:102</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2574,7 +2573,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">Last<wbr>Evaluated<wbr>Key<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">null</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/infinite-scroll.interface.d.ts:145</li>
+						<li>Defined in src/grid/types/infinite-scroll.interface.d.ts:139</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2633,7 +2632,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">continuation<wbr>Token<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">null</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/infinite-scroll.interface.d.ts:138</li>
+						<li>Defined in src/grid/types/infinite-scroll.interface.d.ts:131</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2707,7 +2706,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">has<wbr>More<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/infinite-scroll.interface.d.ts:131</li>
+						<li>Defined in src/grid/types/infinite-scroll.interface.d.ts:123</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2741,7 +2740,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">next<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">null</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/infinite-scroll.interface.d.ts:123</li>
+						<li>Defined in src/grid/types/infinite-scroll.interface.d.ts:114</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2764,7 +2763,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">next_<wbr>page_<wbr>token<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">null</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/infinite-scroll.interface.d.ts:152</li>
+						<li>Defined in src/grid/types/infinite-scroll.interface.d.ts:147</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2797,7 +2796,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">page<wbr>Info<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">GraphQLPageInfo</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/infinite-scroll.interface.d.ts:160</li>
+						<li>Defined in src/grid/types/infinite-scroll.interface.d.ts:156</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">

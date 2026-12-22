@@ -2363,10 +2363,10 @@ img {
 </header>
 <nav class="tsd-navigation secondary">
 	<ul>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
 			<a href="_grid_types_undoredo_interfaces_d_.redocompleteevent.html" class="tsd-kind-icon">Redo<wbr>Complete<wbr>Event</a>
 		</li>
-		<li class="current tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
+		<li class="current tsd-kind-interface tsd-parent-kind-external-module">
 			<a href="_grid_types_undoredo_interfaces_d_.redostartevent.html" class="tsd-kind-icon">Redo<wbr>Start<wbr>Event</a>
 			<ul>
 				<li class=" tsd-kind-property tsd-parent-kind-interface">
@@ -2389,7 +2389,7 @@ img {
 				</li>
 			</ul>
 		</li>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
 			<a href="_grid_types_undoredo_interfaces_d_.undocompleteevent.html" class="tsd-kind-icon">Undo<wbr>Complete<wbr>Event</a>
 		</li>
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private">
@@ -2401,7 +2401,7 @@ img {
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private">
 			<a href="_grid_types_undoredo_interfaces_d_.undoredostate.html" class="tsd-kind-icon">Undo<wbr>Redo<wbr>State</a>
 		</li>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
 			<a href="_grid_types_undoredo_interfaces_d_.undostartevent.html" class="tsd-kind-icon">Undo<wbr>Start<wbr>Event</a>
 		</li>
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
@@ -2417,8 +2417,8 @@ img {
 		<section class="tsd-panel tsd-comment">
 			<div class="tsd-comment tsd-typography">
 				<div class="lead">
-					<p>Event fired when a redo operation begins.
-					Supports cancellation before reapplying the action.</p>
+					<p>Provides details before the Grid applies a redo operation.
+					Set <code>cancel</code> to <code>true</code> to prevent the operation.</p>
 				</div>
 			</div>
 		</section>
@@ -2456,12 +2456,12 @@ img {
 				<div class="tsd-signature tsd-kind-icon">action<span class="tsd-signature-symbol">:</span> <a href="_grid_types_undoredo_interfaces_d_.undoredoaction.html" class="tsd-signature-type">UndoRedoAction</a></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/undoredo.interfaces.d.ts:157</li>
+						<li>Defined in src/grid/types/undoredo.interfaces.d.ts:144</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>The action being redone, or undefined when the redo stack is empty.</p>
+						<p>The action selected for redo, or <code>undefined</code> when the history is empty.</p>
 					</div>
 				</div>
 			</section>
@@ -2471,7 +2471,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">action<wbr>Applied<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/undoredo.interfaces.d.ts:161</li>
+						<li>Defined in src/grid/types/undoredo.interfaces.d.ts:156</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2486,12 +2486,12 @@ img {
 				<div class="tsd-signature tsd-kind-icon">action<wbr>Type<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">UndoRedoAction</span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"actionType"</span><span class="tsd-signature-symbol">]</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/undoredo.interfaces.d.ts:159</li>
+						<li>Defined in src/grid/types/undoredo.interfaces.d.ts:150</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>The operation type being redone.</p>
+						<p>The type of operation selected for redo.</p>
 					</div>
 				</div>
 			</section>
@@ -2501,12 +2501,12 @@ img {
 				<div class="tsd-signature tsd-kind-icon">cancel<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/undoredo.interfaces.d.ts:167</li>
+						<li>Defined in src/grid/types/undoredo.interfaces.d.ts:174</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Set to true to cancel the redo operation.</p>
+						<p>Set to <code>true</code> to prevent the redo operation.</p>
 					</div>
 				</div>
 			</section>
@@ -2516,12 +2516,12 @@ img {
 				<div class="tsd-signature tsd-kind-icon">redo<wbr>Actions<wbr>Count<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/undoredo.interfaces.d.ts:165</li>
+						<li>Defined in src/grid/types/undoredo.interfaces.d.ts:168</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Number of redo actions available at event dispatch.</p>
+						<p>Number of redo actions available when the event is raised.</p>
 					</div>
 				</div>
 			</section>
@@ -2531,12 +2531,12 @@ img {
 				<div class="tsd-signature tsd-kind-icon">undo<wbr>Actions<wbr>Count<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/undoredo.interfaces.d.ts:163</li>
+						<li>Defined in src/grid/types/undoredo.interfaces.d.ts:162</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Number of undo actions available at event dispatch.</p>
+						<p>Number of undo actions available when the event is raised.</p>
 					</div>
 				</div>
 			</section>

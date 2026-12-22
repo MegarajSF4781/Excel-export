@@ -2372,7 +2372,7 @@ img {
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private">
 			<a href="_grid_types_autofill_interfaces_d_.autofillprops.html" class="tsd-kind-icon">Auto<wbr>Fill<wbr>Props</a>
 		</li>
-		<li class="current tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
+		<li class="current tsd-kind-interface tsd-parent-kind-external-module">
 			<a href="_grid_types_autofill_interfaces_d_.autofillrange.html" class="tsd-kind-icon">Auto<wbr>Fill<wbr>Range</a>
 			<ul>
 				<li class=" tsd-kind-property tsd-parent-kind-interface">
@@ -2381,7 +2381,7 @@ img {
 				<li class=" tsd-kind-property tsd-parent-kind-interface">
 					<a href="_grid_types_autofill_interfaces_d_.autofillrange.html#fillcount" class="tsd-kind-icon">fill<wbr>Count</a>
 				</li>
-				<li class=" tsd-kind-property tsd-parent-kind-interface">
+				<li class=" tsd-kind-property tsd-parent-kind-interface tsd-is-private">
 					<a href="_grid_types_autofill_interfaces_d_.autofillrange.html#isaltfill" class="tsd-kind-icon">is<wbr>Alt<wbr>Fill</a>
 				</li>
 				<li class=" tsd-kind-property tsd-parent-kind-interface">
@@ -2395,7 +2395,7 @@ img {
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
 			<a href="_grid_types_autofill_interfaces_d_.autofillsettings.html" class="tsd-kind-icon">Auto<wbr>Fill<wbr>Settings</a>
 		</li>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
 			<a href="_grid_types_autofill_interfaces_d_.autofilltarget.html" class="tsd-kind-icon">Auto<wbr>Fill<wbr>Target</a>
 		</li>
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter">
@@ -2416,7 +2416,7 @@ img {
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
 			<a href="_grid_types_autofill_interfaces_d_.seriespattern.html" class="tsd-kind-icon">Series<wbr>Pattern</a>
 		</li>
-		<li class=" tsd-kind-type-alias tsd-parent-kind-external-module tsd-has-type-parameter">
+		<li class=" tsd-kind-type-alias tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private">
 			<a href="../modules/_grid_types_autofill_interfaces_d_.html#autofillmoduletype" class="tsd-kind-icon">Auto<wbr>Fill<wbr>Module<wbr>Type</a>
 		</li>
 		<li class=" tsd-kind-type-alias tsd-parent-kind-external-module tsd-is-private">
@@ -2432,8 +2432,7 @@ img {
 		<section class="tsd-panel tsd-comment">
 			<div class="tsd-comment tsd-typography">
 				<div class="lead">
-					<p>Represents the destination area where cells will be filled.
-					Specifies the range of cells to receive fill values based on drag direction and distance.</p>
+					<p>Describes the cells and direction used by a programmatic fill operation.</p>
 				</div>
 			</div>
 		</section>
@@ -2454,7 +2453,7 @@ img {
 						<ul class="tsd-index-list">
 							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_grid_types_autofill_interfaces_d_.autofillrange.html#direction" class="tsd-kind-icon">direction</a></li>
 							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_grid_types_autofill_interfaces_d_.autofillrange.html#fillcount" class="tsd-kind-icon">fill<wbr>Count</a></li>
-							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_grid_types_autofill_interfaces_d_.autofillrange.html#isaltfill" class="tsd-kind-icon">is<wbr>Alt<wbr>Fill</a></li>
+							<li class="tsd-kind-property tsd-parent-kind-interface tsd-is-private"><a href="_grid_types_autofill_interfaces_d_.autofillrange.html#isaltfill" class="tsd-kind-icon">is<wbr>Alt<wbr>Fill</a></li>
 							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_grid_types_autofill_interfaces_d_.autofillrange.html#sourcecells" class="tsd-kind-icon">source<wbr>Cells</a></li>
 							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_grid_types_autofill_interfaces_d_.autofillrange.html#targetcells" class="tsd-kind-icon">target<wbr>Cells</a></li>
 						</ul>
@@ -2470,12 +2469,12 @@ img {
 				<div class="tsd-signature tsd-kind-icon">direction<span class="tsd-signature-symbol">:</span> <a href="../modules/_grid_types_autofill_interfaces_d_.html#filldirection" class="tsd-signature-type">FillDirection</a></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/autofill.interfaces.d.ts:147</li>
+						<li>Defined in src/grid/types/autofill.interfaces.d.ts:127</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Direction of the fill operation: &#39;down&#39;, &#39;up&#39;, or &#39;right&#39;.</p>
+						<p>Direction in which values are filled.</p>
 					</div>
 				</div>
 			</section>
@@ -2485,30 +2484,25 @@ img {
 				<div class="tsd-signature tsd-kind-icon">fill<wbr>Count<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/autofill.interfaces.d.ts:153</li>
+						<li>Defined in src/grid/types/autofill.interfaces.d.ts:133</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Number of cells to fill in the specified direction.
-							For vertical fills: number of rows to fill.
-						For horizontal fills: number of columns to fill.</p>
+						<p>Number of destination cells in the fill direction.</p>
 					</div>
 				</div>
 			</section>
-			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
+			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface tsd-is-private">
 				<a name="isaltfill" class="tsd-anchor"></a>
-				<h3><span class="tsd-flag ts-flagOptional">Optional</span> is<wbr>Alt<wbr>Fill</h3>
+				<h3><span class="tsd-flag ts-flagOptional">Optional</span> <span class="tsd-flag ts-flagPrivate">Private</span> is<wbr>Alt<wbr>Fill</h3>
 				<div class="tsd-signature tsd-kind-icon">is<wbr>Alt<wbr>Fill<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/autofill.interfaces.d.ts:157</li>
+						<li>Defined in src/grid/types/autofill.interfaces.d.ts:135</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Indicates if the Alt key was pressed during the fill operation.</p>
-					</div>
 				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
@@ -2517,14 +2511,12 @@ img {
 				<div class="tsd-signature tsd-kind-icon">source<wbr>Cells<span class="tsd-signature-symbol">:</span> <a href="_grid_types_autofill_interfaces_d_.autofilltarget.html" class="tsd-signature-type">AutoFillTarget</a><span class="tsd-signature-symbol">[]</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/autofill.interfaces.d.ts:139</li>
+						<li>Defined in src/grid/types/autofill.interfaces.d.ts:115</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Array of source cells that provide the fill values.
-							If not provided, the source selection will be used to determine fill values.
-						This allows for programmatic fill operations without requiring a user selection.</p>
+						<p>Source cells for the fill operation. The current selection supplies values when omitted.</p>
 					</div>
 				</div>
 			</section>
@@ -2534,12 +2526,12 @@ img {
 				<div class="tsd-signature tsd-kind-icon">target<wbr>Cells<span class="tsd-signature-symbol">:</span> <a href="_grid_types_autofill_interfaces_d_.autofilltarget.html" class="tsd-signature-type">AutoFillTarget</a><span class="tsd-signature-symbol">[]</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/autofill.interfaces.d.ts:143</li>
+						<li>Defined in src/grid/types/autofill.interfaces.d.ts:121</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Array of destination cells that will receive fill values.</p>
+						<p>Destination cells that receive the fill values.</p>
 					</div>
 				</div>
 			</section>

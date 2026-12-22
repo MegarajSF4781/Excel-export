@@ -2393,9 +2393,9 @@ img {
 		<section class="tsd-panel tsd-comment">
 			<div class="tsd-comment tsd-typography">
 				<div class="lead">
-					<p>Specifies the virtualization rendering strategy for grid content.
-						Determines whether rows, columns, or both are virtualized in the DOM for optimal rendering performance.
-					Virtualization reduces the number of rendered DOM elements, improving performance with large datasets.</p>
+					<p>Selects which grid content is rendered for the current viewport.
+						Row mode virtualizes rows, Column mode virtualizes columns, and Both mode virtualizes both dimensions.
+					Virtualization keeps large datasets responsive by limiting rendered content to the visible area and its buffer.</p>
 				</div>
 				<dl class="tsd-comment-tags">
 					<dt>default</dt>
@@ -2430,13 +2430,13 @@ img {
 				<div class="tsd-signature tsd-kind-icon">Both<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol"> = &quot;Both&quot;</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/virtualization.interface.d.ts:37</li>
+						<li>Defined in src/grid/types/virtualization.interface.d.ts:41</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Virtualizes both rows and columns in the DOM.
-							Provides optimal performance for large datasets by rendering only visible cells.
+						<p>Virtualizes both rows and columns.
+							Renders the cells within the viewport and its buffer.
 						Recommended for grids with large datasets containing many rows and columns.</p>
 					</div>
 					<dl class="tsd-comment-tags">
@@ -2452,13 +2452,13 @@ img {
 				<div class="tsd-signature tsd-kind-icon">Column<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol"> = &quot;Column&quot;</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/virtualization.interface.d.ts:29</li>
+						<li>Defined in src/grid/types/virtualization.interface.d.ts:32</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Virtualizes only columns in the DOM.
-							Renders only the visible columns within the viewport while keeping all rows in the DOM.
+						<p>Virtualizes columns while keeping every row available.
+							Renders the columns within the viewport and its buffer.
 						Useful for grids with many columns and a manageable number of rows.</p>
 					</div>
 					<dl class="tsd-comment-tags">
@@ -2474,13 +2474,13 @@ img {
 				<div class="tsd-signature tsd-kind-icon">Row<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol"> = &quot;Row&quot;</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/virtualization.interface.d.ts:21</li>
+						<li>Defined in src/grid/types/virtualization.interface.d.ts:23</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Virtualizes only rows in the DOM.
-							Renders only the visible rows within the viewport while keeping all columns in the DOM.
+						<p>Virtualizes rows while keeping every column available.
+							Renders the rows within the viewport and its buffer.
 						Suitable when column virtualization is not needed due to a manageable number of columns.</p>
 					</div>
 					<dl class="tsd-comment-tags">

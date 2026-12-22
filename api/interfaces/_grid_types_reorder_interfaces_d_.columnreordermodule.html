@@ -2419,11 +2419,6 @@ img {
 	<div class="content-wrap">
 		<section class="tsd-panel tsd-comment">
 			<div class="tsd-comment tsd-typography">
-				<div class="lead">
-					<p>Defines the contract for the column reorder feature module.
-						Encapsulates the active reorder settings, the pointer handler wired to the header cell, the transient drag state, the helper chevron placement state, and the programmatic batch invokers.
-					Published through the grid mutable context and consumed by <code>useColumnReorder</code>.</p>
-				</div>
 			</div>
 		</section>
 		<section class="tsd-panel tsd-type-parameters">
@@ -2472,19 +2467,6 @@ img {
 						<li>Defined in src/grid/types/reorder.interfaces.d.ts:69</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Initializes a reorder interaction in response to a pointer event on a column header cell.
-						Exits early when the resolved column&#39;s <code>allowReorder</code> is false. Invokes the cancelable <code>onColumnReorderStart</code> event, attaches <code>pointermove</code> and <code>pointerup</code> listeners on <code>document</code>, and seeds the drag state.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>param</dt>
-						<dd><p>The originating pointer event from the header cell element.</p>
-						</dd>
-						<dt>returns</dt>
-						<dd></dd>
-					</dl>
-				</div>
 				<div class="tsd-type-declaration">
 					<h4>Type declaration</h4>
 					<ul class="tsd-parameters">
@@ -2513,25 +2495,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">reorder<wbr>Column<wbr>ByIndex<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>fromIndex<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">number</span>, toIndex<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">void</span><span class="tsd-signature-symbol">&gt;</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/reorder.interfaces.d.ts:88</li>
+						<li>Defined in src/grid/types/reorder.interfaces.d.ts:72</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Programmatically reorders the column at <code>orderIndex === fromIndex</code> to <code>toIndex</code>.
-						Exits early when <code>reorderSettings.enabled</code> is false, when the target column&#39;s <code>allowReorder</code> is false, when <code>toIndex</code> is out of range, or when start / end events are canceled.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>param</dt>
-						<dd><p>Source <code>orderIndex</code> of the column to move.</p>
-						</dd>
-						<dt>param</dt>
-						<dd><p>Target <code>orderIndex</code>.</p>
-						</dd>
-						<dt>returns</dt>
-						<dd></dd>
-					</dl>
-				</div>
 				<div class="tsd-type-declaration">
 					<h4>Type declaration</h4>
 					<ul class="tsd-parameters">
@@ -2563,25 +2529,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">reorder<wbr>Columns<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>fieldName<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">[]</span>, toIndex<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">void</span><span class="tsd-signature-symbol">&gt;</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/reorder.interfaces.d.ts:97</li>
+						<li>Defined in src/grid/types/reorder.interfaces.d.ts:73</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Programmatically reorders the column(s) whose <code>field</code> matches <code>fieldName</code> to <code>toIndex</code>.
-						Accepts a single field name or an array of field names; iterates the field list in order, skipping entries whose <code>allowReorder</code> is false. Fires start / end events per affected column and bumps <code>setColumnReorderState({})</code> once at the end when at least one column was actually moved.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>param</dt>
-						<dd><p>Single field name or array of field names identifying the column(s) to move.</p>
-						</dd>
-						<dt>param</dt>
-						<dd><p>Target <code>orderIndex</code>.</p>
-						</dd>
-						<dt>returns</dt>
-						<dd></dd>
-					</dl>
-				</div>
 				<div class="tsd-type-declaration">
 					<h4>Type declaration</h4>
 					<ul class="tsd-parameters">
@@ -2613,15 +2563,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">reorder<wbr>Helper<span class="tsd-signature-symbol">:</span> <a href="_grid_types_reorder_interfaces_d_.reorderhelper.html" class="tsd-signature-type">ReorderHelper</a></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/reorder.interfaces.d.ts:79</li>
+						<li>Defined in src/grid/types/reorder.interfaces.d.ts:71</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Exposes the internal reorder helper state used to render the <code>sf-grid-reorder-helper</code> chevron pair.
-						Includes <code>reordering</code> (true while a pointer drag is active), <code>left</code> (CSS left offset for the chevrons), <code>top</code> (CSS top offset for the down chevron), and <code>bottom</code> (CSS top offset for the up chevron).</p>
-					</div>
-				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
 				<a name="reordersettings" class="tsd-anchor"></a>
@@ -2629,14 +2573,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">reorder<wbr>Settings<span class="tsd-signature-symbol">:</span> <a href="_grid_types_reorder_interfaces_d_.reordersettings.html" class="tsd-signature-type">ReorderSettings</a></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/reorder.interfaces.d.ts:61</li>
+						<li>Defined in src/grid/types/reorder.interfaces.d.ts:68</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Exposes the active reorder settings used by the module.</p>
-					</div>
-				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
 				<a name="reorderstate" class="tsd-anchor"></a>
@@ -2644,15 +2583,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">reorder<wbr>State<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">RefObject</span><span class="tsd-signature-symbol">&lt;</span><a href="_grid_types_reorder_interfaces_d_.reorderstate.html" class="tsd-signature-type">ReorderState</a><span class="tsd-signature-symbol">&gt;</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/reorder.interfaces.d.ts:74</li>
+						<li>Defined in src/grid/types/reorder.interfaces.d.ts:70</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Exposes the transient drag state held in a ref so <code>document.pointermove</code> / <code>document.pointerup</code> handlers always read the latest values without forcing a re-render.
-						Populated in <code>onColumnPointerDown</code>, mutated in <code>handlePointerMove</code>, cleared in <code>finishPointerReorder</code>.</p>
-					</div>
-				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
 				<a name="rowreordermodule" class="tsd-anchor"></a>
@@ -2660,14 +2593,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">row<wbr>Reorder<wbr>Module<span class="tsd-signature-symbol">:</span> <a href="../modules/_grid_types_row_reordering_interfaces_d_.html#rowreordermoduletype" class="tsd-signature-type">RowReorderModuleType</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">_T</span><span class="tsd-signature-symbol">&gt;</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/reorder.interfaces.d.ts:101</li>
+						<li>Defined in src/grid/types/reorder.interfaces.d.ts:74</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Creates the row drag-and-drop handlers used by the content panel.</p>
-					</div>
-				</div>
 			</section>
 		</section>
 		<footer class="with-border-bottom">

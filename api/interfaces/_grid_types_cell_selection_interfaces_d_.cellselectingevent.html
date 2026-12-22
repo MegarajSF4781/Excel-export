@@ -2390,7 +2390,7 @@ img {
 				<li class=" tsd-kind-property tsd-parent-kind-interface tsd-is-inherited">
 					<a href="_grid_types_cell_selection_interfaces_d_.cellselectingevent.html#activecell" class="tsd-kind-icon">active<wbr>Cell</a>
 				</li>
-				<li class=" tsd-kind-property tsd-parent-kind-interface">
+				<li class=" tsd-kind-property tsd-parent-kind-interface tsd-is-private">
 					<a href="_grid_types_cell_selection_interfaces_d_.cellselectingevent.html#cancel" class="tsd-kind-icon">cancel</a>
 				</li>
 				<li class=" tsd-kind-property tsd-parent-kind-interface tsd-is-inherited">
@@ -2410,7 +2410,7 @@ img {
 				</li>
 			</ul>
 		</li>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
 			<a href="_grid_types_cell_selection_interfaces_d_.cellselectionmodel.html" class="tsd-kind-icon">Cell<wbr>Selection<wbr>Model</a>
 		</li>
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
@@ -2422,11 +2422,6 @@ img {
 	<div class="content-wrap">
 		<section class="tsd-panel tsd-comment">
 			<div class="tsd-comment tsd-typography">
-				<div class="lead">
-					<p>Event arguments for cell selecting events (before selection is finalized).
-						Extends CellSelectEvent with cancellation capability.
-					Used to validate or prevent cell selection based on custom logic.</p>
-				</div>
 			</div>
 		</section>
 		<section class="tsd-panel tsd-type-parameters">
@@ -2458,7 +2453,7 @@ img {
 						<h3>Properties</h3>
 						<ul class="tsd-index-list">
 							<li class="tsd-kind-property tsd-parent-kind-interface tsd-is-inherited"><a href="_grid_types_cell_selection_interfaces_d_.cellselectingevent.html#activecell" class="tsd-kind-icon">active<wbr>Cell</a></li>
-							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_grid_types_cell_selection_interfaces_d_.cellselectingevent.html#cancel" class="tsd-kind-icon">cancel</a></li>
+							<li class="tsd-kind-property tsd-parent-kind-interface tsd-is-private"><a href="_grid_types_cell_selection_interfaces_d_.cellselectingevent.html#cancel" class="tsd-kind-icon">cancel</a></li>
 							<li class="tsd-kind-property tsd-parent-kind-interface tsd-is-inherited"><a href="_grid_types_cell_selection_interfaces_d_.cellselectingevent.html#cells" class="tsd-kind-icon">cells</a></li>
 							<li class="tsd-kind-property tsd-parent-kind-interface tsd-is-inherited"><a href="_grid_types_cell_selection_interfaces_d_.cellselectingevent.html#data" class="tsd-kind-icon">data</a></li>
 							<li class="tsd-kind-property tsd-parent-kind-interface tsd-is-inherited"><a href="_grid_types_cell_selection_interfaces_d_.cellselectingevent.html#event" class="tsd-kind-icon">event</a></li>
@@ -2478,41 +2473,25 @@ img {
 				<aside class="tsd-sources">
 					<p>Inherited from <a href="_grid_types_cell_selection_interfaces_d_.cellselectevent.html">CellSelectEvent</a>.<a href="_grid_types_cell_selection_interfaces_d_.cellselectevent.html#activecell">activeCell</a></p>
 					<ul>
-						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:178</li>
+						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:109</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>The currently active (focused) cell position in data-based format.
-							Represents the cell that has keyboard focus using primary key and field name.
-						Persists across paging, sorting, and filtering operations.</p>
+						<p>Currently focused cell identified by row key and field name.</p>
 					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>null</p>
-						</dd>
-					</dl>
 				</div>
 			</section>
-			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
+			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface tsd-is-private">
 				<a name="cancel" class="tsd-anchor"></a>
-				<h3>cancel</h3>
+				<h3><span class="tsd-flag ts-flagPrivate">Private</span> cancel</h3>
 				<div class="tsd-signature tsd-kind-icon">cancel<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:203</li>
+						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:120</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Set to true to cancel the cell selection operation.
-						Prevents the cells from being selected, allowing validation or conditional logic.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>false</p>
-						</dd>
-					</dl>
 				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface tsd-is-inherited">
@@ -2522,20 +2501,13 @@ img {
 				<aside class="tsd-sources">
 					<p>Inherited from <a href="_grid_types_cell_selection_interfaces_d_.cellselectevent.html">CellSelectEvent</a>.<a href="_grid_types_cell_selection_interfaces_d_.cellselectevent.html#cells">cells</a></p>
 					<ul>
-						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:149</li>
+						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:85</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Array of selected cell positions in data-based format (rowKey and fieldName).
-							Provides persistent identification of cells across paging, sorting, and filtering.
-						Each position contains the primary key value and field name of a selected cell.</p>
+						<p>Selected cells identified by row key and field name.</p>
 					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>[]</p>
-						</dd>
-					</dl>
 				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface tsd-is-inherited">
@@ -2545,19 +2517,13 @@ img {
 				<aside class="tsd-sources">
 					<p>Inherited from <a href="_grid_types_cell_selection_interfaces_d_.cellselectevent.html">CellSelectEvent</a>.<a href="_grid_types_cell_selection_interfaces_d_.cellselectevent.html#data">data</a></p>
 					<ul>
-						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:163</li>
+						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:97</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Array of cell data values for all selected cells.
-						Contains the actual data from each selected cell.</p>
+						<p>Data for the selected cells.</p>
 					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>[]</p>
-						</dd>
-					</dl>
 				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface tsd-is-inherited">
@@ -2567,19 +2533,13 @@ img {
 				<aside class="tsd-sources">
 					<p>Inherited from <a href="_grid_types_cell_selection_interfaces_d_.cellselectevent.html">CellSelectEvent</a>.<a href="_grid_types_cell_selection_interfaces_d_.cellselectevent.html#event">event</a></p>
 					<ul>
-						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:170</li>
+						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:103</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>The browser event that triggered the cell selection.
-						Can be a mouse event (click, drag) or keyboard event (Shift+Arrow).</p>
+						<p>Browser event that triggered the selection.</p>
 					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>-</p>
-						</dd>
-					</dl>
 				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface tsd-is-inherited">
@@ -2589,19 +2549,13 @@ img {
 				<aside class="tsd-sources">
 					<p>Inherited from <a href="_grid_types_cell_selection_interfaces_d_.cellselectevent.html">CellSelectEvent</a>.<a href="_grid_types_cell_selection_interfaces_d_.cellselectevent.html#range">range</a></p>
 					<ul>
-						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:156</li>
+						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:91</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>The cell range if range selection was performed.
-						Present only when user selects multiple cells via drag or Shift+Click.</p>
+						<p>Selected range, when the selection covers multiple cells.</p>
 					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>undefined</p>
-						</dd>
-					</dl>
 				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface tsd-is-inherited">
@@ -2611,21 +2565,13 @@ img {
 				<aside class="tsd-sources">
 					<p>Inherited from <a href="_grid_types_cell_selection_interfaces_d_.cellselectevent.html">CellSelectEvent</a>.<a href="_grid_types_cell_selection_interfaces_d_.cellselectevent.html#selectedrowcells">selectedRowCells</a></p>
 					<ul>
-						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:187</li>
+						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:115</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Array of selected cells grouped by row in the format appropriate for the current selection mode.
-							In index-based mode: contains <code>{ rowIndex, cellIndexes }</code> format.
-							In data-based mode: contains <code>{ rowKey, fieldNames }</code> format.
-						Populated when cellPersistSelection is enabled or when working with persistent key values.</p>
+						<p>Selected cells grouped by row, when row-grouped selection data is available.</p>
 					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>undefined</p>
-						</dd>
-					</dl>
 				</div>
 			</section>
 		</section>

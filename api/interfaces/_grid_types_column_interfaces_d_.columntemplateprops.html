@@ -2419,7 +2419,7 @@ img {
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter">
 			<a href="_grid_types_column_interfaces_d_.valueaccessorprops.html" class="tsd-kind-icon">Value<wbr>Accessor<wbr>Props</a>
 		</li>
-		<li class=" tsd-kind-type-alias tsd-parent-kind-external-module tsd-is-private">
+		<li class=" tsd-kind-type-alias tsd-parent-kind-external-module">
 			<a href="../modules/_grid_types_column_interfaces_d_.html#customattributes" class="tsd-kind-icon">Custom<wbr>Attributes</a>
 		</li>
 		<li class=" tsd-kind-type-alias tsd-parent-kind-external-module tsd-has-type-parameter">
@@ -2432,9 +2432,7 @@ img {
 		<section class="tsd-panel tsd-comment">
 			<div class="tsd-comment tsd-typography">
 				<div class="lead">
-					<p>Represents the contextual properties passed to column template functions in the Syncfusion React Data Grid.
-						Enables dynamic rendering of custom cell content by providing access to row data, column metadata, and row index.
-					Commonly used in template-based columns to implement flexible and user-defined cell rendering logic.</p>
+					<p>Provides row data, column metadata, and row position to a cell template.</p>
 				</div>
 			</div>
 		</section>
@@ -2478,13 +2476,10 @@ img {
 				<div class="tsd-signature tsd-kind-icon">change<wbr>Highlight<wbr>Context<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{ </span>aggregateChange<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-symbol">{ </span>currentDisplayValue<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">unknown</span><span class="tsd-signature-symbol">; </span>currentValue<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">unknown</span><span class="tsd-signature-symbol">; </span>previousDisplayValue<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">unknown</span><span class="tsd-signature-symbol">; </span>previousValue<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">unknown</span><span class="tsd-signature-symbol"> }</span><span class="tsd-signature-symbol">; </span>fadeDuration<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">; </span>gridId<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">; </span>rowKey<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">number</span><span class="tsd-signature-symbol"> }</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/column.interfaces.d.ts:718</li>
+						<li>Defined in src/grid/types/column.interfaces.d.ts:713</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Internal Grid context used by built-in change templates.</p>
-					</div>
 				</div>
 				<div class="tsd-type-declaration">
 					<h4>Type declaration</h4>
@@ -2492,33 +2487,44 @@ img {
 						<li class="tsd-parameter">
 							<h5><span class="tsd-flag ts-flagOptional">Optional</span> <span class="tsd-flag ts-flagPrivate">Private</span> aggregate<wbr>Change<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-symbol">{ </span>currentDisplayValue<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">unknown</span><span class="tsd-signature-symbol">; </span>currentValue<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">unknown</span><span class="tsd-signature-symbol">; </span>previousDisplayValue<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">unknown</span><span class="tsd-signature-symbol">; </span>previousValue<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">unknown</span><span class="tsd-signature-symbol"> }</span></h5>
 							<div class="tsd-comment tsd-typography">
-								<div class="lead">
-									<p>Aggregate transition values for built-in change templates.</p>
-								</div>
 							</div>
 							<ul class="tsd-parameters">
 								<li class="tsd-parameter">
-									<h5>current<wbr>Display<wbr>Value<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">unknown</span></h5>
+									<h5><span class="tsd-flag ts-flagPrivate">Private</span> current<wbr>Display<wbr>Value<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">unknown</span></h5>
+									<div class="tsd-comment tsd-typography">
+									</div>
 								</li>
 								<li class="tsd-parameter">
-									<h5>current<wbr>Value<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">unknown</span></h5>
+									<h5><span class="tsd-flag ts-flagPrivate">Private</span> current<wbr>Value<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">unknown</span></h5>
+									<div class="tsd-comment tsd-typography">
+									</div>
 								</li>
 								<li class="tsd-parameter">
-									<h5>previous<wbr>Display<wbr>Value<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">unknown</span></h5>
+									<h5><span class="tsd-flag ts-flagPrivate">Private</span> previous<wbr>Display<wbr>Value<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">unknown</span></h5>
+									<div class="tsd-comment tsd-typography">
+									</div>
 								</li>
 								<li class="tsd-parameter">
-									<h5>previous<wbr>Value<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">unknown</span></h5>
+									<h5><span class="tsd-flag ts-flagPrivate">Private</span> previous<wbr>Value<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">unknown</span></h5>
+									<div class="tsd-comment tsd-typography">
+									</div>
 								</li>
 							</ul>
 						</li>
 						<li class="tsd-parameter">
-							<h5>fade<wbr>Duration<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">number</span></h5>
+							<h5><span class="tsd-flag ts-flagPrivate">Private</span> fade<wbr>Duration<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">number</span></h5>
+							<div class="tsd-comment tsd-typography">
+							</div>
 						</li>
 						<li class="tsd-parameter">
-							<h5>grid<wbr>Id<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">string</span></h5>
+							<h5><span class="tsd-flag ts-flagPrivate">Private</span> grid<wbr>Id<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">string</span></h5>
+							<div class="tsd-comment tsd-typography">
+							</div>
 						</li>
 						<li class="tsd-parameter">
-							<h5><span class="tsd-flag ts-flagOptional">Optional</span> row<wbr>Key<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">number</span></h5>
+							<h5><span class="tsd-flag ts-flagOptional">Optional</span> <span class="tsd-flag ts-flagPrivate">Private</span> row<wbr>Key<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">number</span></h5>
+							<div class="tsd-comment tsd-typography">
+							</div>
 						</li>
 					</ul>
 				</div>
@@ -2529,7 +2535,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">column<span class="tsd-signature-symbol">:</span> <a href="_grid_types_column_interfaces_d_.columnprops.html" class="tsd-signature-type">ColumnProps</a></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/column.interfaces.d.ts:705</li>
+						<li>Defined in src/grid/types/column.interfaces.d.ts:703</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2550,7 +2556,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">data<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">T</span><span class="tsd-signature-symbol"> | </span><a href="_grid_types_grouping_interfaces_d_.groupeddata.html" class="tsd-signature-type">GroupedData</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">&gt;</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/column.interfaces.d.ts:698</li>
+						<li>Defined in src/grid/types/column.interfaces.d.ts:695</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2571,7 +2577,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">row<wbr>Index<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/column.interfaces.d.ts:712</li>
+						<li>Defined in src/grid/types/column.interfaces.d.ts:711</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">

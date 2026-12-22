@@ -2390,13 +2390,13 @@ img {
 				<li class=" tsd-kind-property tsd-parent-kind-interface">
 					<a href="_grid_types_sort_interfaces_d_.sortevent.html#field" class="tsd-kind-icon">field</a>
 				</li>
-				<li class=" tsd-kind-property tsd-parent-kind-interface tsd-is-inherited tsd-is-private">
+				<li class=" tsd-kind-property tsd-parent-kind-interface tsd-is-inherited">
 					<a href="_grid_types_sort_interfaces_d_.sortevent.html#name" class="tsd-kind-icon">name</a>
 				</li>
-				<li class=" tsd-kind-property tsd-parent-kind-interface tsd-is-inherited tsd-is-private">
+				<li class=" tsd-kind-property tsd-parent-kind-interface tsd-is-inherited">
 					<a href="_grid_types_sort_interfaces_d_.sortevent.html#requesttype" class="tsd-kind-icon">request<wbr>Type</a>
 				</li>
-				<li class=" tsd-kind-property tsd-parent-kind-interface tsd-is-inherited tsd-is-private">
+				<li class=" tsd-kind-property tsd-parent-kind-interface tsd-is-inherited">
 					<a href="_grid_types_sort_interfaces_d_.sortevent.html#type" class="tsd-kind-icon">type</a>
 				</li>
 			</ul>
@@ -2414,7 +2414,7 @@ img {
 		<section class="tsd-panel tsd-comment">
 			<div class="tsd-comment tsd-typography">
 				<div class="lead">
-					<p>Represents event arguments for sort complete events in the Data Grid.
+					<p>Represents event arguments for the completed-sort callback in the Data Grid.
 						Provides details about the completed sort operation, including column and direction.
 					Used to handle post-sort logic or UI updates in the grid header.</p>
 				</div>
@@ -2446,9 +2446,9 @@ img {
 							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_grid_types_sort_interfaces_d_.sortevent.html#direction" class="tsd-kind-icon">direction</a></li>
 							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_grid_types_sort_interfaces_d_.sortevent.html#event" class="tsd-kind-icon">event</a></li>
 							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_grid_types_sort_interfaces_d_.sortevent.html#field" class="tsd-kind-icon">field</a></li>
-							<li class="tsd-kind-property tsd-parent-kind-interface tsd-is-inherited tsd-is-private"><a href="_grid_types_sort_interfaces_d_.sortevent.html#name" class="tsd-kind-icon">name</a></li>
-							<li class="tsd-kind-property tsd-parent-kind-interface tsd-is-inherited tsd-is-private"><a href="_grid_types_sort_interfaces_d_.sortevent.html#requesttype" class="tsd-kind-icon">request<wbr>Type</a></li>
-							<li class="tsd-kind-property tsd-parent-kind-interface tsd-is-inherited tsd-is-private"><a href="_grid_types_sort_interfaces_d_.sortevent.html#type" class="tsd-kind-icon">type</a></li>
+							<li class="tsd-kind-property tsd-parent-kind-interface tsd-is-inherited"><a href="_grid_types_sort_interfaces_d_.sortevent.html#name" class="tsd-kind-icon">name</a></li>
+							<li class="tsd-kind-property tsd-parent-kind-interface tsd-is-inherited"><a href="_grid_types_sort_interfaces_d_.sortevent.html#requesttype" class="tsd-kind-icon">request<wbr>Type</a></li>
+							<li class="tsd-kind-property tsd-parent-kind-interface tsd-is-inherited"><a href="_grid_types_sort_interfaces_d_.sortevent.html#type" class="tsd-kind-icon">type</a></li>
 						</ul>
 					</section>
 				</div>
@@ -2462,7 +2462,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">action<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> | </span><a href="../enums/_grid_types_enum_d_.actiontype.html" class="tsd-signature-type">ActionType</a></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/sort.interfaces.d.ts:112</li>
+						<li>Defined in src/grid/types/sort.interfaces.d.ts:121</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2485,20 +2485,10 @@ img {
 				<aside class="tsd-sources">
 					<p>Overrides <a href="_grid_types_grid_interfaces_d_.columnchooserapplyevent.html">ColumnChooserApplyEvent</a>.<a href="_grid_types_grid_interfaces_d_.columnchooserapplyevent.html#cancel">cancel</a></p>
 					<ul>
-						<li>Defined in src/grid/types/sort.interfaces.d.ts:104</li>
+						<li>Defined in src/grid/types/sort.interfaces.d.ts:112</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Allows cancellation of the sort action before it is applied.
-							When set to true, prevents the sort operation from executing, useful for validation or conditional logic.
-						Typically used in event handlers to control sorting behavior.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>false</p>
-						</dd>
-					</dl>
 				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
@@ -2507,7 +2497,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">columns<span class="tsd-signature-symbol">:</span> <a href="_grid_types_sort_interfaces_d_.sortdescriptor.html" class="tsd-signature-type">SortDescriptor</a><span class="tsd-signature-symbol">[]</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/sort.interfaces.d.ts:120</li>
+						<li>Defined in src/grid/types/sort.interfaces.d.ts:130</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2529,7 +2519,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">direction<span class="tsd-signature-symbol">:</span> <a href="../enums/_grid_types_enum_d_.sortdirection.html" class="tsd-signature-type">SortDirection</a><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">string</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/sort.interfaces.d.ts:85</li>
+						<li>Defined in src/grid/types/sort.interfaces.d.ts:99</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2550,7 +2540,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">event<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">MouseEvent</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">KeyboardEvent</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/sort.interfaces.d.ts:95</li>
+						<li>Defined in src/grid/types/sort.interfaces.d.ts:110</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2573,7 +2563,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">field<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/sort.interfaces.d.ts:78</li>
+						<li>Defined in src/grid/types/sort.interfaces.d.ts:91</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2589,27 +2579,25 @@ img {
 					</dl>
 				</div>
 			</section>
-			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface tsd-is-inherited tsd-is-private">
+			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface tsd-is-inherited">
 				<a name="name" class="tsd-anchor"></a>
-				<h3><span class="tsd-flag ts-flagOptional">Optional</span> <span class="tsd-flag ts-flagPrivate">Private</span> name</h3>
+				<h3><span class="tsd-flag ts-flagOptional">Optional</span> name</h3>
 				<div class="tsd-signature tsd-kind-icon">name<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div>
 				<aside class="tsd-sources">
 					<p>Inherited from <a href="_grid_types_filter_interfaces_d_.filterevent.html">FilterEvent</a>.<a href="_grid_types_filter_interfaces_d_.filterevent.html#name">name</a></p>
 					<ul>
-						<li>Defined in src/grid/types/grid.interfaces.ts:6371</li>
+						<li>Defined in src/grid/types/grid.interfaces.ts:6894</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-				</div>
 			</section>
-			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface tsd-is-inherited tsd-is-private">
+			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface tsd-is-inherited">
 				<a name="requesttype" class="tsd-anchor"></a>
-				<h3><span class="tsd-flag ts-flagOptional">Optional</span> <span class="tsd-flag ts-flagPrivate">Private</span> request<wbr>Type</h3>
+				<h3><span class="tsd-flag ts-flagOptional">Optional</span> request<wbr>Type</h3>
 				<div class="tsd-signature tsd-kind-icon">request<wbr>Type<span class="tsd-signature-symbol">:</span> <a href="../modules/_grid_types_enum_d_.html#action" class="tsd-signature-type">Action</a></div>
 				<aside class="tsd-sources">
 					<p>Inherited from <a href="_grid_types_filter_interfaces_d_.filterevent.html">FilterEvent</a>.<a href="_grid_types_filter_interfaces_d_.filterevent.html#requesttype">requestType</a></p>
 					<ul>
-						<li>Defined in src/grid/types/grid.interfaces.ts:6357</li>
+						<li>Defined in src/grid/types/grid.interfaces.ts:6883</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2618,14 +2606,14 @@ img {
 					</div>
 				</div>
 			</section>
-			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface tsd-is-inherited tsd-is-private">
+			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface tsd-is-inherited">
 				<a name="type" class="tsd-anchor"></a>
-				<h3><span class="tsd-flag ts-flagOptional">Optional</span> <span class="tsd-flag ts-flagPrivate">Private</span> type</h3>
+				<h3><span class="tsd-flag ts-flagOptional">Optional</span> type</h3>
 				<div class="tsd-signature tsd-kind-icon">type<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div>
 				<aside class="tsd-sources">
 					<p>Inherited from <a href="_grid_types_filter_interfaces_d_.filterevent.html">FilterEvent</a>.<a href="_grid_types_filter_interfaces_d_.filterevent.html#type">type</a></p>
 					<ul>
-						<li>Defined in src/grid/types/grid.interfaces.ts:6363</li>
+						<li>Defined in src/grid/types/grid.interfaces.ts:6888</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">

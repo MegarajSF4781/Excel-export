@@ -2393,7 +2393,7 @@ img {
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
 			<a href="_grid_types_pivot_interfaces_d_.pivotresultcolumn.html" class="tsd-kind-icon">Pivot<wbr>Result<wbr>Column</a>
 		</li>
-		<li class="current tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
+		<li class="current tsd-kind-interface tsd-parent-kind-external-module">
 			<a href="_grid_types_pivot_interfaces_d_.pivotresultrow.html" class="tsd-kind-icon">Pivot<wbr>Result<wbr>Row</a>
 			<ul>
 				<li class=" tsd-kind-property tsd-parent-kind-interface">
@@ -2449,10 +2449,10 @@ img {
 		<li class=" tsd-kind-type-alias tsd-parent-kind-external-module">
 			<a href="../modules/_grid_types_pivot_interfaces_d_.html#pivoterrorcode" class="tsd-kind-icon">Pivot<wbr>Error<wbr>Code</a>
 		</li>
-		<li class=" tsd-kind-type-alias tsd-parent-kind-external-module">
+		<li class=" tsd-kind-type-alias tsd-parent-kind-external-module tsd-is-private">
 			<a href="../modules/_grid_types_pivot_interfaces_d_.html#pivotresultcolumnid" class="tsd-kind-icon">Pivot<wbr>Result<wbr>Column<wbr>Id</a>
 		</li>
-		<li class=" tsd-kind-type-alias tsd-parent-kind-external-module">
+		<li class=" tsd-kind-type-alias tsd-parent-kind-external-module tsd-is-private">
 			<a href="../modules/_grid_types_pivot_interfaces_d_.html#pivotresultrowid" class="tsd-kind-icon">Pivot<wbr>Result<wbr>Row<wbr>Id</a>
 		</li>
 		<li class=" tsd-kind-event tsd-parent-kind-external-module tsd-has-type-parameter">
@@ -2469,7 +2469,7 @@ img {
 			<div class="tsd-comment tsd-typography">
 				<div class="lead">
 					<p>Defines one rendered row in the pivot result set.
-					Represents a hierarchy node, total row, or leaf node created by the underlying pivot engine.</p>
+					Represents a hierarchy node, subtotal, grand total, or leaf row that can be inspected in pivot templates.</p>
 				</div>
 			</div>
 		</section>
@@ -2510,12 +2510,12 @@ img {
 				<div class="tsd-signature tsd-kind-icon">cells<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Readonly</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">Record</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">number</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">undefined</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">&gt;</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pivot.interfaces.d.ts:329</li>
+						<li>Defined in src/grid/types/pivot.interfaces.d.ts:470</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Aggregated cell values keyed by generated measure identifiers.</p>
+						<p>Aggregated values keyed by the generated value-column identifiers.</p>
 					</div>
 				</div>
 			</section>
@@ -2525,13 +2525,13 @@ img {
 				<div class="tsd-signature tsd-kind-icon">grand<wbr>Total<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pivot.interfaces.d.ts:325</li>
+						<li>Defined in src/grid/types/pivot.interfaces.d.ts:464</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Compatibility flag retained for the current renderer.
-						Prefer <code>totalKind</code> for new integrations.</p>
+						<p>Indicates whether this row represents the grand total.
+						Use <code>totalKind</code> to distinguish detail rows, subtotals, and grand totals.</p>
 					</div>
 				</div>
 			</section>
@@ -2541,7 +2541,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">has<wbr>Children<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pivot.interfaces.d.ts:316</li>
+						<li>Defined in src/grid/types/pivot.interfaces.d.ts:451</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2556,12 +2556,12 @@ img {
 				<div class="tsd-signature tsd-kind-icon">id<span class="tsd-signature-symbol">:</span> <a href="../modules/_grid_types_pivot_interfaces_d_.html#pivotresultrowid" class="tsd-signature-type">PivotResultRowId</a></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pivot.interfaces.d.ts:296</li>
+						<li>Defined in src/grid/types/pivot.interfaces.d.ts:421</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Generated row identifier for the current result row.</p>
+						<p>Generated identifier for this row in the current pivot result.</p>
 					</div>
 				</div>
 			</section>
@@ -2571,7 +2571,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">label<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pivot.interfaces.d.ts:300</li>
+						<li>Defined in src/grid/types/pivot.interfaces.d.ts:427</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2586,12 +2586,12 @@ img {
 				<div class="tsd-signature tsd-kind-icon">level<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pivot.interfaces.d.ts:308</li>
+						<li>Defined in src/grid/types/pivot.interfaces.d.ts:439</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Depth of the current row within the hierarchy.</p>
+						<p>Zero-based depth of this row in the row hierarchy.</p>
 					</div>
 				</div>
 			</section>
@@ -2601,12 +2601,12 @@ img {
 				<div class="tsd-signature tsd-kind-icon">parent<wbr>Id<span class="tsd-signature-symbol">:</span> <a href="../modules/_grid_types_pivot_interfaces_d_.html#pivotresultrowid" class="tsd-signature-type">PivotResultRowId</a></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pivot.interfaces.d.ts:312</li>
+						<li>Defined in src/grid/types/pivot.interfaces.d.ts:445</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Parent row identifier when the current row is nested below a higher-level hierarchy node.</p>
+						<p>Generated identifier of the parent row, when this row is nested.</p>
 					</div>
 				</div>
 			</section>
@@ -2616,12 +2616,12 @@ img {
 				<div class="tsd-signature tsd-kind-icon">path<span class="tsd-signature-symbol">:</span> <a href="../modules/_grid_types_pivot_contracts_d_.html#pivotaxispath" class="tsd-signature-type">PivotAxisPath</a></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pivot.interfaces.d.ts:304</li>
+						<li>Defined in src/grid/types/pivot.interfaces.d.ts:433</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Engine path that identifies the current hierarchy position.</p>
+						<p>Row-dimension members that make up this hierarchy path.</p>
 					</div>
 				</div>
 			</section>
@@ -2631,12 +2631,12 @@ img {
 				<div class="tsd-signature tsd-kind-icon">total<wbr>Kind<span class="tsd-signature-symbol">:</span> <a href="../modules/_grid_types_pivot_contracts_d_.html#pivottotalkind" class="tsd-signature-type">PivotTotalKind</a></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pivot.interfaces.d.ts:320</li>
+						<li>Defined in src/grid/types/pivot.interfaces.d.ts:457</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Summary kind for the current row when it represents a total or subtotal.</p>
+						<p>Indicates whether this row is a detail row, subtotal, or grand total.</p>
 					</div>
 				</div>
 			</section>

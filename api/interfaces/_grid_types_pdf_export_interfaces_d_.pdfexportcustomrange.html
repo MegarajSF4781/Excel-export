@@ -2375,7 +2375,7 @@ img {
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
 			<a href="_grid_types_pdf_export_interfaces_d_.pdfcellimage.html" class="tsd-kind-icon">Pdf<wbr>Cell<wbr>Image</a>
 		</li>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
 			<a href="_grid_types_pdf_export_interfaces_d_.pdfcellstyle.html" class="tsd-kind-icon">Pdf<wbr>Cell<wbr>Style</a>
 		</li>
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
@@ -2387,7 +2387,7 @@ img {
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter">
 			<a href="_grid_types_pdf_export_interfaces_d_.pdfexportbeforeevent.html" class="tsd-kind-icon">Pdf<wbr>Export<wbr>Before<wbr>Event</a>
 		</li>
-		<li class="current tsd-kind-interface tsd-parent-kind-external-module">
+		<li class="current tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
 			<a href="_grid_types_pdf_export_interfaces_d_.pdfexportcustomrange.html" class="tsd-kind-icon">Pdf<wbr>Export<wbr>Custom<wbr>Range</a>
 			<ul>
 				<li class=" tsd-kind-property tsd-parent-kind-interface">
@@ -2455,23 +2455,6 @@ img {
 	<div class="content-wrap">
 		<section class="tsd-panel tsd-comment">
 			<div class="tsd-comment tsd-typography">
-				<div class="lead">
-					<p>Specifies a custom row range for PDF export.
-					Used in conjunction with <code>PdfExportSettings.range</code> set to <code>Custom</code> to specify exact row boundaries.</p>
-				</div>
-				<dl class="tsd-comment-tags">
-					<dt>example</dt>
-					<dd><pre><code class="language-tsx">const customRange: PdfExportCustomRange = {
-  startRow: 10,
-  endRow: 25
-};
-
-const config: PdfExportSettings = {
-  range: &#39;Custom&#39;,
-  customRange: customRange
-};</code></pre>
-					</dd>
-				</dl>
 			</div>
 		</section>
 		<section class="tsd-panel tsd-hierarchy">
@@ -2504,14 +2487,9 @@ const config: PdfExportSettings = {
 				<div class="tsd-signature tsd-kind-icon">end<wbr>Row<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:340</li>
+						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:179</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Zero-based index of the last row to include in the export range (inclusive).</p>
-					</div>
-				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
 				<a name="startrow" class="tsd-anchor"></a>
@@ -2519,14 +2497,9 @@ const config: PdfExportSettings = {
 				<div class="tsd-signature tsd-kind-icon">start<wbr>Row<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:334</li>
+						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:178</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Zero-based index of the first row to include in the export range.</p>
-					</div>
-				</div>
 			</section>
 		</section>
 		<footer class="with-border-bottom">

@@ -2372,7 +2372,7 @@ img {
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private">
 			<a href="_grid_types_autofill_interfaces_d_.autofillprops.html" class="tsd-kind-icon">Auto<wbr>Fill<wbr>Props</a>
 		</li>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
 			<a href="_grid_types_autofill_interfaces_d_.autofillrange.html" class="tsd-kind-icon">Auto<wbr>Fill<wbr>Range</a>
 		</li>
 		<li class="current tsd-kind-interface tsd-parent-kind-external-module">
@@ -2395,7 +2395,7 @@ img {
 				</li>
 			</ul>
 		</li>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
 			<a href="_grid_types_autofill_interfaces_d_.autofilltarget.html" class="tsd-kind-icon">Auto<wbr>Fill<wbr>Target</a>
 		</li>
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter">
@@ -2416,7 +2416,7 @@ img {
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
 			<a href="_grid_types_autofill_interfaces_d_.seriespattern.html" class="tsd-kind-icon">Series<wbr>Pattern</a>
 		</li>
-		<li class=" tsd-kind-type-alias tsd-parent-kind-external-module tsd-has-type-parameter">
+		<li class=" tsd-kind-type-alias tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private">
 			<a href="../modules/_grid_types_autofill_interfaces_d_.html#autofillmoduletype" class="tsd-kind-icon">Auto<wbr>Fill<wbr>Module<wbr>Type</a>
 		</li>
 		<li class=" tsd-kind-type-alias tsd-parent-kind-external-module tsd-is-private">
@@ -2429,6 +2429,18 @@ img {
 </nav>
 <div class="container container-main">
 	<div class="content-wrap">
+		<section class="tsd-panel tsd-comment">
+			<div class="tsd-comment tsd-typography">
+				<div class="lead">
+					<p>Configures cell autofill behavior and custom fill values.</p>
+				</div>
+				<dl class="tsd-comment-tags">
+					<dt>default</dt>
+					<dd><p>{ enabled: false, allowedDirection: &#39;both&#39; }</p>
+					</dd>
+				</dl>
+			</div>
+		</section>
 		<section class="tsd-panel tsd-hierarchy">
 			<h3>Hierarchy</h3>
 			<ul class="tsd-hierarchy">
@@ -2462,27 +2474,22 @@ img {
 				<div class="tsd-signature tsd-kind-icon">allowed<wbr>Direction<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">"row"</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">"column"</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">"both"</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/autofill.interfaces.d.ts:249</li>
+						<li>Defined in src/grid/types/autofill.interfaces.d.ts:242</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Specifies which axes are allowed for cell fill operations.</p>
-						<ul>
-							<li>&#39;row&#39;: Allows horizontal fill only (left and right).</li>
-							<li>&#39;column&#39;: Allows vertical fill only (up and down).</li>
-							<li>&#39;both&#39;: Allows fill in all directions.</li>
-						</ul>
+						<p>Specifies the allowed fill axes: horizontal, vertical, or both.</p>
 					</div>
 					<dl class="tsd-comment-tags">
 						<dt>default</dt>
 						<dd><p>&#39;both&#39;</p>
 						</dd>
 						<dt>example</dt>
-						<dd><pre><code class="language-tsx">// Allow only vertical fill
-&lt;Grid
+						<dd><pre><code class="language-tsx">&lt;Grid
   editSettings={{ allowEdit: true }}
-  cellFillSettings={{ isEnabled: true, allowedDirection: &#39;column&#39; }}
+  selectionSettings={{ type: &#39;Cell&#39; }}
+  autoFillSettings={{ enabled: true, allowedDirection: &#39;column&#39; }}
 /&gt;</code></pre>
 						</dd>
 					</dl>
@@ -2494,14 +2501,13 @@ img {
 				<div class="tsd-signature tsd-kind-icon">enabled<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/autofill.interfaces.d.ts:231</li>
+						<li>Defined in src/grid/types/autofill.interfaces.d.ts:226</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Enables or disables the cell fill feature in the grid.
-							When enabled, users can drag from selected cells to fill adjacent cells with patterns or sequences.
-						Requires cell selection to be active and editing to be enabled.</p>
+						<p>Enables dragging from selected cells to fill adjacent cells.
+						Cell selection and editing must also be enabled.</p>
 					</div>
 					<dl class="tsd-comment-tags">
 						<dt>default</dt>
@@ -2510,7 +2516,8 @@ img {
 						<dt>example</dt>
 						<dd><pre><code class="language-tsx">&lt;Grid
   editSettings={{ allowEdit: true }}
-  cellFillSettings={{ enabled: true }}
+  selectionSettings={{ type: &#39;Cell&#39; }}
+  autoFillSettings={{ enabled: true }}
 /&gt;</code></pre>
 						</dd>
 					</dl>
@@ -2522,31 +2529,29 @@ img {
 				<div class="tsd-signature tsd-kind-icon">exclude<wbr>From<wbr>Auto<wbr>Fill<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>fieldName<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/autofill.interfaces.d.ts:329</li>
+						<li>Defined in src/grid/types/autofill.interfaces.d.ts:313</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Determines whether a specific column should be excluded from autofill operations.
-							When a column is marked as skipped, its cells retain their existing values and do not participate in fill operations.
-						Called during autofill processing for each column in the selection.</p>
+						<p>Determines whether autofill skips a column.</p>
 					</div>
 					<dl class="tsd-comment-tags">
 						<dt>param</dt>
-						<dd><p>The column field name being evaluated</p>
+						<dd><p>Column field name being evaluated</p>
 						</dd>
 						<dt>returns</dt>
-						<dd><p>True to skip autofill for this column, false to include in autofill</p>
+						<dd><p><code>true</code> to skip the column</p>
 						</dd>
 						<dt>default</dt>
-						<dd><p>false (all columns are filled by default)</p>
+						<dd><p>false</p>
 						</dd>
 						<dt>example</dt>
-						<dd><pre><code class="language-tsx">// Skip autofill for Country column, preserving existing values
-&lt;Grid
+						<dd><pre><code class="language-tsx">&lt;Grid
   editSettings={{ allowEdit: true }}
-  cellFillSettings={{
-    isEnabled: true,
+  selectionSettings={{ type: &#39;Cell&#39; }}
+  autoFillSettings={{
+    enabled: true,
     excludeFromAutoFill: (fieldName) =&gt; {
       return fieldName === &#39;Country&#39;;
     }
@@ -2583,42 +2588,17 @@ img {
 				<div class="tsd-signature tsd-kind-icon">fill<wbr>Operation<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>args<span class="tsd-signature-symbol">: </span><a href="_grid_types_autofill_interfaces_d_.cellfilloperationargs.html" class="tsd-signature-type">CellFillOperationArgs</a><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><a href="../modules/_grid_types_interfaces_d_.html#valuetype" class="tsd-signature-type">ValueType</a><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">false</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/autofill.interfaces.d.ts:304</li>
+						<li>Defined in src/grid/types/autofill.interfaces.d.ts:289</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Custom callback to override default fill value logic.
-							Called for each destination cell to determine what value should be filled.
-						Return the fill value, or return false to use the default algorithm.</p>
+						<p>Returns a custom value for each destination cell.
+						Return <code>false</code> to use the default fill behavior.</p>
 					</div>
 					<dl class="tsd-comment-tags">
 						<dt>param</dt>
-						<dd><p>Fill operation arguments</p>
-						</dd>
-						<dt>param</dt>
-						<dd><p>Destination cell being filled</p>
-						</dd>
-						<dt>param</dt>
-						<dd><p>Position index in the fill sequence (0-based)</p>
-						</dd>
-						<dt>param</dt>
-						<dd><p>Source selection data</p>
-						</dd>
-						<dt>param</dt>
-						<dd><p>The range being filled</p>
-						</dd>
-						<dt>param</dt>
-						<dd><p>Field name associated with the source value being used for this fill calculation.</p>
-						</dd>
-						<dt>param</dt>
-						<dd><p>Current source value used for calculating the destination value.</p>
-						</dd>
-						<dt>param</dt>
-						<dd><p>All source values from the selected range for the current field.</p>
-						</dd>
-						<dt>param</dt>
-						<dd><p>Column definition associated with the current field.</p>
+						<dd><p>Details of the active fill operation</p>
 						</dd>
 						<dt>returns</dt>
 						<dd><p>Value to fill, or false for default behavior</p>
@@ -2626,8 +2606,9 @@ img {
 						<dt>example</dt>
 						<dd><pre><code class="language-tsx">&lt;Grid
   editSettings={{ allowEdit: true }}
-  cellFillSettings={{
-    isEnabled: true,
+  selectionSettings={{ type: &#39;Cell&#39; }}
+  autoFillSettings={{
+    enabled: true,
     fillOperation: (args) =&gt; {
       if (args.fieldName !== &#39;DayOfWeek&#39;) {
         return false;
@@ -2672,24 +2653,22 @@ img {
 				<div class="tsd-signature tsd-kind-icon">prevent<wbr>Backward<wbr>Fill<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/autofill.interfaces.d.ts:266</li>
+						<li>Defined in src/grid/types/autofill.interfaces.d.ts:258</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Determines whether to clear cells when reducing the fill range.
-							When false (default), dragging backward clears the previously filled cells to null.
-						When true, can&#39;t drag backward to reduce the range.</p>
+						<p>Prevents reducing the fill range by dragging backward.</p>
 					</div>
 					<dl class="tsd-comment-tags">
 						<dt>default</dt>
 						<dd><p>false</p>
 						</dd>
 						<dt>example</dt>
-						<dd><pre><code class="language-tsx">// Preserve values when user drags backward to reduce range
-&lt;Grid
+						<dd><pre><code class="language-tsx">&lt;Grid
   editSettings={{ allowEdit: true }}
-  cellFillSettings={{ isEnabled: true, preventBackwardFill: false }}
+  selectionSettings={{ type: &#39;Cell&#39; }}
+  autoFillSettings={{ enabled: true, preventBackwardFill: true }}
 /&gt;</code></pre>
 						</dd>
 					</dl>

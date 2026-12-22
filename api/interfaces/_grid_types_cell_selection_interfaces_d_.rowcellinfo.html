@@ -2387,7 +2387,7 @@ img {
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private">
 			<a href="_grid_types_cell_selection_interfaces_d_.cellselectingevent.html" class="tsd-kind-icon">Cell<wbr>Selecting<wbr>Event</a>
 		</li>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
 			<a href="_grid_types_cell_selection_interfaces_d_.cellselectionmodel.html" class="tsd-kind-icon">Cell<wbr>Selection<wbr>Model</a>
 		</li>
 		<li class="current tsd-kind-interface tsd-parent-kind-external-module">
@@ -2411,9 +2411,7 @@ img {
 		<section class="tsd-panel tsd-comment">
 			<div class="tsd-comment tsd-typography">
 				<div class="lead">
-					<p>Represents cells selected for a specific row using primary key and field names, including cell values.
-						This is the standard format for all cell selection operations.
-					Selection persists across paging, sorting, filtering, and column visibility changes.</p>
+					<p>Describes the selected fields and optional values for one row.</p>
 				</div>
 			</div>
 		</section>
@@ -2448,19 +2446,13 @@ img {
 				<div class="tsd-signature tsd-kind-icon">data<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{}</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:92</li>
+						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:57</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Map of field names to their corresponding cell values for the selected cells in this row.
-						Each key is a field name and the value is the cell&#39;s data value.</p>
+						<p>Selected cell values keyed by field name.</p>
 					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>{}</p>
-						</dd>
-					</dl>
 				</div>
 				<div class="tsd-type-declaration">
 					<h4>Type declaration</h4>
@@ -2477,19 +2469,13 @@ img {
 				<div class="tsd-signature tsd-kind-icon">field<wbr>Names<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">[]</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:85</li>
+						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:51</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Array of field names (column identifiers) for the selected cells in this row.
-						Each string represents a column&#39;s field property.</p>
+						<p>Field names of the selected cells.</p>
 					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>[]</p>
-						</dd>
-					</dl>
 				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
@@ -2498,19 +2484,13 @@ img {
 				<div class="tsd-signature tsd-kind-icon">row<wbr>Key<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">number</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:78</li>
+						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:45</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>The primary key value of the row containing the selected cells.
-						Used to identify the row persistently across data operations.</p>
+						<p>Primary key of the row containing the selected cells.</p>
 					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>-</p>
-						</dd>
-					</dl>
 				</div>
 			</section>
 		</section>

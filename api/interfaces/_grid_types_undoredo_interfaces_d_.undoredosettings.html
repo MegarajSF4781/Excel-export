@@ -2363,13 +2363,13 @@ img {
 </header>
 <nav class="tsd-navigation secondary">
 	<ul>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
 			<a href="_grid_types_undoredo_interfaces_d_.redocompleteevent.html" class="tsd-kind-icon">Redo<wbr>Complete<wbr>Event</a>
 		</li>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
 			<a href="_grid_types_undoredo_interfaces_d_.redostartevent.html" class="tsd-kind-icon">Redo<wbr>Start<wbr>Event</a>
 		</li>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
 			<a href="_grid_types_undoredo_interfaces_d_.undocompleteevent.html" class="tsd-kind-icon">Undo<wbr>Complete<wbr>Event</a>
 		</li>
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private">
@@ -2392,7 +2392,7 @@ img {
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private">
 			<a href="_grid_types_undoredo_interfaces_d_.undoredostate.html" class="tsd-kind-icon">Undo<wbr>Redo<wbr>State</a>
 		</li>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
 			<a href="_grid_types_undoredo_interfaces_d_.undostartevent.html" class="tsd-kind-icon">Undo<wbr>Start<wbr>Event</a>
 		</li>
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
@@ -2407,10 +2407,6 @@ img {
 	<div class="content-wrap">
 		<section class="tsd-panel tsd-comment">
 			<div class="tsd-comment tsd-typography">
-				<div class="lead">
-					<p>Configuration settings for undo/redo behavior in the grid.
-					Extends EditSettings to add undo/redo-specific options.</p>
-				</div>
 			</div>
 		</section>
 		<section class="tsd-panel tsd-hierarchy">
@@ -2444,21 +2440,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">allow<wbr>Batch<wbr>Undo<wbr>Redo<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/undoredo.interfaces.d.ts:68</li>
+						<li>Defined in src/grid/types/undoredo.interfaces.d.ts:26</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Enables undo/redo of unsaved staged cell changes during batch editing.
-							Only effective when <code>allowBatchSave=true</code> and <code>allowUndoRedo=true</code>.
-						When false, batch cell edits are recorded only when the batch is committed.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>false</p>
-						</dd>
-					</dl>
-				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
 				<a name="allowundoredo" class="tsd-anchor"></a>
@@ -2466,20 +2450,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">allow<wbr>Undo<wbr>Redo<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/undoredo.interfaces.d.ts:60</li>
+						<li>Defined in src/grid/types/undoredo.interfaces.d.ts:25</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Enables undo/redo history tracking for grid operations.
-						When false, no history is recorded and undo/redo methods have no effect.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>false</p>
-						</dd>
-					</dl>
-				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
 				<a name="undoredolimit" class="tsd-anchor"></a>
@@ -2487,21 +2460,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">undo<wbr>Redo<wbr>Limit<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/undoredo.interfaces.d.ts:76</li>
+						<li>Defined in src/grid/types/undoredo.interfaces.d.ts:27</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Maximum number of undo actions to maintain in the history stack.
-							When exceeded, the oldest action is removed.
-						Non-positive or non-finite values normalize to the default.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>5</p>
-						</dd>
-					</dl>
-				</div>
 			</section>
 		</section>
 		<footer class="with-border-bottom">

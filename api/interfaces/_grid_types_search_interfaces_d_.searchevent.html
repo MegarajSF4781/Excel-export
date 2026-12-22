@@ -2363,10 +2363,10 @@ img {
 </header>
 <nav class="tsd-navigation secondary">
 	<ul>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
 			<a href="_grid_types_search_interfaces_d_.datecolumnmetadata.html" class="tsd-kind-icon">Date<wbr>Column<wbr>Metadata</a>
 		</li>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
 			<a href="_grid_types_search_interfaces_d_.datesearchmetadata.html" class="tsd-kind-icon">Date<wbr>Search<wbr>Metadata</a>
 		</li>
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
@@ -2378,16 +2378,16 @@ img {
 		<li class="current tsd-kind-interface tsd-parent-kind-external-module">
 			<a href="_grid_types_search_interfaces_d_.searchevent.html" class="tsd-kind-icon">Search<wbr>Event</a>
 			<ul>
-				<li class=" tsd-kind-property tsd-parent-kind-interface tsd-is-overwrite tsd-is-private">
+				<li class=" tsd-kind-property tsd-parent-kind-interface tsd-is-overwrite">
 					<a href="_grid_types_search_interfaces_d_.searchevent.html#cancel" class="tsd-kind-icon">cancel</a>
 				</li>
-				<li class=" tsd-kind-property tsd-parent-kind-interface tsd-is-inherited tsd-is-private">
+				<li class=" tsd-kind-property tsd-parent-kind-interface tsd-is-inherited">
 					<a href="_grid_types_search_interfaces_d_.searchevent.html#name" class="tsd-kind-icon">name</a>
 				</li>
-				<li class=" tsd-kind-property tsd-parent-kind-interface tsd-is-inherited tsd-is-private">
+				<li class=" tsd-kind-property tsd-parent-kind-interface tsd-is-inherited">
 					<a href="_grid_types_search_interfaces_d_.searchevent.html#requesttype" class="tsd-kind-icon">request<wbr>Type</a>
 				</li>
-				<li class=" tsd-kind-property tsd-parent-kind-interface tsd-is-inherited tsd-is-private">
+				<li class=" tsd-kind-property tsd-parent-kind-interface tsd-is-inherited">
 					<a href="_grid_types_search_interfaces_d_.searchevent.html#type" class="tsd-kind-icon">type</a>
 				</li>
 				<li class=" tsd-kind-property tsd-parent-kind-interface">
@@ -2437,10 +2437,10 @@ img {
 					<section class="tsd-index-section ">
 						<h3>Properties</h3>
 						<ul class="tsd-index-list">
-							<li class="tsd-kind-property tsd-parent-kind-interface tsd-is-overwrite tsd-is-private"><a href="_grid_types_search_interfaces_d_.searchevent.html#cancel" class="tsd-kind-icon">cancel</a></li>
-							<li class="tsd-kind-property tsd-parent-kind-interface tsd-is-inherited tsd-is-private"><a href="_grid_types_search_interfaces_d_.searchevent.html#name" class="tsd-kind-icon">name</a></li>
-							<li class="tsd-kind-property tsd-parent-kind-interface tsd-is-inherited tsd-is-private"><a href="_grid_types_search_interfaces_d_.searchevent.html#requesttype" class="tsd-kind-icon">request<wbr>Type</a></li>
-							<li class="tsd-kind-property tsd-parent-kind-interface tsd-is-inherited tsd-is-private"><a href="_grid_types_search_interfaces_d_.searchevent.html#type" class="tsd-kind-icon">type</a></li>
+							<li class="tsd-kind-property tsd-parent-kind-interface tsd-is-overwrite"><a href="_grid_types_search_interfaces_d_.searchevent.html#cancel" class="tsd-kind-icon">cancel</a></li>
+							<li class="tsd-kind-property tsd-parent-kind-interface tsd-is-inherited"><a href="_grid_types_search_interfaces_d_.searchevent.html#name" class="tsd-kind-icon">name</a></li>
+							<li class="tsd-kind-property tsd-parent-kind-interface tsd-is-inherited"><a href="_grid_types_search_interfaces_d_.searchevent.html#requesttype" class="tsd-kind-icon">request<wbr>Type</a></li>
+							<li class="tsd-kind-property tsd-parent-kind-interface tsd-is-inherited"><a href="_grid_types_search_interfaces_d_.searchevent.html#type" class="tsd-kind-icon">type</a></li>
 							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_grid_types_search_interfaces_d_.searchevent.html#value" class="tsd-kind-icon">value</a></li>
 						</ul>
 					</section>
@@ -2449,50 +2449,41 @@ img {
 		</section>
 		<section class="tsd-panel-group tsd-member-group ">
 			<h2>Properties</h2>
-			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface tsd-is-overwrite tsd-is-private">
+			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface tsd-is-overwrite">
 				<a name="cancel" class="tsd-anchor"></a>
-				<h3><span class="tsd-flag ts-flagOptional">Optional</span> <span class="tsd-flag ts-flagPrivate">Private</span> cancel</h3>
+				<h3><span class="tsd-flag ts-flagOptional">Optional</span> cancel</h3>
 				<div class="tsd-signature tsd-kind-icon">cancel<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<p>Overrides <a href="_grid_types_grid_interfaces_d_.columnchooserapplyevent.html">ColumnChooserApplyEvent</a>.<a href="_grid_types_grid_interfaces_d_.columnchooserapplyevent.html#cancel">cancel</a></p>
 					<ul>
-						<li>Defined in src/grid/types/search.interfaces.d.ts:203</li>
+						<li>Defined in src/grid/types/search.interfaces.d.ts:143</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Allows cancellation of the search action before it is executed.
-							When set to true, prevents the search from being applied, useful for validation or conditional logic.
-						Typically used in event handlers to control search behavior.</p>
+						<p>/** @private</p>
 					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>false</p>
-						</dd>
-					</dl>
 				</div>
 			</section>
-			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface tsd-is-inherited tsd-is-private">
+			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface tsd-is-inherited">
 				<a name="name" class="tsd-anchor"></a>
-				<h3><span class="tsd-flag ts-flagOptional">Optional</span> <span class="tsd-flag ts-flagPrivate">Private</span> name</h3>
+				<h3><span class="tsd-flag ts-flagOptional">Optional</span> name</h3>
 				<div class="tsd-signature tsd-kind-icon">name<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div>
 				<aside class="tsd-sources">
 					<p>Inherited from <a href="_grid_types_filter_interfaces_d_.filterevent.html">FilterEvent</a>.<a href="_grid_types_filter_interfaces_d_.filterevent.html#name">name</a></p>
 					<ul>
-						<li>Defined in src/grid/types/grid.interfaces.ts:6371</li>
+						<li>Defined in src/grid/types/grid.interfaces.ts:6894</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-				</div>
 			</section>
-			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface tsd-is-inherited tsd-is-private">
+			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface tsd-is-inherited">
 				<a name="requesttype" class="tsd-anchor"></a>
-				<h3><span class="tsd-flag ts-flagOptional">Optional</span> <span class="tsd-flag ts-flagPrivate">Private</span> request<wbr>Type</h3>
+				<h3><span class="tsd-flag ts-flagOptional">Optional</span> request<wbr>Type</h3>
 				<div class="tsd-signature tsd-kind-icon">request<wbr>Type<span class="tsd-signature-symbol">:</span> <a href="../modules/_grid_types_enum_d_.html#action" class="tsd-signature-type">Action</a></div>
 				<aside class="tsd-sources">
 					<p>Inherited from <a href="_grid_types_filter_interfaces_d_.filterevent.html">FilterEvent</a>.<a href="_grid_types_filter_interfaces_d_.filterevent.html#requesttype">requestType</a></p>
 					<ul>
-						<li>Defined in src/grid/types/grid.interfaces.ts:6357</li>
+						<li>Defined in src/grid/types/grid.interfaces.ts:6883</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2501,14 +2492,14 @@ img {
 					</div>
 				</div>
 			</section>
-			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface tsd-is-inherited tsd-is-private">
+			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface tsd-is-inherited">
 				<a name="type" class="tsd-anchor"></a>
-				<h3><span class="tsd-flag ts-flagOptional">Optional</span> <span class="tsd-flag ts-flagPrivate">Private</span> type</h3>
+				<h3><span class="tsd-flag ts-flagOptional">Optional</span> type</h3>
 				<div class="tsd-signature tsd-kind-icon">type<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div>
 				<aside class="tsd-sources">
 					<p>Inherited from <a href="_grid_types_filter_interfaces_d_.filterevent.html">FilterEvent</a>.<a href="_grid_types_filter_interfaces_d_.filterevent.html#type">type</a></p>
 					<ul>
-						<li>Defined in src/grid/types/grid.interfaces.ts:6363</li>
+						<li>Defined in src/grid/types/grid.interfaces.ts:6888</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2523,7 +2514,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">value<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/search.interfaces.d.ts:194</li>
+						<li>Defined in src/grid/types/search.interfaces.d.ts:140</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">

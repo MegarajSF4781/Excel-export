@@ -2366,10 +2366,10 @@ img {
 		<li class=" tsd-kind-variable tsd-parent-kind-external-module">
 			<a href="_grid_views_filtertoolpanel_d_.html#filtertoolpanel" class="tsd-kind-icon">Filter<wbr>Tool<wbr>Panel</a>
 		</li>
-		<li class=" tsd-kind-variable tsd-parent-kind-external-module">
+		<li class=" tsd-kind-variable tsd-parent-kind-external-module tsd-is-private">
 			<a href="_grid_views_filtertoolpanel_d_.html#getcolumnkey" class="tsd-kind-icon">get<wbr>Column<wbr>Key</a>
 		</li>
-		<li class=" tsd-kind-variable tsd-parent-kind-external-module">
+		<li class=" tsd-kind-variable tsd-parent-kind-external-module tsd-is-private">
 			<a href="_grid_views_filtertoolpanel_d_.html#getcolumnlabel" class="tsd-kind-icon">get<wbr>Column<wbr>Label</a>
 		</li>
 	</ul>
@@ -2384,8 +2384,8 @@ img {
 						<h3>Variables</h3>
 						<ul class="tsd-index-list">
 							<li class="tsd-kind-variable tsd-parent-kind-external-module"><a href="_grid_views_filtertoolpanel_d_.html#filtertoolpanel" class="tsd-kind-icon">Filter<wbr>Tool<wbr>Panel</a></li>
-							<li class="tsd-kind-variable tsd-parent-kind-external-module"><a href="_grid_views_filtertoolpanel_d_.html#getcolumnkey" class="tsd-kind-icon">get<wbr>Column<wbr>Key</a></li>
-							<li class="tsd-kind-variable tsd-parent-kind-external-module"><a href="_grid_views_filtertoolpanel_d_.html#getcolumnlabel" class="tsd-kind-icon">get<wbr>Column<wbr>Label</a></li>
+							<li class="tsd-kind-variable tsd-parent-kind-external-module tsd-is-private"><a href="_grid_views_filtertoolpanel_d_.html#getcolumnkey" class="tsd-kind-icon">get<wbr>Column<wbr>Key</a></li>
+							<li class="tsd-kind-variable tsd-parent-kind-external-module tsd-is-private"><a href="_grid_views_filtertoolpanel_d_.html#getcolumnlabel" class="tsd-kind-icon">get<wbr>Column<wbr>Label</a></li>
 						</ul>
 					</section>
 				</div>
@@ -2399,7 +2399,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">Filter<wbr>Tool<wbr>Panel<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">ReactElement</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/views/FilterToolPanel.d.ts:5</li>
+						<li>Defined in src/grid/views/FilterToolPanel.d.ts:19</li>
 					</ul>
 				</aside>
 				<div class="tsd-type-declaration">
@@ -2418,15 +2418,28 @@ img {
 					</ul>
 				</div>
 			</section>
-			<section class="tsd-panel tsd-member tsd-kind-variable tsd-parent-kind-external-module">
+			<section class="tsd-panel tsd-member tsd-kind-variable tsd-parent-kind-external-module tsd-is-private">
 				<a name="getcolumnkey" class="tsd-anchor"></a>
-				<h3><span class="tsd-flag ts-flagConst">Const</span> get<wbr>Column<wbr>Key</h3>
+				<h3><span class="tsd-flag ts-flagPrivate">Private</span> <span class="tsd-flag ts-flagConst">Const</span> get<wbr>Column<wbr>Key</h3>
 				<div class="tsd-signature tsd-kind-icon">get<wbr>Column<wbr>Key<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>column<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">Partial</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/_grid_types_column_interfaces_d_.columnprops.html" class="tsd-signature-type">ColumnProps</a><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">string</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/views/FilterToolPanel.d.ts:3</li>
+						<li>Defined in src/grid/views/FilterToolPanel.d.ts:10</li>
 					</ul>
 				</aside>
+				<div class="tsd-comment tsd-typography">
+					<div class="lead">
+						<p>Returns the key used to identify a column in filter state.</p>
+					</div>
+					<dl class="tsd-comment-tags">
+						<dt>param</dt>
+						<dd><p>Column configuration.</p>
+						</dd>
+						<dt>returns</dt>
+						<dd><p>The column field, or its uid when no field is set.</p>
+						</dd>
+					</dl>
+				</div>
 				<div class="tsd-type-declaration">
 					<h4>Type declaration</h4>
 					<ul class="tsd-parameters">
@@ -2449,15 +2462,28 @@ img {
 					</ul>
 				</div>
 			</section>
-			<section class="tsd-panel tsd-member tsd-kind-variable tsd-parent-kind-external-module">
+			<section class="tsd-panel tsd-member tsd-kind-variable tsd-parent-kind-external-module tsd-is-private">
 				<a name="getcolumnlabel" class="tsd-anchor"></a>
-				<h3><span class="tsd-flag ts-flagConst">Const</span> get<wbr>Column<wbr>Label</h3>
+				<h3><span class="tsd-flag ts-flagPrivate">Private</span> <span class="tsd-flag ts-flagConst">Const</span> get<wbr>Column<wbr>Label</h3>
 				<div class="tsd-signature tsd-kind-icon">get<wbr>Column<wbr>Label<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>column<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">Partial</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/_grid_types_column_interfaces_d_.columnprops.html" class="tsd-signature-type">ColumnProps</a><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">string</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/views/FilterToolPanel.d.ts:4</li>
+						<li>Defined in src/grid/views/FilterToolPanel.d.ts:18</li>
 					</ul>
 				</aside>
+				<div class="tsd-comment tsd-typography">
+					<div class="lead">
+						<p>Returns the display label for a column in filter UI.</p>
+					</div>
+					<dl class="tsd-comment-tags">
+						<dt>param</dt>
+						<dd><p>Column configuration.</p>
+						</dd>
+						<dt>returns</dt>
+						<dd><p>The header text, field, uid, or an empty string.</p>
+						</dd>
+					</dl>
+				</div>
 				<div class="tsd-type-declaration">
 					<h4>Type declaration</h4>
 					<ul class="tsd-parameters">

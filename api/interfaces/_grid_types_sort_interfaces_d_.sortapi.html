@@ -2416,11 +2416,6 @@ img {
 	<div class="content-wrap">
 		<section class="tsd-panel tsd-comment">
 			<div class="tsd-comment tsd-typography">
-				<div class="lead">
-					<p>Defines the API for handling sorting actions in the Data Grid.
-						Provides methods and properties to manage sort operations, state, and user interactions.
-					Used internally to control sorting behavior and configuration.</p>
-				</div>
 			</div>
 		</section>
 		<section class="tsd-panel tsd-hierarchy">
@@ -2466,23 +2461,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">handle<wbr>Grid<wbr>Click<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>event<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">MouseEvent</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/sort.interfaces.d.ts:191</li>
+						<li>Defined in src/grid/types/sort.interfaces.d.ts:140</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Processes grid click events to handle sorting functionality.
-							Determines whether a click on a column header should trigger a sort operation based on the target and sort settings.
-						Updates the sort state and grid UI accordingly.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>param</dt>
-						<dd><p>The mouse event triggered on grid click.</p>
-						</dd>
-						<dt>returns</dt>
-						<dd></dd>
-					</dl>
-				</div>
 				<div class="tsd-type-declaration">
 					<h4>Type declaration</h4>
 					<ul class="tsd-parameters">
@@ -2511,23 +2492,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">key<wbr>UpHandler<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>event<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">KeyboardEvent</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/sort.interfaces.d.ts:200</li>
+						<li>Defined in src/grid/types/sort.interfaces.d.ts:141</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Processes keyboard up events to handle sorting functionality.
-							Handles key presses (e.g., Enter or Space) on column headers to trigger sorting actions.
-						Enhances accessibility and user interaction with sorting controls.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>param</dt>
-						<dd><p>The keyboard event triggered on key up.</p>
-						</dd>
-						<dt>returns</dt>
-						<dd></dd>
-					</dl>
-				</div>
 				<div class="tsd-type-declaration">
 					<h4>Type declaration</h4>
 					<ul class="tsd-parameters">
@@ -2556,21 +2523,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">set<wbr>Sort<wbr>Settings<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Dispatch</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">SetStateAction</span><span class="tsd-signature-symbol">&lt;</span><a href="_grid_types_sort_interfaces_d_.sortsettings.html" class="tsd-signature-type">SortSettings</a><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">&gt;</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/sort.interfaces.d.ts:216</li>
+						<li>Defined in src/grid/types/sort.interfaces.d.ts:143</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Provides a function to update the sort settings state.
-							Used with React’s useState to programmatically modify sorting configurations.
-						Enables dynamic updates to sorting behavior or UI.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>null</p>
-						</dd>
-					</dl>
-				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
 				<a name="sortsettings" class="tsd-anchor"></a>
@@ -2578,21 +2533,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">sort<wbr>Settings<span class="tsd-signature-symbol">:</span> <a href="_grid_types_sort_interfaces_d_.sortsettings.html" class="tsd-signature-type">SortSettings</a></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/sort.interfaces.d.ts:208</li>
+						<li>Defined in src/grid/types/sort.interfaces.d.ts:142</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Stores the current sort settings configuration for the grid.
-							Contains properties like enabled state, sorted columns, and sorting mode.
-						Used to access or update the grid’s sorting configuration.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>{}</p>
-						</dd>
-					</dl>
-				</div>
 			</section>
 		</section>
 		<section class="tsd-panel-group tsd-member-group ">
@@ -2607,16 +2550,9 @@ img {
 					<li class="tsd-description">
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/grid/types/sort.interfaces.d.ts:158</li>
+								<li>Defined in src/grid/types/sort.interfaces.d.ts:136</li>
 							</ul>
 						</aside>
-						<div class="tsd-comment tsd-typography">
-							<div class="lead">
-								<p>Clears all sorting conditions applied to the grid’s columns.
-									Resets the sort state, removing all sorted columns and reverting to the original data order.
-								Updates the grid’s UI to reflect the unsorted state.</p>
-							</div>
-						</div>
 						<h4 class="tsd-parameters-title">Parameters</h4>
 						<ul class="tsd-parameters">
 							<li>
@@ -2637,14 +2573,9 @@ img {
 					<li class="tsd-description">
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/grid/types/sort.interfaces.d.ts:182</li>
+								<li>Defined in src/grid/types/sort.interfaces.d.ts:139</li>
 							</ul>
 						</aside>
-						<div class="tsd-comment tsd-typography">
-							<div class="lead">
-								<p>Clears all sorting conditions and resolves once the grid&#39;s UI has committed the unsorted state.</p>
-							</div>
-						</div>
 						<h4 class="tsd-parameters-title">Parameters</h4>
 						<ul class="tsd-parameters">
 							<li>
@@ -2652,7 +2583,6 @@ img {
 							</li>
 						</ul>
 						<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">void</span><span class="tsd-signature-symbol">&gt;</span></h4>
-						<p>Resolves after sorting is cleared.</p>
 					</li>
 				</ul>
 			</section>
@@ -2666,23 +2596,13 @@ img {
 					<li class="tsd-description">
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/grid/types/sort.interfaces.d.ts:149</li>
+								<li>Defined in src/grid/types/sort.interfaces.d.ts:135</li>
 							</ul>
 						</aside>
-						<div class="tsd-comment tsd-typography">
-							<div class="lead">
-								<p>Removes the sort condition for a specific column by its field name.
-									Clears sorting for the specified column, updating the grid’s data and UI to reflect the change.
-								Useful for programmatically resetting sort state for individual columns.</p>
-							</div>
-						</div>
 						<h4 class="tsd-parameters-title">Parameters</h4>
 						<ul class="tsd-parameters">
 							<li>
 								<h5>columnName: <span class="tsd-signature-type">string</span></h5>
-								<div class="tsd-comment tsd-typography">
-									<p>Defines the column name to remove sorting from.</p>
-								</div>
 							</li>
 						</ul>
 						<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4>
@@ -2699,25 +2619,16 @@ img {
 					<li class="tsd-description">
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/grid/types/sort.interfaces.d.ts:175</li>
+								<li>Defined in src/grid/types/sort.interfaces.d.ts:138</li>
 							</ul>
 						</aside>
-						<div class="tsd-comment tsd-typography">
-							<div class="lead">
-								<p>Removes the sort condition for a specific column and resolves once the grid&#39;s UI has committed the change.</p>
-							</div>
-						</div>
 						<h4 class="tsd-parameters-title">Parameters</h4>
 						<ul class="tsd-parameters">
 							<li>
 								<h5>columnName: <span class="tsd-signature-type">string</span></h5>
-								<div class="tsd-comment tsd-typography">
-									<p>Defines the column name to remove sorting from.</p>
-								</div>
 							</li>
 						</ul>
 						<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">void</span><span class="tsd-signature-symbol">&gt;</span></h4>
-						<p>Resolves after the sort is removed.</p>
 					</li>
 				</ul>
 			</section>
@@ -2731,35 +2642,19 @@ img {
 					<li class="tsd-description">
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/grid/types/sort.interfaces.d.ts:140</li>
+								<li>Defined in src/grid/types/sort.interfaces.d.ts:134</li>
 							</ul>
 						</aside>
-						<div class="tsd-comment tsd-typography">
-							<div class="lead">
-								<p>Initiates a sort operation on a specified column with given options.
-									Applies sorting to the column using the provided direction, with an option to maintain previous sorts in multi-sort mode.
-								Updates the grid’s data and UI to reflect the new sort order.</p>
-							</div>
-						</div>
 						<h4 class="tsd-parameters-title">Parameters</h4>
 						<ul class="tsd-parameters">
 							<li>
 								<h5>columnName: <span class="tsd-signature-type">string</span></h5>
-								<div class="tsd-comment tsd-typography">
-									<p>Defines the column name to be sorted.</p>
-								</div>
 							</li>
 							<li>
 								<h5>sortDirection: <a href="../enums/_grid_types_enum_d_.sortdirection.html" class="tsd-signature-type">SortDirection</a><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">string</span></h5>
-								<div class="tsd-comment tsd-typography">
-									<p>Defines the direction of sorting field.</p>
-								</div>
 							</li>
 							<li>
 								<h5><span class="tsd-flag ts-flagOptional">Optional</span> isMultiSort: <span class="tsd-signature-type">boolean</span></h5>
-								<div class="tsd-comment tsd-typography">
-									<p>Specifies whether the previous sorted columns are to be maintained.</p>
-								</div>
 							</li>
 						</ul>
 						<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4>
@@ -2776,38 +2671,22 @@ img {
 					<li class="tsd-description">
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/grid/types/sort.interfaces.d.ts:168</li>
+								<li>Defined in src/grid/types/sort.interfaces.d.ts:137</li>
 							</ul>
 						</aside>
-						<div class="tsd-comment tsd-typography">
-							<div class="lead">
-								<p>Sorts a specified column and resolves once the grid&#39;s UI has committed the new sort order.
-								Resolves without rejecting when the sort is vetoed or is a no-op.</p>
-							</div>
-						</div>
 						<h4 class="tsd-parameters-title">Parameters</h4>
 						<ul class="tsd-parameters">
 							<li>
 								<h5>columnName: <span class="tsd-signature-type">string</span></h5>
-								<div class="tsd-comment tsd-typography">
-									<p>Defines the column name to be sorted.</p>
-								</div>
 							</li>
 							<li>
 								<h5>sortDirection: <a href="../enums/_grid_types_enum_d_.sortdirection.html" class="tsd-signature-type">SortDirection</a><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">string</span></h5>
-								<div class="tsd-comment tsd-typography">
-									<p>Defines the direction of sorting field.</p>
-								</div>
 							</li>
 							<li>
 								<h5><span class="tsd-flag ts-flagOptional">Optional</span> isMultiSort: <span class="tsd-signature-type">boolean</span></h5>
-								<div class="tsd-comment tsd-typography">
-									<p>Specifies whether the previous sorted columns are to be maintained.</p>
-								</div>
 							</li>
 						</ul>
 						<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">void</span><span class="tsd-signature-symbol">&gt;</span></h4>
-						<p>Resolves after sorting completes.</p>
 					</li>
 				</ul>
 			</section>

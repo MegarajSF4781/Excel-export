@@ -2363,7 +2363,7 @@ img {
 </header>
 <nav class="tsd-navigation secondary">
 	<ul>
-		<li class="current tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter">
+		<li class="current tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private">
 			<a href="_grid_hooks_usepagingcache_d_.cacheentry.html" class="tsd-kind-icon">Cache<wbr>Entry</a>
 			<ul>
 				<li class=" tsd-kind-property tsd-parent-kind-interface">
@@ -2386,31 +2386,31 @@ img {
 				</li>
 			</ul>
 		</li>
-		<li class=" tsd-kind-type-alias tsd-parent-kind-external-module tsd-has-type-parameter">
+		<li class=" tsd-kind-type-alias tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private">
 			<a href="../modules/_grid_hooks_usepagingcache_d_.html#pagingcache" class="tsd-kind-icon">Paging<wbr>Cache</a>
 		</li>
-		<li class=" tsd-kind-variable tsd-parent-kind-external-module">
+		<li class=" tsd-kind-variable tsd-parent-kind-external-module tsd-is-private">
 			<a href="../modules/_grid_hooks_usepagingcache_d_.html#clearcacheonquerycontextchange" class="tsd-kind-icon">clear<wbr>Cache<wbr>OnQuery<wbr>Context<wbr>Change</a>
 		</li>
-		<li class=" tsd-kind-variable tsd-parent-kind-external-module">
+		<li class=" tsd-kind-variable tsd-parent-kind-external-module tsd-is-private">
 			<a href="../modules/_grid_hooks_usepagingcache_d_.html#generatecachekey" class="tsd-kind-icon">generate<wbr>Cache<wbr>Key</a>
 		</li>
-		<li class=" tsd-kind-variable tsd-parent-kind-external-module">
+		<li class=" tsd-kind-variable tsd-parent-kind-external-module tsd-is-private">
 			<a href="../modules/_grid_hooks_usepagingcache_d_.html#getcachedresponse" class="tsd-kind-icon">get<wbr>Cached<wbr>Response</a>
 		</li>
-		<li class=" tsd-kind-variable tsd-parent-kind-external-module">
+		<li class=" tsd-kind-variable tsd-parent-kind-external-module tsd-is-private">
 			<a href="../modules/_grid_hooks_usepagingcache_d_.html#getquerycontext" class="tsd-kind-icon">get<wbr>Query<wbr>Context</a>
 		</li>
-		<li class=" tsd-kind-variable tsd-parent-kind-external-module">
+		<li class=" tsd-kind-variable tsd-parent-kind-external-module tsd-is-private">
 			<a href="../modules/_grid_hooks_usepagingcache_d_.html#getquerypagingargs" class="tsd-kind-icon">get<wbr>Query<wbr>Paging<wbr>Args</a>
 		</li>
-		<li class=" tsd-kind-variable tsd-parent-kind-external-module">
+		<li class=" tsd-kind-variable tsd-parent-kind-external-module tsd-is-private">
 			<a href="../modules/_grid_hooks_usepagingcache_d_.html#iscacheableresponse" class="tsd-kind-icon">is<wbr>Cacheable<wbr>Response</a>
 		</li>
-		<li class=" tsd-kind-variable tsd-parent-kind-external-module">
+		<li class=" tsd-kind-variable tsd-parent-kind-external-module tsd-is-private">
 			<a href="../modules/_grid_hooks_usepagingcache_d_.html#setcachedresponse" class="tsd-kind-icon">set<wbr>Cached<wbr>Response</a>
 		</li>
-		<li class=" tsd-kind-variable tsd-parent-kind-external-module">
+		<li class=" tsd-kind-variable tsd-parent-kind-external-module tsd-is-private">
 			<a href="../modules/_grid_hooks_usepagingcache_d_.html#tocachedresponse" class="tsd-kind-icon">to<wbr>Cached<wbr>Response</a>
 		</li>
 	</ul>
@@ -2419,14 +2419,6 @@ img {
 	<div class="content-wrap">
 		<section class="tsd-panel tsd-comment">
 			<div class="tsd-comment tsd-typography">
-				<div class="lead">
-					<p>Represents one cached page response for the custom data binding paging cache.</p>
-				</div>
-				<p>The <code>queryContext</code> is stored in the shape produced by reading the
-					result-affecting entries of <code>Query.queries</code>, per the DataManager
-					<code>enableCache</code> query-context reference (<code>react-data/src/manager.ts:360-399</code>):
-					sorts (direction + fieldName), groups (fieldName), searches (searchKey),
-				and filters (field + operator + value, recursive for complex predicates).</p>
 			</div>
 		</section>
 		<section class="tsd-panel tsd-type-parameters">
@@ -2471,17 +2463,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">query<wbr>Context<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{ </span>filters<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">{ </span>field<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol">; </span>operator<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">; </span>value<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">number</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">Date</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">Predicate</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">Predicate</span><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol"> }</span><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol">; </span>groups<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol">; </span>searches<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">{ </span>searchKey<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">number</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol"> }</span><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol">; </span>sorts<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">{ </span>direction<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">; </span>fieldName<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> }</span><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol"> }</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/hooks/usePagingCache.d.ts:22</li>
+						<li>Defined in src/grid/hooks/usePagingCache.d.ts:6</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Snapshot of the query-context descriptors used to build the cache key.
-							Composition mirrors the DataManager reference; only result-affecting
-							components (sorts, groups, searches, filters) are captured — paging
-						parameters live in <code>skip</code>/<code>take</code>.</p>
-					</div>
-				</div>
 				<div class="tsd-type-declaration">
 					<h4>Type declaration</h4>
 					<ul class="tsd-parameters">
@@ -2506,14 +2490,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">records<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">[]</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/hooks/usePagingCache.d.ts:38</li>
+						<li>Defined in src/grid/hooks/usePagingCache.d.ts:21</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Page records returned by the custom binding response.</p>
-					</div>
-				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
 				<a name="response" class="tsd-anchor"></a>
@@ -2521,16 +2500,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">response<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Object</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/hooks/usePagingCache.d.ts:46</li>
+						<li>Defined in src/grid/hooks/usePagingCache.d.ts:23</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Full response payload as served by the app (shallow copy). Preserves the
-							infinite-scroll continuation fields (<code>@odata.nextLink</code>, <code>next</code>, <code>hasMore</code>,
-						<code>pageInfo</code>, ...) so a cache hit replays the same end-of-data signal.</p>
-					</div>
-				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
 				<a name="skip" class="tsd-anchor"></a>
@@ -2538,14 +2510,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">skip<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/hooks/usePagingCache.d.ts:13</li>
+						<li>Defined in src/grid/hooks/usePagingCache.d.ts:4</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Page start index the response was produced for.</p>
-					</div>
-				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
 				<a name="take" class="tsd-anchor"></a>
@@ -2553,14 +2520,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">take<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/hooks/usePagingCache.d.ts:15</li>
+						<li>Defined in src/grid/hooks/usePagingCache.d.ts:5</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Page size the response was produced for.</p>
-					</div>
-				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
 				<a name="totalcount" class="tsd-anchor"></a>
@@ -2568,14 +2530,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">total<wbr>Count<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/hooks/usePagingCache.d.ts:40</li>
+						<li>Defined in src/grid/hooks/usePagingCache.d.ts:22</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Total record count returned by the custom binding response.</p>
-					</div>
-				</div>
 			</section>
 		</section>
 		<footer class="with-border-bottom">

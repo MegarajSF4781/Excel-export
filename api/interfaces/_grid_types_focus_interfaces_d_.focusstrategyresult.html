@@ -2512,11 +2512,6 @@ img {
 	<div class="content-wrap">
 		<section class="tsd-panel tsd-comment">
 			<div class="tsd-comment tsd-typography">
-				<div class="lead">
-					<p>Defines the return value of the useFocusStrategy hook in the Data Grid.
-						Provides methods and properties for managing focus navigation, cell selection, and grid focus state.
-					Used internally to control focus behavior and interactions within the grid.</p>
-				</div>
 			</div>
 		</section>
 		<section class="tsd-panel tsd-hierarchy">
@@ -2586,7 +2581,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">add<wbr>Focus<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>info<span class="tsd-signature-symbol">: </span><a href="_grid_types_focus_interfaces_d_.focusedcellinfo.html" class="tsd-signature-type">FocusedCellInfo</a>, e<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-type">KeyboardEvent</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:451</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:346</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2637,7 +2632,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">add<wbr>Outline<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:483</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:378</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2673,7 +2668,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">clear<wbr>Indicator<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:491</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:386</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2709,7 +2704,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">debounce<wbr>Last<wbr>Virtual<wbr>Row<wbr>Cell<wbr>Focus<wbr>Helper<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>isCellNotRequiredToUpdate<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:546</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:441</li>
 					</ul>
 				</aside>
 				<div class="tsd-type-declaration">
@@ -2740,7 +2735,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">edit<wbr>ToRow<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>e<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">KeyboardEvent</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:591</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:486</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2785,13 +2780,13 @@ img {
 				<div class="tsd-signature tsd-kind-icon">first<wbr>Focusable<wbr>Aggregate<wbr>Cell<wbr>Index<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">[]</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:642</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:537</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
 						<p>Stores the index of the first focusable cell in the aggregate area as [rowIndex, colIndex].
-							Identifies the starting point for focus navigation in the grid’s summary or footer rows.
+							Identifies the starting point for focus navigation in the grid&#39;s summary or footer rows.
 						Used to initialize focus or navigate to the first aggregate cell.</p>
 					</div>
 					<dl class="tsd-comment-tags">
@@ -2807,13 +2802,13 @@ img {
 				<div class="tsd-signature tsd-kind-icon">first<wbr>Focusable<wbr>Content<wbr>Cell<wbr>Index<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">[]</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:610</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:505</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
 						<p>Stores the index of the first focusable cell in the content area as [rowIndex, colIndex].
-							Identifies the starting point for focus navigation in the grid’s data rows.
+							Identifies the starting point for focus navigation in the grid&#39;s data rows.
 						Used to initialize focus or navigate to the first content cell.</p>
 					</div>
 					<dl class="tsd-comment-tags">
@@ -2829,13 +2824,13 @@ img {
 				<div class="tsd-signature tsd-kind-icon">first<wbr>Focusable<wbr>Header<wbr>Cell<wbr>Index<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">[]</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:618</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:513</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
 						<p>Stores the index of the first focusable cell in the header area as [rowIndex, colIndex].
-							Identifies the starting point for focus navigation in the grid’s column headers.
+							Identifies the starting point for focus navigation in the grid&#39;s column headers.
 						Used to initialize focus or navigate to the first header cell.</p>
 					</div>
 					<dl class="tsd-comment-tags">
@@ -2851,7 +2846,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">focus<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>e<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-type">KeyboardEvent</span>, focus<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-type">FocusEvent</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:425</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:320</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2902,7 +2897,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">focus<wbr>ByClick<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:365</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:260</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2924,14 +2919,14 @@ img {
 				<div class="tsd-signature tsd-kind-icon">focus<wbr>Content<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:475</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:370</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
 						<p>Sets focus to the content area of the grid.
 							Moves focus to the content section, typically the first focusable cell in the data rows.
-						Used to initiate focus navigation within the grid’s main data area.</p>
+						Used to initiate focus navigation within the grid&#39;s main data area.</p>
 					</div>
 					<dl class="tsd-comment-tags">
 						<dt>returns</dt>
@@ -2960,7 +2955,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">focused<wbr>Cell<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">RefObject</span><span class="tsd-signature-symbol">&lt;</span><a href="_grid_types_focus_interfaces_d_.focusedcellinfo.html" class="tsd-signature-type">FocusedCellInfo</a><span class="tsd-signature-symbol">&gt;</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:349</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:244</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2982,7 +2977,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">get<wbr>Active<wbr>Matrix<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><a href="_grid_types_focus_interfaces_d_.ifocusmatrix.html" class="tsd-signature-type">IFocusMatrix</a></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:406</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:301</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -3019,14 +3014,14 @@ img {
 				<div class="tsd-signature tsd-kind-icon">get<wbr>Aggregate<wbr>Matrix<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><a href="_grid_types_focus_interfaces_d_.ifocusmatrix.html" class="tsd-signature-type">IFocusMatrix</a></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:398</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:293</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Retrieves the focus matrix for the grid’s aggregate area.
+						<p>Retrieves the focus matrix for the grid&#39;s aggregate area.
 							Returns the matrix representing focusable cells in the aggregate (e.g., footer) section, used for summary row navigation.
-						Enables focus management within the grid’s aggregate elements.</p>
+						Enables focus management within the grid&#39;s aggregate elements.</p>
 					</div>
 					<dl class="tsd-comment-tags">
 						<dt>returns</dt>
@@ -3056,7 +3051,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">get<wbr>Command<wbr>Items<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>element<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">HTMLElement</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">HTMLElement</span><span class="tsd-signature-symbol">[]</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:582</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:477</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -3102,14 +3097,14 @@ img {
 				<div class="tsd-signature tsd-kind-icon">get<wbr>Content<wbr>Matrix<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><a href="_grid_types_focus_interfaces_d_.ifocusmatrix.html" class="tsd-signature-type">IFocusMatrix</a></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:382</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:277</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Retrieves the focus matrix for the grid’s content area.
+						<p>Retrieves the focus matrix for the grid&#39;s content area.
 							Returns the matrix representing focusable cells in the content section, used for navigation.
-						Enables focus management within the grid’s data rows.</p>
+						Enables focus management within the grid&#39;s data rows.</p>
 					</div>
 					<dl class="tsd-comment-tags">
 						<dt>returns</dt>
@@ -3139,7 +3134,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">get<wbr>Focus<wbr>Info<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><a href="_grid_types_focus_interfaces_d_.focusedcellinfo.html" class="tsd-signature-type">FocusedCellInfo</a></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:459</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:354</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -3176,7 +3171,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">get<wbr>Focused<wbr>Cell<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><a href="_grid_types_focus_interfaces_d_.focusedcellinfo.html" class="tsd-signature-type">FocusedCellInfo</a></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:340</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:235</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -3213,14 +3208,14 @@ img {
 				<div class="tsd-signature tsd-kind-icon">get<wbr>Header<wbr>Matrix<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><a href="_grid_types_focus_interfaces_d_.ifocusmatrix.html" class="tsd-signature-type">IFocusMatrix</a></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:390</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:285</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Retrieves the focus matrix for the grid’s header area.
+						<p>Retrieves the focus matrix for the grid&#39;s header area.
 							Returns the matrix representing focusable cells in the header section, used for column header navigation.
-						Enables focus management within the grid’s header elements.</p>
+						Enables focus management within the grid&#39;s header elements.</p>
 					</div>
 					<dl class="tsd-comment-tags">
 						<dt>returns</dt>
@@ -3250,7 +3245,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">get<wbr>Last<wbr>Focused<wbr>Cell<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><a href="_grid_types_focus_interfaces_d_.focusedcellinfo.html" class="tsd-signature-type">FocusedCellInfo</a></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:341</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:236</li>
 					</ul>
 				</aside>
 				<div class="tsd-type-declaration">
@@ -3275,7 +3270,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">get<wbr>Navigation<wbr>Direction<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>event<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">KeyboardEvent</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">string</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:564</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:459</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -3321,7 +3316,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">get<wbr>Prev<wbr>Indexes<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-symbol">{ </span>cellIndex<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">; </span>rowIndex<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-type">number</span><span class="tsd-signature-symbol"> }</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:599</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:494</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -3366,7 +3361,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">handle<wbr>Grid<wbr>Click<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>event<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">MouseEvent</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:509</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:404</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -3411,7 +3406,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">handle<wbr>Key<wbr>Down<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>event<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">KeyboardEvent</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:500</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:395</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -3456,14 +3451,14 @@ img {
 				<div class="tsd-signature tsd-kind-icon">is<wbr>Grid<wbr>Focused<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:357</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:252</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
 						<p>Indicates whether the grid currently has focus.
 							When true, signifies that the grid or one of its elements is actively focused; when false, indicates no focus.
-						Used to track the grid’s focus state for navigation or interaction handling.</p>
+						Used to track the grid&#39;s focus state for navigation or interaction handling.</p>
 					</div>
 					<dl class="tsd-comment-tags">
 						<dt>default</dt>
@@ -3478,7 +3473,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">is<wbr>Navigation<wbr>Key<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>event<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">KeyboardEvent</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:555</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:450</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -3524,7 +3519,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">is<wbr>Next<wbr>Command<wbr>Item<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>e<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">KeyboardEvent</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:573</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:468</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -3570,13 +3565,13 @@ img {
 				<div class="tsd-signature tsd-kind-icon">last<wbr>Focusable<wbr>Aggregate<wbr>Cell<wbr>Index<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">[]</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:650</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:545</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
 						<p>Stores the index of the last focusable cell in the aggregate area as [rowIndex, colIndex].
-							Identifies the ending point for focus navigation in the grid’s summary or footer rows.
+							Identifies the ending point for focus navigation in the grid&#39;s summary or footer rows.
 						Used to navigate to the final aggregate cell.</p>
 					</div>
 					<dl class="tsd-comment-tags">
@@ -3592,13 +3587,13 @@ img {
 				<div class="tsd-signature tsd-kind-icon">last<wbr>Focusable<wbr>Content<wbr>Cell<wbr>Index<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">[]</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:626</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:521</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
 						<p>Stores the index of the last focusable cell in the content area as [rowIndex, colIndex].
-							Identifies the ending point for focus navigation in the grid’s data rows.
+							Identifies the ending point for focus navigation in the grid&#39;s data rows.
 						Used to navigate to the final content cell.</p>
 					</div>
 					<dl class="tsd-comment-tags">
@@ -3614,13 +3609,13 @@ img {
 				<div class="tsd-signature tsd-kind-icon">last<wbr>Focusable<wbr>Header<wbr>Cell<wbr>Index<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">[]</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:634</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:529</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
 						<p>Stores the index of the last focusable cell in the header area as [rowIndex, colIndex].
-							Identifies the ending point for focus navigation in the grid’s column headers.
+							Identifies the ending point for focus navigation in the grid&#39;s column headers.
 						Used to navigate to the final header cell.</p>
 					</div>
 					<dl class="tsd-comment-tags">
@@ -3636,7 +3631,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">navigate<wbr>ToCell<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>rowIndex<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">number</span>, colIndex<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">number</span>, matrixType<span class="tsd-signature-symbol">?: </span><a href="../modules/_grid_types_focus_interfaces_d_.html#matrix" class="tsd-signature-type">Matrix</a>, virtualFocusDebounceTimer<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-type">Timeout</span>, preventColIndexUpdate<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:520</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:415</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -3699,7 +3694,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">navigate<wbr>ToFirst<wbr>Cell<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:537</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:432</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -3735,7 +3730,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">navigate<wbr>ToLast<wbr>Cell<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:545</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:440</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -3771,7 +3766,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">navigate<wbr>ToNext<wbr>Cell<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>direction<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">"up"</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">"down"</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">"left"</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">"right"</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">"nextCell"</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">"prevCell"</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:529</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:424</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -3816,7 +3811,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">remove<wbr>Focus<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:433</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:328</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -3852,7 +3847,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">remove<wbr>Focus<wbr>Tab<wbr>Index<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:441</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:336</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -3888,7 +3883,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">set<wbr>Active<wbr>Matrix<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>matrixType<span class="tsd-signature-symbol">: </span><a href="../modules/_grid_types_focus_interfaces_d_.html#matrix" class="tsd-signature-type">Matrix</a><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:415</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:310</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -3933,7 +3928,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">set<wbr>First<wbr>Focusable<wbr>Tab<wbr>Index<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:467</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:362</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -3969,7 +3964,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">set<wbr>Grid<wbr>Focus<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>isFocused<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/focus.interfaces.d.ts:374</li>
+						<li>Defined in src/grid/types/focus.interfaces.d.ts:269</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">

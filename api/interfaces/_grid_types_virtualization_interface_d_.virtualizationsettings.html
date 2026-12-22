@@ -2405,10 +2405,9 @@ img {
 		<section class="tsd-panel tsd-comment">
 			<div class="tsd-comment tsd-typography">
 				<div class="lead">
-					<p>Configures virtualization behavior for Grid rendering and performance optimization.
-						Provides comprehensive options for enabling virtualization, defining DOM type (rows, columns, or both),
-						customizing buffer sizes, and controlling scroll strategies and caching behavior.
-					Virtualization dramatically improves grid performance with large datasets by rendering only visible content.</p>
+					<p>Configures whether Grid content is virtualized and which dimensions use virtualization.
+						Sets the viewport buffer, scroll mode, row limit, cache behavior, and scroll update interval.
+					These options control how large datasets are displayed and loaded as the viewport changes.</p>
 				</div>
 				<dl class="tsd-comment-tags">
 					<dt>default</dt>
@@ -2470,15 +2469,13 @@ const virtualization: VirtualizationSettings = {
 				<div class="tsd-signature tsd-kind-icon">enable<wbr>Cache<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/virtualization.interface.d.ts:148</li>
+						<li>Defined in src/grid/types/virtualization.interface.d.ts:153</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Enables caching of virtualized content to optimize performance during repeated browsing.
-							When true, previously loaded and rendered data segments are cached in memory to avoid re-fetching from the server when returning to previously viewed ranges.
-							When false, every viewport change or navigation to a previously viewed range triggers a new data request from the server.
-						Generally recommended to be true for improved performance, unless memory constraints are a concern with extremely large datasets.</p>
+						<p>Reuses previously loaded data when the viewport returns to an earlier range.
+						Disable caching to reduce memory use; returning to a previous range then requests its data again.</p>
 					</div>
 					<dl class="tsd-comment-tags">
 						<dt>default</dt>
@@ -2493,14 +2490,14 @@ const virtualization: VirtualizationSettings = {
 				<div class="tsd-signature tsd-kind-icon">enabled<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/virtualization.interface.d.ts:107</li>
+						<li>Defined in src/grid/types/virtualization.interface.d.ts:113</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
 						<p>Enables or disables virtualization for the grid.
-							When true, only visible rows and columns in the viewport are rendered in the DOM, significantly improving performance with large datasets.
-						When false, all rows and columns are rendered, which may impact performance on grids with thousands of rows or columns.</p>
+							When true, only rows and columns in the viewport and buffer are rendered.
+						When false, all rows and columns are rendered, increasing the work required for large datasets.</p>
 					</div>
 					<dl class="tsd-comment-tags">
 						<dt>default</dt>
@@ -2515,15 +2512,13 @@ const virtualization: VirtualizationSettings = {
 				<div class="tsd-signature tsd-kind-icon">prevent<wbr>Max<wbr>Rendered<wbr>Rows<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/virtualization.interface.d.ts:131</li>
+						<li>Defined in src/grid/types/virtualization.interface.d.ts:137</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Controls maximum row rendering behavior when row virtualization is disabled or not fully active.
-							When enabled, restricts the total number of rendered rows to avoid excessive DOM growth in non-virtualized layouts or column-only virtualized scenarios.
-							Automatically increases the default row buffer value from 5 to 500 to maintain stable rendering performance in large data scenarios.
-						Useful for improving layout stability, reducing unnecessary DOM elements, minimizing reflow operations, and optimizing repaint performance.</p>
+						<p>Limits the number of rendered rows when row virtualization is disabled or column virtualization is used alone.
+						When enabled, increases the default row buffer from 5 to 500 to keep larger grids responsive.</p>
 					</div>
 					<dl class="tsd-comment-tags">
 						<dt>default</dt>
@@ -2538,14 +2533,13 @@ const virtualization: VirtualizationSettings = {
 				<div class="tsd-signature tsd-kind-icon">scroll<wbr>Mode<span class="tsd-signature-symbol">:</span> <a href="../enums/_grid_types_enum_d_.scrollmode.html" class="tsd-signature-type">ScrollMode</a></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/virtualization.interface.d.ts:139</li>
+						<li>Defined in src/grid/types/virtualization.interface.d.ts:145</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Specifies the scroll mode for server-side virtualization and data loading.
-							Determines how the grid loads and manages row data during scrolling operations.
-						This property controls the integration between virtualization and data loading strategies.</p>
+						<p>Selects how rows are loaded as the viewport moves.
+						Virtual loads data for the current range, Infinite progressively appends rows, and Auto uses the available local data.</p>
 					</div>
 					<dl class="tsd-comment-tags">
 						<dt>default</dt>
@@ -2560,15 +2554,13 @@ const virtualization: VirtualizationSettings = {
 				<div class="tsd-signature tsd-kind-icon">throttle<wbr>Time<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/virtualization.interface.d.ts:157</li>
+						<li>Defined in src/grid/types/virtualization.interface.d.ts:161</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Specifies the throttle time in milliseconds for scroll events when using virtual or infinite scroll modes.
-							Throttling scroll events can improve performance by limiting the frequency of data loading and rendering during rapid scrolling.
-							A lower value results in more responsive updates but may increase the number of server requests and DOM updates.
-						A higher value reduces the number of updates but may cause a less responsive scrolling experience.</p>
+						<p>Sets the minimum interval, in milliseconds, between scroll-driven data and rendering updates.
+						Lower values update more frequently; higher values reduce update frequency and make scrolling less responsive.</p>
 					</div>
 					<dl class="tsd-comment-tags">
 						<dt>default</dt>
@@ -2583,7 +2575,7 @@ const virtualization: VirtualizationSettings = {
 				<div class="tsd-signature tsd-kind-icon">type<span class="tsd-signature-symbol">:</span> <a href="../enums/_grid_types_virtualization_interface_d_.virtualdomtype.html" class="tsd-signature-type">VirtualDomType</a></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/virtualization.interface.d.ts:114</li>
+						<li>Defined in src/grid/types/virtualization.interface.d.ts:121</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2604,14 +2596,13 @@ const virtualization: VirtualizationSettings = {
 				<div class="tsd-signature tsd-kind-icon">view<wbr>Port<wbr>Buffer<span class="tsd-signature-symbol">:</span> <a href="_grid_types_virtualization_interface_d_.virtualbuffersettings.html" class="tsd-signature-type">VirtualBufferSettings</a></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/virtualization.interface.d.ts:122</li>
+						<li>Defined in src/grid/types/virtualization.interface.d.ts:129</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Defines buffer settings for rows and columns outside the viewport.
-							The buffer represents extra rows and columns rendered beyond the visible viewport
-						to reduce flickering and improve perceived scrolling smoothness during rapid scrolling.</p>
+						<p>Defines the extra rows and columns prepared beyond the visible viewport.
+						Larger buffers display upcoming content sooner during rapid scrolling.</p>
 					</div>
 					<dl class="tsd-comment-tags">
 						<dt>default</dt>

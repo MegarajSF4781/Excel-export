@@ -2399,33 +2399,20 @@ img {
 				<div class="tsd-signature tsd-kind-icon">Aggregate<wbr>Column<span class="tsd-signature-symbol">:</span> &lt;T&gt;<span class="tsd-signature-symbol">(</span>props<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">Partial</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/_grid_types_aggregate_interfaces_d_.aggregatecolumnprops.html" class="tsd-signature-type">AggregateColumnProps</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">Element</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/views/Aggregate.d.ts:45</li>
+						<li>Defined in src/grid/views/Aggregate.d.ts:38</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
 						<p>AggregateColumn component for declarative usage in user code.
-						Defines aggregation configuration for a specific column.</p>
+							Defines aggregation configuration for a specific column.
+						Configuration is supplied through the props type; the component renders nothing.</p>
 					</div>
 					<dl class="tsd-comment-tags">
 						<dt>component</dt>
 						<dd></dd>
 						<dt>template</dt>
 						<dd><p>T - Data type for the column</p>
-						</dd>
-						<dt>param</dt>
-						<dd><p>Aggregate column configuration properties</p>
-						</dd>
-						<dt>param</dt>
-						<dd><p>Field name for aggregation</p>
-						</dd>
-						<dt>param</dt>
-						<dd></dd>
-						<dt>param</dt>
-						<dd><p>Aggregation type (Sum, Average, Count, Min, Max, etc.)</p>
-						</dd>
-						<dt>param</dt>
-						<dd><p>Template for footer cell</p>
 						</dd>
 						<dt>example</dt>
 						<dd><pre><code class="language-tsx">&lt;AggregateColumn field=&quot;name&quot; type=&quot;Sum&quot; /&gt;</code></pre>
@@ -2469,7 +2456,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">Aggregate<wbr>Row<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>props<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">Partial</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/_grid_types_aggregate_interfaces_d_.aggregaterowprops.html" class="tsd-signature-type">AggregateRowProps</a><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">Element</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/views/Aggregate.d.ts:27</li>
+						<li>Defined in src/grid/views/Aggregate.d.ts:24</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2483,8 +2470,6 @@ img {
 						<dt>param</dt>
 						<dd><p>Aggregate row configuration properties</p>
 						</dd>
-						<dt>param</dt>
-						<dd></dd>
 						<dt>param</dt>
 						<dd><p>Columns to aggregate</p>
 						</dd>
@@ -2524,7 +2509,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">Aggregates<span class="tsd-signature-symbol">:</span> <a href="../interfaces/_grid_types_interfaces_d_.aggregatescomponent.html" class="tsd-signature-type">AggregatesComponent</a></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/views/Aggregate.d.ts:12</li>
+						<li>Defined in src/grid/views/Aggregate.d.ts:10</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2533,12 +2518,6 @@ img {
 						Container for aggregate row and column definitions.</p>
 					</div>
 					<dl class="tsd-comment-tags">
-						<dt>param</dt>
-						<dd><p>Component properties</p>
-						</dd>
-						<dt>param</dt>
-						<dd><p>Aggregate row and column definitions</p>
-						</dd>
 						<dt>returns</dt>
 						<dd><p>Rendered component</p>
 						</dd>

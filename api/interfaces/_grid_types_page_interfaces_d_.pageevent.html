@@ -2366,25 +2366,25 @@ img {
 		<li class="current tsd-kind-interface tsd-parent-kind-external-module">
 			<a href="_grid_types_page_interfaces_d_.pageevent.html" class="tsd-kind-icon">Page<wbr>Event</a>
 			<ul>
-				<li class=" tsd-kind-property tsd-parent-kind-interface tsd-is-overwrite tsd-is-private">
+				<li class=" tsd-kind-property tsd-parent-kind-interface tsd-is-overwrite">
 					<a href="_grid_types_page_interfaces_d_.pageevent.html#cancel" class="tsd-kind-icon">cancel</a>
 				</li>
 				<li class=" tsd-kind-property tsd-parent-kind-interface">
 					<a href="_grid_types_page_interfaces_d_.pageevent.html#currentpage" class="tsd-kind-icon">current<wbr>Page</a>
 				</li>
-				<li class=" tsd-kind-property tsd-parent-kind-interface tsd-is-inherited tsd-is-private">
+				<li class=" tsd-kind-property tsd-parent-kind-interface tsd-is-inherited">
 					<a href="_grid_types_page_interfaces_d_.pageevent.html#name" class="tsd-kind-icon">name</a>
 				</li>
 				<li class=" tsd-kind-property tsd-parent-kind-interface">
 					<a href="_grid_types_page_interfaces_d_.pageevent.html#previouspage" class="tsd-kind-icon">previous<wbr>Page</a>
 				</li>
-				<li class=" tsd-kind-property tsd-parent-kind-interface tsd-is-inherited tsd-is-private">
+				<li class=" tsd-kind-property tsd-parent-kind-interface tsd-is-inherited">
 					<a href="_grid_types_page_interfaces_d_.pageevent.html#requesttype" class="tsd-kind-icon">request<wbr>Type</a>
 				</li>
 				<li class=" tsd-kind-property tsd-parent-kind-interface">
 					<a href="_grid_types_page_interfaces_d_.pageevent.html#totalrecordscount" class="tsd-kind-icon">total<wbr>Records<wbr>Count</a>
 				</li>
-				<li class=" tsd-kind-property tsd-parent-kind-interface tsd-is-inherited tsd-is-private">
+				<li class=" tsd-kind-property tsd-parent-kind-interface tsd-is-inherited">
 					<a href="_grid_types_page_interfaces_d_.pageevent.html#type" class="tsd-kind-icon">type</a>
 				</li>
 			</ul>
@@ -2405,9 +2405,8 @@ img {
 		<section class="tsd-panel tsd-comment">
 			<div class="tsd-comment tsd-typography">
 				<div class="lead">
-					<p>Represents the event triggered when a page change operation completes in the Data Grid component.
-						Provides details about the completed navigation, including page transitions and record count.
-					Used to handle post-navigation logic or UI updates in the pager component.</p>
+					<p>Provides the page and record-count details associated with a Grid page navigation.
+					The event is raised before navigation by <code>onPageChangeStart</code> and after navigation by <code>onPageChange</code>.</p>
 				</div>
 			</div>
 		</section>
@@ -2436,13 +2435,13 @@ img {
 					<section class="tsd-index-section ">
 						<h3>Properties</h3>
 						<ul class="tsd-index-list">
-							<li class="tsd-kind-property tsd-parent-kind-interface tsd-is-overwrite tsd-is-private"><a href="_grid_types_page_interfaces_d_.pageevent.html#cancel" class="tsd-kind-icon">cancel</a></li>
+							<li class="tsd-kind-property tsd-parent-kind-interface tsd-is-overwrite"><a href="_grid_types_page_interfaces_d_.pageevent.html#cancel" class="tsd-kind-icon">cancel</a></li>
 							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_grid_types_page_interfaces_d_.pageevent.html#currentpage" class="tsd-kind-icon">current<wbr>Page</a></li>
-							<li class="tsd-kind-property tsd-parent-kind-interface tsd-is-inherited tsd-is-private"><a href="_grid_types_page_interfaces_d_.pageevent.html#name" class="tsd-kind-icon">name</a></li>
+							<li class="tsd-kind-property tsd-parent-kind-interface tsd-is-inherited"><a href="_grid_types_page_interfaces_d_.pageevent.html#name" class="tsd-kind-icon">name</a></li>
 							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_grid_types_page_interfaces_d_.pageevent.html#previouspage" class="tsd-kind-icon">previous<wbr>Page</a></li>
-							<li class="tsd-kind-property tsd-parent-kind-interface tsd-is-inherited tsd-is-private"><a href="_grid_types_page_interfaces_d_.pageevent.html#requesttype" class="tsd-kind-icon">request<wbr>Type</a></li>
+							<li class="tsd-kind-property tsd-parent-kind-interface tsd-is-inherited"><a href="_grid_types_page_interfaces_d_.pageevent.html#requesttype" class="tsd-kind-icon">request<wbr>Type</a></li>
 							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_grid_types_page_interfaces_d_.pageevent.html#totalrecordscount" class="tsd-kind-icon">total<wbr>Records<wbr>Count</a></li>
-							<li class="tsd-kind-property tsd-parent-kind-interface tsd-is-inherited tsd-is-private"><a href="_grid_types_page_interfaces_d_.pageevent.html#type" class="tsd-kind-icon">type</a></li>
+							<li class="tsd-kind-property tsd-parent-kind-interface tsd-is-inherited"><a href="_grid_types_page_interfaces_d_.pageevent.html#type" class="tsd-kind-icon">type</a></li>
 						</ul>
 					</section>
 				</div>
@@ -2450,21 +2449,19 @@ img {
 		</section>
 		<section class="tsd-panel-group tsd-member-group ">
 			<h2>Properties</h2>
-			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface tsd-is-overwrite tsd-is-private">
+			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface tsd-is-overwrite">
 				<a name="cancel" class="tsd-anchor"></a>
-				<h3><span class="tsd-flag ts-flagOptional">Optional</span> <span class="tsd-flag ts-flagPrivate">Private</span> cancel</h3>
+				<h3><span class="tsd-flag ts-flagOptional">Optional</span> cancel</h3>
 				<div class="tsd-signature tsd-kind-icon">cancel<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<p>Overrides <a href="_grid_types_grid_interfaces_d_.columnchooserapplyevent.html">ColumnChooserApplyEvent</a>.<a href="_grid_types_grid_interfaces_d_.columnchooserapplyevent.html#cancel">cancel</a></p>
 					<ul>
-						<li>Defined in src/grid/types/page.interfaces.d.ts:161</li>
+						<li>Defined in src/grid/types/page.interfaces.d.ts:166</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Allows cancellation of the page change action before it is executed.
-							When set to true, prevents the grid from navigating to the new page, useful for validation.
-						Typically used in event handlers to control pagination behavior.</p>
+						<p>Set to <code>true</code> in <code>onPageChangeStart</code> to prevent navigation to the requested page.</p>
 					</div>
 					<dl class="tsd-comment-tags">
 						<dt>default</dt>
@@ -2479,7 +2476,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">current<wbr>Page<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">number</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/page.interfaces.d.ts:145</li>
+						<li>Defined in src/grid/types/page.interfaces.d.ts:151</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2495,18 +2492,16 @@ img {
 					</dl>
 				</div>
 			</section>
-			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface tsd-is-inherited tsd-is-private">
+			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface tsd-is-inherited">
 				<a name="name" class="tsd-anchor"></a>
-				<h3><span class="tsd-flag ts-flagOptional">Optional</span> <span class="tsd-flag ts-flagPrivate">Private</span> name</h3>
+				<h3><span class="tsd-flag ts-flagOptional">Optional</span> name</h3>
 				<div class="tsd-signature tsd-kind-icon">name<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div>
 				<aside class="tsd-sources">
 					<p>Inherited from <a href="_grid_types_filter_interfaces_d_.filterevent.html">FilterEvent</a>.<a href="_grid_types_filter_interfaces_d_.filterevent.html#name">name</a></p>
 					<ul>
-						<li>Defined in src/grid/types/grid.interfaces.ts:6371</li>
+						<li>Defined in src/grid/types/grid.interfaces.ts:6894</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
 				<a name="previouspage" class="tsd-anchor"></a>
@@ -2514,7 +2509,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">previous<wbr>Page<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">number</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/page.interfaces.d.ts:137</li>
+						<li>Defined in src/grid/types/page.interfaces.d.ts:142</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2530,14 +2525,14 @@ img {
 					</dl>
 				</div>
 			</section>
-			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface tsd-is-inherited tsd-is-private">
+			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface tsd-is-inherited">
 				<a name="requesttype" class="tsd-anchor"></a>
-				<h3><span class="tsd-flag ts-flagOptional">Optional</span> <span class="tsd-flag ts-flagPrivate">Private</span> request<wbr>Type</h3>
+				<h3><span class="tsd-flag ts-flagOptional">Optional</span> request<wbr>Type</h3>
 				<div class="tsd-signature tsd-kind-icon">request<wbr>Type<span class="tsd-signature-symbol">:</span> <a href="../modules/_grid_types_enum_d_.html#action" class="tsd-signature-type">Action</a></div>
 				<aside class="tsd-sources">
 					<p>Inherited from <a href="_grid_types_filter_interfaces_d_.filterevent.html">FilterEvent</a>.<a href="_grid_types_filter_interfaces_d_.filterevent.html#requesttype">requestType</a></p>
 					<ul>
-						<li>Defined in src/grid/types/grid.interfaces.ts:6357</li>
+						<li>Defined in src/grid/types/grid.interfaces.ts:6883</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2552,7 +2547,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">total<wbr>Records<wbr>Count<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/page.interfaces.d.ts:152</li>
+						<li>Defined in src/grid/types/page.interfaces.d.ts:159</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2567,14 +2562,14 @@ img {
 					</dl>
 				</div>
 			</section>
-			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface tsd-is-inherited tsd-is-private">
+			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface tsd-is-inherited">
 				<a name="type" class="tsd-anchor"></a>
-				<h3><span class="tsd-flag ts-flagOptional">Optional</span> <span class="tsd-flag ts-flagPrivate">Private</span> type</h3>
+				<h3><span class="tsd-flag ts-flagOptional">Optional</span> type</h3>
 				<div class="tsd-signature tsd-kind-icon">type<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div>
 				<aside class="tsd-sources">
 					<p>Inherited from <a href="_grid_types_filter_interfaces_d_.filterevent.html">FilterEvent</a>.<a href="_grid_types_filter_interfaces_d_.filterevent.html#type">type</a></p>
 					<ul>
-						<li>Defined in src/grid/types/grid.interfaces.ts:6363</li>
+						<li>Defined in src/grid/types/grid.interfaces.ts:6888</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">

@@ -2363,10 +2363,10 @@ img {
 </header>
 <nav class="tsd-navigation secondary">
 	<ul>
-		<li class=" tsd-kind-function tsd-parent-kind-external-module tsd-has-type-parameter">
+		<li class=" tsd-kind-function tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private">
 			<a href="_grid_models_pivot_data_d_.html#selectpivotmemberdomain" class="tsd-kind-icon">select<wbr>Pivot<wbr>Member<wbr>Domain</a>
 		</li>
-		<li class=" tsd-kind-function tsd-parent-kind-external-module tsd-has-type-parameter">
+		<li class=" tsd-kind-function tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private">
 			<a href="_grid_models_pivot_data_d_.html#selectpivotsource" class="tsd-kind-icon">select<wbr>Pivot<wbr>Source</a>
 		</li>
 	</ul>
@@ -2377,35 +2377,40 @@ img {
 			<h2>Index</h2>
 			<section class="tsd-panel tsd-index-panel">
 				<div class="tsd-index-content">
-					<section class="tsd-index-section ">
+					<section class="tsd-index-section tsd-is-private tsd-is-private-protected">
 						<h3>Functions</h3>
 						<ul class="tsd-index-list">
-							<li class="tsd-kind-function tsd-parent-kind-external-module tsd-has-type-parameter"><a href="_grid_models_pivot_data_d_.html#selectpivotmemberdomain" class="tsd-kind-icon">select<wbr>Pivot<wbr>Member<wbr>Domain</a></li>
-							<li class="tsd-kind-function tsd-parent-kind-external-module tsd-has-type-parameter"><a href="_grid_models_pivot_data_d_.html#selectpivotsource" class="tsd-kind-icon">select<wbr>Pivot<wbr>Source</a></li>
+							<li class="tsd-kind-function tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private"><a href="_grid_models_pivot_data_d_.html#selectpivotmemberdomain" class="tsd-kind-icon">select<wbr>Pivot<wbr>Member<wbr>Domain</a></li>
+							<li class="tsd-kind-function tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private"><a href="_grid_models_pivot_data_d_.html#selectpivotsource" class="tsd-kind-icon">select<wbr>Pivot<wbr>Source</a></li>
 						</ul>
 					</section>
 				</div>
 			</section>
 		</section>
-		<section class="tsd-panel-group tsd-member-group ">
+		<section class="tsd-panel-group tsd-member-group tsd-is-private tsd-is-private-protected">
 			<h2>Functions</h2>
-			<section class="tsd-panel tsd-member tsd-kind-function tsd-parent-kind-external-module tsd-has-type-parameter">
+			<section class="tsd-panel tsd-member tsd-kind-function tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private">
 				<a name="selectpivotmemberdomain" class="tsd-anchor"></a>
-				<h3>select<wbr>Pivot<wbr>Member<wbr>Domain</h3>
-				<ul class="tsd-signatures tsd-kind-function tsd-parent-kind-external-module tsd-has-type-parameter">
+				<h3><span class="tsd-flag ts-flagPrivate">Private</span> select<wbr>Pivot<wbr>Member<wbr>Domain</h3>
+				<ul class="tsd-signatures tsd-kind-function tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private">
 					<li class="tsd-signature tsd-kind-icon">select<wbr>Pivot<wbr>Member<wbr>Domain&lt;T&gt;<span class="tsd-signature-symbol">(</span>props<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">Partial</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/_grid_types_grid_interfaces_d_.gridprops.html" class="tsd-signature-type">GridProps</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">&gt;</span>, fields<span class="tsd-signature-symbol">: </span><a href="../interfaces/_grid_types_column_interfaces_d_.columnprops.html" class="tsd-signature-type">ColumnProps</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">[]</span>, filter<span class="tsd-signature-symbol">: </span><a href="../interfaces/_grid_types_filter_interfaces_d_.filtersettings.html" class="tsd-signature-type">FilterSettings</a>, search<span class="tsd-signature-symbol">: </span><a href="../interfaces/_grid_types_search_interfaces_d_.searchsettings.html" class="tsd-signature-type">SearchSettings</a>, settings<span class="tsd-signature-symbol">: </span><a href="../interfaces/_grid_types_pivot_interfaces_d_.pivotsettings.html" class="tsd-signature-type">PivotSettings</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">&gt;</span>, field<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">{ </span>all<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol">; </span>available<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol"> }</span></li>
 				</ul>
 				<ul class="tsd-descriptions">
 					<li class="tsd-description">
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/grid/models/pivot-data.d.ts:27</li>
+								<li>Defined in src/grid/models/pivot-data.d.ts:31</li>
 							</ul>
 						</aside>
 						<div class="tsd-comment tsd-typography">
 							<div class="lead">
-								<p>Options ignore their own UI filter, but retain all other source constraints.</p>
+								<p>Selects the records that define all members of a field and the members still available for it.</p>
 							</div>
+							<dl class="tsd-comment-tags">
+								<dt>template</dt>
+								<dd><p>T</p>
+								</dd>
+							</dl>
 						</div>
 						<h4 class="tsd-type-parameters-title">Type parameters</h4>
 						<ul class="tsd-type-parameters">
@@ -2418,42 +2423,42 @@ img {
 							<li>
 								<h5>props: <span class="tsd-signature-type">Partial</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/_grid_types_grid_interfaces_d_.gridprops.html" class="tsd-signature-type">GridProps</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">&gt;</span></h5>
 								<div class="tsd-comment tsd-typography">
-									<p>props.</p>
+									<p>Grid properties that provide the data source and settings.</p>
 								</div>
 							</li>
 							<li>
 								<h5>fields: <a href="../interfaces/_grid_types_column_interfaces_d_.columnprops.html" class="tsd-signature-type">ColumnProps</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">[]</span></h5>
 								<div class="tsd-comment tsd-typography">
-									<p>fields.</p>
+									<p>Columns whose fields can be searched.</p>
 								</div>
 							</li>
 							<li>
 								<h5>filter: <a href="../interfaces/_grid_types_filter_interfaces_d_.filtersettings.html" class="tsd-signature-type">FilterSettings</a></h5>
 								<div class="tsd-comment tsd-typography">
-									<p>filter.</p>
+									<p>Filter settings applied to the available members.</p>
 								</div>
 							</li>
 							<li>
 								<h5>search: <a href="../interfaces/_grid_types_search_interfaces_d_.searchsettings.html" class="tsd-signature-type">SearchSettings</a></h5>
 								<div class="tsd-comment tsd-typography">
-									<p>search.</p>
+									<p>Search settings applied to the available members.</p>
 								</div>
 							</li>
 							<li>
 								<h5>settings: <a href="../interfaces/_grid_types_pivot_interfaces_d_.pivotsettings.html" class="tsd-signature-type">PivotSettings</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">&gt;</span></h5>
 								<div class="tsd-comment tsd-typography">
-									<p>settings.</p>
+									<p>Pivot settings, including member filters.</p>
 								</div>
 							</li>
 							<li>
 								<h5>field: <span class="tsd-signature-type">string</span></h5>
 								<div class="tsd-comment tsd-typography">
-									<p>field.</p>
+									<p>Field whose member domain is selected.</p>
 								</div>
 							</li>
 						</ul>
 						<h4 class="tsd-returns-title">Returns <span class="tsd-signature-symbol">{ </span>all<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol">; </span>available<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol"> }</span></h4>
-						<p>Result.</p>
+						<p>All members and the members available under other filters.</p>
 						<ul class="tsd-parameters">
 							<li class="tsd-parameter">
 								<h5>all<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">[]</span></h5>
@@ -2465,23 +2470,28 @@ img {
 					</li>
 				</ul>
 			</section>
-			<section class="tsd-panel tsd-member tsd-kind-function tsd-parent-kind-external-module tsd-has-type-parameter">
+			<section class="tsd-panel tsd-member tsd-kind-function tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private">
 				<a name="selectpivotsource" class="tsd-anchor"></a>
-				<h3>select<wbr>Pivot<wbr>Source</h3>
-				<ul class="tsd-signatures tsd-kind-function tsd-parent-kind-external-module tsd-has-type-parameter">
+				<h3><span class="tsd-flag ts-flagPrivate">Private</span> select<wbr>Pivot<wbr>Source</h3>
+				<ul class="tsd-signatures tsd-kind-function tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private">
 					<li class="tsd-signature tsd-kind-icon">select<wbr>Pivot<wbr>Source&lt;T&gt;<span class="tsd-signature-symbol">(</span>props<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">Partial</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/_grid_types_grid_interfaces_d_.gridprops.html" class="tsd-signature-type">GridProps</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">&gt;</span>, fields<span class="tsd-signature-symbol">: </span><a href="../interfaces/_grid_types_column_interfaces_d_.columnprops.html" class="tsd-signature-type">ColumnProps</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">[]</span>, filter<span class="tsd-signature-symbol">: </span><a href="../interfaces/_grid_types_filter_interfaces_d_.filtersettings.html" class="tsd-signature-type">FilterSettings</a>, search<span class="tsd-signature-symbol">: </span><a href="../interfaces/_grid_types_search_interfaces_d_.searchsettings.html" class="tsd-signature-type">SearchSettings</a><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">[]</span></li>
 				</ul>
 				<ul class="tsd-descriptions">
 					<li class="tsd-description">
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/grid/models/pivot-data.d.ts:15</li>
+								<li>Defined in src/grid/models/pivot-data.d.ts:17</li>
 							</ul>
 						</aside>
 						<div class="tsd-comment tsd-typography">
 							<div class="lead">
-								<p>Complete-source branch: filtering/search precede pivot aggregation; source paging is never applied.</p>
+								<p>Selects the complete local source records for a pivot calculation.</p>
 							</div>
+							<dl class="tsd-comment-tags">
+								<dt>template</dt>
+								<dd><p>T</p>
+								</dd>
+							</dl>
 						</div>
 						<h4 class="tsd-type-parameters-title">Type parameters</h4>
 						<ul class="tsd-type-parameters">
@@ -2494,30 +2504,30 @@ img {
 							<li>
 								<h5>props: <span class="tsd-signature-type">Partial</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/_grid_types_grid_interfaces_d_.gridprops.html" class="tsd-signature-type">GridProps</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">&gt;</span></h5>
 								<div class="tsd-comment tsd-typography">
-									<p>props.</p>
+									<p>Grid properties that provide the data source and settings.</p>
 								</div>
 							</li>
 							<li>
 								<h5>fields: <a href="../interfaces/_grid_types_column_interfaces_d_.columnprops.html" class="tsd-signature-type">ColumnProps</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">[]</span></h5>
 								<div class="tsd-comment tsd-typography">
-									<p>fields.</p>
+									<p>Columns whose fields can be searched.</p>
 								</div>
 							</li>
 							<li>
 								<h5>filter: <a href="../interfaces/_grid_types_filter_interfaces_d_.filtersettings.html" class="tsd-signature-type">FilterSettings</a></h5>
 								<div class="tsd-comment tsd-typography">
-									<p>filter.</p>
+									<p>Filter settings applied before pivoting.</p>
 								</div>
 							</li>
 							<li>
 								<h5>search: <a href="../interfaces/_grid_types_search_interfaces_d_.searchsettings.html" class="tsd-signature-type">SearchSettings</a></h5>
 								<div class="tsd-comment tsd-typography">
-									<p>search.</p>
+									<p>Search settings applied before pivoting.</p>
 								</div>
 							</li>
 						</ul>
 						<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">[]</span></h4>
-						<p>Result.</p>
+						<p>Filtered, searched, and sorted source records.</p>
 					</li>
 				</ul>
 			</section>

@@ -2375,7 +2375,7 @@ img {
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
 			<a href="_grid_types_pdf_export_interfaces_d_.pdfcellimage.html" class="tsd-kind-icon">Pdf<wbr>Cell<wbr>Image</a>
 		</li>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
 			<a href="_grid_types_pdf_export_interfaces_d_.pdfcellstyle.html" class="tsd-kind-icon">Pdf<wbr>Cell<wbr>Style</a>
 		</li>
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
@@ -2387,7 +2387,7 @@ img {
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter">
 			<a href="_grid_types_pdf_export_interfaces_d_.pdfexportbeforeevent.html" class="tsd-kind-icon">Pdf<wbr>Export<wbr>Before<wbr>Event</a>
 		</li>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
 			<a href="_grid_types_pdf_export_interfaces_d_.pdfexportcustomrange.html" class="tsd-kind-icon">Pdf<wbr>Export<wbr>Custom<wbr>Range</a>
 		</li>
 		<li class="current tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
@@ -2458,20 +2458,6 @@ img {
 	<div class="content-wrap">
 		<section class="tsd-panel tsd-comment">
 			<div class="tsd-comment tsd-typography">
-				<div class="lead">
-					<p>Represents the result of a PDF export operation in the Data Grid.
-					Indicates whether the export operation completed successfully and provides error details if applicable.</p>
-				</div>
-				<dl class="tsd-comment-tags">
-					<dt>example</dt>
-					<dd><pre><code class="language-tsx">const result: PdfExportResult = await pdfExport();
-if (result.success) {
-  console.log(&#39;PDF exported successfully&#39;);
-} else {
-  console.error(&#39;Export failed:&#39;, result.error);
-}</code></pre>
-					</dd>
-				</dl>
 			</div>
 		</section>
 		<section class="tsd-panel tsd-hierarchy">
@@ -2510,20 +2496,9 @@ if (result.success) {
 				<div class="tsd-signature tsd-kind-icon">error<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Error</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:289</li>
+						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:159</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Contains error information if the export operation failed.
-						Only populated when success is false.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>undefined</p>
-						</dd>
-					</dl>
-				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
 				<a name="promise" class="tsd-anchor"></a>
@@ -2531,15 +2506,9 @@ if (result.success) {
 				<div class="tsd-signature tsd-kind-icon">promise<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-symbol">{ </span>blobData<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">Blob</span><span class="tsd-signature-symbol"> }</span><span class="tsd-signature-symbol">&gt;</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:296</li>
+						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:160</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Promise resolving to blob data when <code>isBlob</code> is true in settings.
-						Undefined when <code>isBlob</code> is false or not provided.</p>
-					</div>
-				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
 				<a name="success" class="tsd-anchor"></a>
@@ -2547,14 +2516,9 @@ if (result.success) {
 				<div class="tsd-signature tsd-kind-icon">success<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:281</li>
+						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:158</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Indicates whether the PDF export operation completed successfully.</p>
-					</div>
-				</div>
 			</section>
 		</section>
 		<footer class="with-border-bottom">

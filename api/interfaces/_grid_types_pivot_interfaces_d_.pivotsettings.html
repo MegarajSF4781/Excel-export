@@ -2393,7 +2393,7 @@ img {
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
 			<a href="_grid_types_pivot_interfaces_d_.pivotresultcolumn.html" class="tsd-kind-icon">Pivot<wbr>Result<wbr>Column</a>
 		</li>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
 			<a href="_grid_types_pivot_interfaces_d_.pivotresultrow.html" class="tsd-kind-icon">Pivot<wbr>Result<wbr>Row</a>
 		</li>
 		<li class="current tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter">
@@ -2473,10 +2473,10 @@ img {
 		<li class=" tsd-kind-type-alias tsd-parent-kind-external-module">
 			<a href="../modules/_grid_types_pivot_interfaces_d_.html#pivoterrorcode" class="tsd-kind-icon">Pivot<wbr>Error<wbr>Code</a>
 		</li>
-		<li class=" tsd-kind-type-alias tsd-parent-kind-external-module">
+		<li class=" tsd-kind-type-alias tsd-parent-kind-external-module tsd-is-private">
 			<a href="../modules/_grid_types_pivot_interfaces_d_.html#pivotresultcolumnid" class="tsd-kind-icon">Pivot<wbr>Result<wbr>Column<wbr>Id</a>
 		</li>
-		<li class=" tsd-kind-type-alias tsd-parent-kind-external-module">
+		<li class=" tsd-kind-type-alias tsd-parent-kind-external-module tsd-is-private">
 			<a href="../modules/_grid_types_pivot_interfaces_d_.html#pivotresultrowid" class="tsd-kind-icon">Pivot<wbr>Result<wbr>Row<wbr>Id</a>
 		</li>
 		<li class=" tsd-kind-event tsd-parent-kind-external-module tsd-has-type-parameter">
@@ -2506,6 +2506,9 @@ img {
   showGrandTotals: true,
   showSubTotals: true
 };</code></pre>
+					</dd>
+					<dt>template</dt>
+					<dd><p>T - Source row type for the pivot report.</p>
 					</dd>
 				</dl>
 			</div>
@@ -2563,7 +2566,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">columns<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">(</span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> &amp; </span><span class="tsd-signature-symbol">{}</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">[]</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pivot.interfaces.d.ts:172</li>
+						<li>Defined in src/grid/types/pivot.interfaces.d.ts:281</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2579,12 +2582,12 @@ img {
 				<div class="tsd-signature tsd-kind-icon">custom<wbr>Aggregates<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">keyof </span><a href="_grid_types_pivot_interfaces_d_.pivotcustomaggregate.html" class="tsd-signature-type">PivotCustomAggregate</a><span class="tsd-signature-symbol">[]</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pivot.interfaces.d.ts:156</li>
+						<li>Defined in src/grid/types/pivot.interfaces.d.ts:260</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Custom numeric summaries. Reports with these callbacks use the main thread, including paged reports.</p>
+						<p>Custom numeric summaries available in the pivot value settings.</p>
 					</div>
 				</div>
 			</section>
@@ -2594,7 +2597,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">default<wbr>Expanded<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pivot.interfaces.d.ts:215</li>
+						<li>Defined in src/grid/types/pivot.interfaces.d.ts:334</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2614,7 +2617,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">defer<wbr>Layout<wbr>Update<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pivot.interfaces.d.ts:197</li>
+						<li>Defined in src/grid/types/pivot.interfaces.d.ts:313</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2634,7 +2637,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">enabled<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pivot.interfaces.d.ts:162</li>
+						<li>Defined in src/grid/types/pivot.interfaces.d.ts:267</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2654,12 +2657,12 @@ img {
 				<div class="tsd-signature tsd-kind-icon">execution<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">"sync"</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">"worker"</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pivot.interfaces.d.ts:233</li>
+						<li>Defined in src/grid/types/pivot.interfaces.d.ts:355</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Selects the execution mode used to calculate pivot results.</p>
+						<p>Selects whether pivot calculations run synchronously or in a worker.</p>
 					</div>
 					<dl class="tsd-comment-tags">
 						<dt>default</dt>
@@ -2674,7 +2677,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">max<wbr>Generated<wbr>Columns<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pivot.interfaces.d.ts:221</li>
+						<li>Defined in src/grid/types/pivot.interfaces.d.ts:341</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2694,13 +2697,12 @@ img {
 				<div class="tsd-signature tsd-kind-icon">member<wbr>Filters<span class="tsd-signature-symbol">:</span> <a href="_grid_types_pivot_interfaces_d_.pivotmemberfilter.html" class="tsd-signature-type">PivotMemberFilter</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">[]</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pivot.interfaces.d.ts:185</li>
+						<li>Defined in src/grid/types/pivot.interfaces.d.ts:299</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Source-member selections applied before aggregation.
-						Supports engine paging and worker-driven calculations when enabled.</p>
+						<p>Source-member selections applied before aggregation to filter source rows.</p>
 					</div>
 				</div>
 			</section>
@@ -2710,7 +2712,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">member<wbr>Sorts<span class="tsd-signature-symbol">:</span> <a href="_grid_types_pivot_interfaces_d_.pivotmembersort.html" class="tsd-signature-type">PivotMemberSort</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">[]</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pivot.interfaces.d.ts:180</li>
+						<li>Defined in src/grid/types/pivot.interfaces.d.ts:293</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2725,7 +2727,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">rows<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">(</span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> &amp; </span><span class="tsd-signature-symbol">{}</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">[]</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pivot.interfaces.d.ts:167</li>
+						<li>Defined in src/grid/types/pivot.interfaces.d.ts:274</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2741,7 +2743,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">show<wbr>Grand<wbr>Totals<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pivot.interfaces.d.ts:209</li>
+						<li>Defined in src/grid/types/pivot.interfaces.d.ts:327</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2761,7 +2763,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">show<wbr>Panel<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pivot.interfaces.d.ts:191</li>
+						<li>Defined in src/grid/types/pivot.interfaces.d.ts:306</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2781,7 +2783,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">show<wbr>Sub<wbr>Totals<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pivot.interfaces.d.ts:203</li>
+						<li>Defined in src/grid/types/pivot.interfaces.d.ts:320</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2801,7 +2803,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">show<wbr>Tooltip<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pivot.interfaces.d.ts:240</li>
+						<li>Defined in src/grid/types/pivot.interfaces.d.ts:363</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2822,7 +2824,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">tooltip<wbr>Template<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>context<span class="tsd-signature-symbol">: </span><a href="_grid_types_pivot_interfaces_d_.pivotcellcontext.html" class="tsd-signature-type">PivotCellContext</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">ReactNode</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pivot.interfaces.d.ts:248</li>
+						<li>Defined in src/grid/types/pivot.interfaces.d.ts:372</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2832,7 +2834,7 @@ img {
 					</div>
 					<dl class="tsd-comment-tags">
 						<dt>param</dt>
-						<dd><p>Hovered pivot value cell context.</p>
+						<dd><p>Hovered value-cell context with its source records, result coordinates, and value.</p>
 						</dd>
 						<dt>returns</dt>
 						<dd><p>Tooltip content.</p>
@@ -2867,12 +2869,12 @@ img {
 				<div class="tsd-signature tsd-kind-icon">use<wbr>Engine<wbr>Paging<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pivot.interfaces.d.ts:227</li>
+						<li>Defined in src/grid/types/pivot.interfaces.d.ts:348</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Calculates result pages using a retained engine session.</p>
+						<p>Calculates pivot results in response to page requests while reusing the current report.</p>
 					</div>
 					<dl class="tsd-comment-tags">
 						<dt>default</dt>
@@ -2887,7 +2889,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">values<span class="tsd-signature-symbol">:</span> <a href="_grid_types_pivot_interfaces_d_.pivotvalue.html" class="tsd-signature-type">PivotValue</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">[]</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pivot.interfaces.d.ts:176</li>
+						<li>Defined in src/grid/types/pivot.interfaces.d.ts:287</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">

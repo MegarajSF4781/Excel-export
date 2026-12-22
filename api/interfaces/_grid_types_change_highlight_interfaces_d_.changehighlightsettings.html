@@ -2369,6 +2369,9 @@ img {
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter">
 			<a href="_grid_types_change_highlight_interfaces_d_.cellchangehighlightstarteventargs.html" class="tsd-kind-icon">Cell<wbr>Change<wbr>Highlight<wbr>Start<wbr>Event<wbr>Args</a>
 		</li>
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private">
+			<a href="_grid_types_change_highlight_interfaces_d_.changehighlightmodule.html" class="tsd-kind-icon">Change<wbr>Highlight<wbr>Module</a>
+		</li>
 		<li class="current tsd-kind-interface tsd-parent-kind-external-module">
 			<a href="_grid_types_change_highlight_interfaces_d_.changehighlightsettings.html" class="tsd-kind-icon">Change<wbr>Highlight<wbr>Settings</a>
 			<ul>
@@ -2383,13 +2386,35 @@ img {
 				</li>
 			</ul>
 		</li>
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private">
+			<a href="_grid_types_change_highlight_interfaces_d_.datasourcehighlightsnapshot.html" class="tsd-kind-icon">Data<wbr>Source<wbr>Highlight<wbr>Snapshot</a>
+		</li>
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
 			<a href="_grid_types_change_highlight_interfaces_d_.highlightdatacellsoptions.html" class="tsd-kind-icon">Highlight<wbr>Data<wbr>Cells<wbr>Options</a>
+		</li>
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private">
+			<a href="_grid_types_change_highlight_interfaces_d_.pendingdatasourcehighlight.html" class="tsd-kind-icon">Pending<wbr>Data<wbr>Source<wbr>Highlight</a>
+		</li>
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private">
+			<a href="_grid_types_change_highlight_interfaces_d_.pendinghighlight.html" class="tsd-kind-icon">Pending<wbr>Highlight</a>
+		</li>
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
+			<a href="_grid_types_change_highlight_interfaces_d_.templatetransition.html" class="tsd-kind-icon">Template<wbr>Transition</a>
+		</li>
+		<li class=" tsd-kind-type-alias tsd-parent-kind-external-module tsd-is-private">
+			<a href="../modules/_grid_types_change_highlight_interfaces_d_.html#datasourcehighlightvalues" class="tsd-kind-icon">Data<wbr>Source<wbr>Highlight<wbr>Values</a>
 		</li>
 	</ul>
 </nav>
 <div class="container container-main">
 	<div class="content-wrap">
+		<section class="tsd-panel tsd-comment">
+			<div class="tsd-comment tsd-typography">
+				<div class="lead">
+					<p>Configures the timing and filtered-result behavior of cell change highlights.</p>
+				</div>
+			</div>
+		</section>
 		<section class="tsd-panel tsd-hierarchy">
 			<h3>Hierarchy</h3>
 			<ul class="tsd-hierarchy">
@@ -2421,12 +2446,13 @@ img {
 				<div class="tsd-signature tsd-kind-icon">allow<wbr>Filtered<wbr>Change<wbr>Highlight<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/change-highlight.interfaces.d.ts:22</li>
+						<li>Defined in src/grid/types/change-highlight.interfaces.d.ts:28</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Allows background highlighting of filter-field cells when a data update</p>
+						<p>Controls highlighting of active filter fields when a data update adds a row
+						to the unchanged filtered result set.</p>
 					</div>
 					<dl class="tsd-comment-tags">
 						<dt>default</dt>
@@ -2441,14 +2467,12 @@ img {
 				<div class="tsd-signature tsd-kind-icon">fade<wbr>Duration<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/change-highlight.interfaces.d.ts:16</li>
+						<li>Defined in src/grid/types/change-highlight.interfaces.d.ts:20</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Duration in milliseconds for the background highlight fade, and also the
-							duration for <code>ShowChangeTemplate</code> difference fade and <code>SlideChangeTemplate</code>
-						transition animation.</p>
+						<p>Duration in milliseconds for the background fade and built-in value transitions.</p>
 					</div>
 					<dl class="tsd-comment-tags">
 						<dt>default</dt>
@@ -2463,13 +2487,12 @@ img {
 				<div class="tsd-signature tsd-kind-icon">flash<wbr>Duration<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/change-highlight.interfaces.d.ts:8</li>
+						<li>Defined in src/grid/types/change-highlight.interfaces.d.ts:13</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Duration in milliseconds for the initial fully visible background flash.
-						After this time, the highlight transitions to the fade phase.</p>
+						<p>Duration in milliseconds for the initial background flash.</p>
 					</div>
 					<dl class="tsd-comment-tags">
 						<dt>default</dt>

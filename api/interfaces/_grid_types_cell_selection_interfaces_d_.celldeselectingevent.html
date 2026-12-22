@@ -2372,7 +2372,7 @@ img {
 		<li class="current tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private">
 			<a href="_grid_types_cell_selection_interfaces_d_.celldeselectingevent.html" class="tsd-kind-icon">Cell<wbr>Deselecting<wbr>Event</a>
 			<ul>
-				<li class=" tsd-kind-property tsd-parent-kind-interface">
+				<li class=" tsd-kind-property tsd-parent-kind-interface tsd-is-private">
 					<a href="_grid_types_cell_selection_interfaces_d_.celldeselectingevent.html#cancel" class="tsd-kind-icon">cancel</a>
 				</li>
 				<li class=" tsd-kind-property tsd-parent-kind-interface tsd-is-inherited">
@@ -2404,7 +2404,7 @@ img {
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private">
 			<a href="_grid_types_cell_selection_interfaces_d_.cellselectingevent.html" class="tsd-kind-icon">Cell<wbr>Selecting<wbr>Event</a>
 		</li>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
 			<a href="_grid_types_cell_selection_interfaces_d_.cellselectionmodel.html" class="tsd-kind-icon">Cell<wbr>Selection<wbr>Model</a>
 		</li>
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
@@ -2416,10 +2416,6 @@ img {
 	<div class="content-wrap">
 		<section class="tsd-panel tsd-comment">
 			<div class="tsd-comment tsd-typography">
-				<div class="lead">
-					<p>Event arguments for cell deselecting events (before deselection is finalized).
-					Extends CellDeselectEvent with cancellation capability.</p>
-				</div>
 			</div>
 		</section>
 		<section class="tsd-panel tsd-type-parameters">
@@ -2450,7 +2446,7 @@ img {
 					<section class="tsd-index-section ">
 						<h3>Properties</h3>
 						<ul class="tsd-index-list">
-							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_grid_types_cell_selection_interfaces_d_.celldeselectingevent.html#cancel" class="tsd-kind-icon">cancel</a></li>
+							<li class="tsd-kind-property tsd-parent-kind-interface tsd-is-private"><a href="_grid_types_cell_selection_interfaces_d_.celldeselectingevent.html#cancel" class="tsd-kind-icon">cancel</a></li>
 							<li class="tsd-kind-property tsd-parent-kind-interface tsd-is-inherited"><a href="_grid_types_cell_selection_interfaces_d_.celldeselectingevent.html#cells" class="tsd-kind-icon">cells</a></li>
 							<li class="tsd-kind-property tsd-parent-kind-interface tsd-is-inherited"><a href="_grid_types_cell_selection_interfaces_d_.celldeselectingevent.html#data" class="tsd-kind-icon">data</a></li>
 							<li class="tsd-kind-property tsd-parent-kind-interface tsd-is-inherited"><a href="_grid_types_cell_selection_interfaces_d_.celldeselectingevent.html#deselectedrowcells" class="tsd-kind-icon">deselected<wbr>Row<wbr>Cells</a></li>
@@ -2462,24 +2458,16 @@ img {
 		</section>
 		<section class="tsd-panel-group tsd-member-group ">
 			<h2>Properties</h2>
-			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
+			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface tsd-is-private">
 				<a name="cancel" class="tsd-anchor"></a>
-				<h3>cancel</h3>
+				<h3><span class="tsd-flag ts-flagPrivate">Private</span> cancel</h3>
 				<div class="tsd-signature tsd-kind-icon">cancel<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:251</li>
+						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:156</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Set to true to cancel the cell deselection operation.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>false</p>
-						</dd>
-					</dl>
 				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface tsd-is-inherited">
@@ -2489,19 +2477,13 @@ img {
 				<aside class="tsd-sources">
 					<p>Inherited from <a href="_grid_types_cell_selection_interfaces_d_.celldeselectevent.html">CellDeselectEvent</a>.<a href="_grid_types_cell_selection_interfaces_d_.celldeselectevent.html#cells">cells</a></p>
 					<ul>
-						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:216</li>
+						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:133</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Array of cell positions being deselected in data-based format.
-						Uses primary key and field name for persistent identification.</p>
+						<p>Deselected cells identified by row key and field name.</p>
 					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>[]</p>
-						</dd>
-					</dl>
 				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface tsd-is-inherited">
@@ -2511,18 +2493,13 @@ img {
 				<aside class="tsd-sources">
 					<p>Inherited from <a href="_grid_types_cell_selection_interfaces_d_.celldeselectevent.html">CellDeselectEvent</a>.<a href="_grid_types_cell_selection_interfaces_d_.celldeselectevent.html#data">data</a></p>
 					<ul>
-						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:222</li>
+						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:139</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Array of cell data values for cells being deselected.</p>
+						<p>Data for the deselected cells.</p>
 					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>[]</p>
-						</dd>
-					</dl>
 				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface tsd-is-inherited">
@@ -2532,21 +2509,13 @@ img {
 				<aside class="tsd-sources">
 					<p>Inherited from <a href="_grid_types_cell_selection_interfaces_d_.celldeselectevent.html">CellDeselectEvent</a>.<a href="_grid_types_cell_selection_interfaces_d_.celldeselectevent.html#deselectedrowcells">deselectedRowCells</a></p>
 					<ul>
-						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:237</li>
+						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:151</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Array of deselected cells grouped by row in the format appropriate for the current selection mode.
-							In index-based mode: contains <code>{ rowIndex, cellIndexes }</code> format.
-							In data-based mode: contains <code>{ rowKey, fieldNames }</code> format.
-						Populated when cellPersistSelection is enabled or when working with persistent key values.</p>
+						<p>Deselected cells grouped by row, when row-grouped data is available.</p>
 					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>undefined</p>
-						</dd>
-					</dl>
 				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface tsd-is-inherited">
@@ -2556,18 +2525,13 @@ img {
 				<aside class="tsd-sources">
 					<p>Inherited from <a href="_grid_types_cell_selection_interfaces_d_.celldeselectevent.html">CellDeselectEvent</a>.<a href="_grid_types_cell_selection_interfaces_d_.celldeselectevent.html#event">event</a></p>
 					<ul>
-						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:228</li>
+						<li>Defined in src/grid/types/cell-selection.interfaces.d.ts:145</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>The browser event that triggered the deselection.</p>
+						<p>Browser event that triggered the deselection.</p>
 					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>-</p>
-						</dd>
-					</dl>
 				</div>
 			</section>
 		</section>

@@ -2363,7 +2363,7 @@ img {
 </header>
 <nav class="tsd-navigation secondary">
 	<ul>
-		<li class=" tsd-kind-function tsd-parent-kind-external-module">
+		<li class=" tsd-kind-function tsd-parent-kind-external-module tsd-is-private">
 			<a href="_grid_hooks_useimmediatesearch_d_.html#useimmediatesearch" class="tsd-kind-icon">use<wbr>Immediate<wbr>Search</a>
 		</li>
 	</ul>
@@ -2374,54 +2374,47 @@ img {
 			<h2>Index</h2>
 			<section class="tsd-panel tsd-index-panel">
 				<div class="tsd-index-content">
-					<section class="tsd-index-section ">
+					<section class="tsd-index-section tsd-is-private tsd-is-private-protected">
 						<h3>Functions</h3>
 						<ul class="tsd-index-list">
-							<li class="tsd-kind-function tsd-parent-kind-external-module"><a href="_grid_hooks_useimmediatesearch_d_.html#useimmediatesearch" class="tsd-kind-icon">use<wbr>Immediate<wbr>Search</a></li>
+							<li class="tsd-kind-function tsd-parent-kind-external-module tsd-is-private"><a href="_grid_hooks_useimmediatesearch_d_.html#useimmediatesearch" class="tsd-kind-icon">use<wbr>Immediate<wbr>Search</a></li>
 						</ul>
 					</section>
 				</div>
 			</section>
 		</section>
-		<section class="tsd-panel-group tsd-member-group ">
+		<section class="tsd-panel-group tsd-member-group tsd-is-private tsd-is-private-protected">
 			<h2>Functions</h2>
-			<section class="tsd-panel tsd-member tsd-kind-function tsd-parent-kind-external-module">
+			<section class="tsd-panel tsd-member tsd-kind-function tsd-parent-kind-external-module tsd-is-private">
 				<a name="useimmediatesearch" class="tsd-anchor"></a>
-				<h3>use<wbr>Immediate<wbr>Search</h3>
-				<ul class="tsd-signatures tsd-kind-function tsd-parent-kind-external-module">
+				<h3><span class="tsd-flag ts-flagPrivate">Private</span> use<wbr>Immediate<wbr>Search</h3>
+				<ul class="tsd-signatures tsd-kind-function tsd-parent-kind-external-module tsd-is-private">
 					<li class="tsd-signature tsd-kind-icon">use<wbr>Immediate<wbr>Search<span class="tsd-signature-symbol">(</span>searchSettings<span class="tsd-signature-symbol">: </span><a href="../interfaces/_grid_types_search_interfaces_d_.searchsettings.html" class="tsd-signature-type">SearchSettings</a><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">undefined</span>, onSearch<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">(</span>value<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">: </span><a href="../interfaces/_grid_types_search_interfaces_d_.useimmediatesearchresult.html" class="tsd-signature-type">UseImmediateSearchResult</a></li>
 				</ul>
 				<ul class="tsd-descriptions">
 					<li class="tsd-description">
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/grid/hooks/useImmediateSearch.d.ts:16</li>
+								<li>Defined in src/grid/hooks/useImmediateSearch.d.ts:11</li>
 							</ul>
 						</aside>
 						<div class="tsd-comment tsd-typography">
 							<div class="lead">
-								<p>Hook for managing immediate-mode toolbar search.</p>
+								<p>Manages an immediate search input that runs the search after a short pause in typing.</p>
 							</div>
-							<p>Features:</p>
-							<ul>
-								<li>Coalesces rapid input changes</li>
-								<li>Submits after configured delay without further input</li>
-								<li>Allows explicit submission (Enter, Tab, button, clear)</li>
-								<li>Cancels pending debounce on unmount</li>
-							</ul>
 						</div>
 						<h4 class="tsd-parameters-title">Parameters</h4>
 						<ul class="tsd-parameters">
 							<li>
 								<h5>searchSettings: <a href="../interfaces/_grid_types_search_interfaces_d_.searchsettings.html" class="tsd-signature-type">SearchSettings</a><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">undefined</span></h5>
 								<div class="tsd-comment tsd-typography">
-									<p>Grid search settings</p>
+									<p>Search settings, including the debounce and mode.</p>
 								</div>
 							</li>
 							<li>
 								<h5>onSearch: <span class="tsd-signature-symbol">(</span>value<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></h5>
 								<div class="tsd-comment tsd-typography">
-									<p>Callback to invoke when search should be submitted</p>
+									<p>Callback invoked with the value to search.</p>
 								</div>
 								<ul class="tsd-parameters">
 									<li class="tsd-parameter-siganture">
@@ -2444,7 +2437,7 @@ img {
 							</li>
 						</ul>
 						<h4 class="tsd-returns-title">Returns <a href="../interfaces/_grid_types_search_interfaces_d_.useimmediatesearchresult.html" class="tsd-signature-type">UseImmediateSearchResult</a></h4>
-						<p>Utilities for toolbar input management</p>
+						<p>Input handlers and pending state for the search box.</p>
 					</li>
 				</ul>
 			</section>

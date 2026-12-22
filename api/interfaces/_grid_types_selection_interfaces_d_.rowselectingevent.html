@@ -2428,11 +2428,6 @@ img {
 	<div class="content-wrap">
 		<section class="tsd-panel tsd-comment">
 			<div class="tsd-comment tsd-typography">
-				<div class="lead">
-					<p>Represents event arguments for row selecting events in the Grid, extending RowSelectEvent.
-						Includes additional properties to control selection behavior, such as key modifiers and cancellation.
-					Used internally to manage the selection process before it is finalized.</p>
-				</div>
 			</div>
 		</section>
 		<section class="tsd-panel tsd-type-parameters">
@@ -2487,16 +2482,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">cancel<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/selection.interfaces.d.ts:500</li>
+						<li>Defined in src/grid/types/selection.interfaces.d.ts:281</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Determines whether the selection event should be cancelled.
-							When set to true, prevents the row(s) from being selected, allowing validation or conditional logic.
-						Used in event handlers to control selection outcomes.</p>
-					</div>
-				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface tsd-is-inherited">
 				<a name="data" class="tsd-anchor"></a>
@@ -2505,7 +2493,7 @@ img {
 				<aside class="tsd-sources">
 					<p>Inherited from <a href="_grid_types_selection_interfaces_d_.rowselectevent.html">RowSelectEvent</a>.<a href="_grid_types_selection_interfaces_d_.rowselectevent.html#data">data</a></p>
 					<ul>
-						<li>Defined in src/grid/types/selection.interfaces.d.ts:411</li>
+						<li>Defined in src/grid/types/selection.interfaces.d.ts:210</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2528,7 +2516,7 @@ img {
 				<aside class="tsd-sources">
 					<p>Inherited from <a href="_grid_types_selection_interfaces_d_.rowselectevent.html">RowSelectEvent</a>.<a href="_grid_types_selection_interfaces_d_.rowselectevent.html#deselectedcurrentrowindexes">deSelectedCurrentRowIndexes</a></p>
 					<ul>
-						<li>Defined in src/grid/types/selection.interfaces.d.ts:451</li>
+						<li>Defined in src/grid/types/selection.interfaces.d.ts:255</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2551,7 +2539,7 @@ img {
 				<aside class="tsd-sources">
 					<p>Inherited from <a href="_grid_types_selection_interfaces_d_.rowselectevent.html">RowSelectEvent</a>.<a href="_grid_types_selection_interfaces_d_.rowselectevent.html#deselectedrowindex">deSelectedRowIndex</a></p>
 					<ul>
-						<li>Defined in src/grid/types/selection.interfaces.d.ts:427</li>
+						<li>Defined in src/grid/types/selection.interfaces.d.ts:228</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2574,7 +2562,7 @@ img {
 				<aside class="tsd-sources">
 					<p>Inherited from <a href="_grid_types_selection_interfaces_d_.rowselectevent.html">RowSelectEvent</a>.<a href="_grid_types_selection_interfaces_d_.rowselectevent.html#event">event</a></p>
 					<ul>
-						<li>Defined in src/grid/types/selection.interfaces.d.ts:469</li>
+						<li>Defined in src/grid/types/selection.interfaces.d.ts:275</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2597,21 +2585,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">is<wbr>Ctrl<wbr>Pressed<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/selection.interfaces.d.ts:486</li>
+						<li>Defined in src/grid/types/selection.interfaces.d.ts:279</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Indicates whether the CTRL key was pressed during the selection event.
-							When true, enables additive selection in multiple selection mode, allowing users to select multiple rows.
-						Used to detect user intent for multi-selection behavior.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>false</p>
-						</dd>
-					</dl>
-				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
 				<a name="isshiftpressed" class="tsd-anchor"></a>
@@ -2619,21 +2595,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">is<wbr>Shift<wbr>Pressed<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/selection.interfaces.d.ts:494</li>
+						<li>Defined in src/grid/types/selection.interfaces.d.ts:280</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Indicates whether the SHIFT key was pressed during the selection event.
-							When true, enables range selection in multiple selection mode, selecting all rows between two points.
-						Used to detect user intent for range-based selection.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>false</p>
-						</dd>
-					</dl>
-				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface tsd-is-inherited">
 				<a name="row" class="tsd-anchor"></a>
@@ -2642,7 +2606,7 @@ img {
 				<aside class="tsd-sources">
 					<p>Inherited from <a href="_grid_types_selection_interfaces_d_.rowselectevent.html">RowSelectEvent</a>.<a href="_grid_types_selection_interfaces_d_.rowselectevent.html#row">row</a></p>
 					<ul>
-						<li>Defined in src/grid/types/selection.interfaces.d.ts:459</li>
+						<li>Defined in src/grid/types/selection.interfaces.d.ts:264</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2665,7 +2629,7 @@ img {
 				<aside class="tsd-sources">
 					<p>Inherited from <a href="_grid_types_selection_interfaces_d_.rowselectevent.html">RowSelectEvent</a>.<a href="_grid_types_selection_interfaces_d_.rowselectevent.html#selectedcurrentrowindexes">selectedCurrentRowIndexes</a></p>
 					<ul>
-						<li>Defined in src/grid/types/selection.interfaces.d.ts:443</li>
+						<li>Defined in src/grid/types/selection.interfaces.d.ts:246</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2688,7 +2652,7 @@ img {
 				<aside class="tsd-sources">
 					<p>Inherited from <a href="_grid_types_selection_interfaces_d_.rowselectevent.html">RowSelectEvent</a>.<a href="_grid_types_selection_interfaces_d_.rowselectevent.html#selectedrowindex">selectedRowIndex</a></p>
 					<ul>
-						<li>Defined in src/grid/types/selection.interfaces.d.ts:419</li>
+						<li>Defined in src/grid/types/selection.interfaces.d.ts:219</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2711,7 +2675,7 @@ img {
 				<aside class="tsd-sources">
 					<p>Inherited from <a href="_grid_types_selection_interfaces_d_.rowselectevent.html">RowSelectEvent</a>.<a href="_grid_types_selection_interfaces_d_.rowselectevent.html#selectedrowindexes">selectedRowIndexes</a></p>
 					<ul>
-						<li>Defined in src/grid/types/selection.interfaces.d.ts:435</li>
+						<li>Defined in src/grid/types/selection.interfaces.d.ts:237</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">

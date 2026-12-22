@@ -2378,17 +2378,17 @@ img {
 		<li class="current tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter">
 			<a href="_grid_types_print_interfaces_d_.printsettings.html" class="tsd-kind-icon">Print<wbr>Settings</a>
 			<ul>
+				<li class=" tsd-kind-event tsd-parent-kind-interface">
+					<a href="_grid_types_print_interfaces_d_.printsettings.html#onafterprint" class="tsd-kind-icon">on<wbr>After<wbr>Print</a>
+				</li>
+				<li class=" tsd-kind-event tsd-parent-kind-interface">
+					<a href="_grid_types_print_interfaces_d_.printsettings.html#onbeforeprint" class="tsd-kind-icon">on<wbr>Before<wbr>Print</a>
+				</li>
 				<li class=" tsd-kind-property tsd-parent-kind-interface">
 					<a href="_grid_types_print_interfaces_d_.printsettings.html#customrange" class="tsd-kind-icon">custom<wbr>Range</a>
 				</li>
 				<li class=" tsd-kind-property tsd-parent-kind-interface">
 					<a href="_grid_types_print_interfaces_d_.printsettings.html#maxrowswarningthreshold" class="tsd-kind-icon">max<wbr>Rows<wbr>Warning<wbr>Threshold</a>
-				</li>
-				<li class=" tsd-kind-property tsd-parent-kind-interface">
-					<a href="_grid_types_print_interfaces_d_.printsettings.html#onafterprint" class="tsd-kind-icon">on<wbr>After<wbr>Print</a>
-				</li>
-				<li class=" tsd-kind-property tsd-parent-kind-interface">
-					<a href="_grid_types_print_interfaces_d_.printsettings.html#onbeforeprint" class="tsd-kind-icon">on<wbr>Before<wbr>Print</a>
 				</li>
 				<li class=" tsd-kind-property tsd-parent-kind-interface">
 					<a href="_grid_types_print_interfaces_d_.printsettings.html#range" class="tsd-kind-icon">range</a>
@@ -2449,6 +2449,9 @@ img {
 const { print } = useGridPrint(options);
 await print(config);</code></pre>
 					</dd>
+					<dt>template</dt>
+					<dd><p>T - Source row type for the Grid.</p>
+					</dd>
 				</dl>
 			</div>
 		</section>
@@ -2473,18 +2476,110 @@ await print(config);</code></pre>
 			<section class="tsd-panel tsd-index-panel">
 				<div class="tsd-index-content">
 					<section class="tsd-index-section ">
+						<h3>Events</h3>
+						<ul class="tsd-index-list">
+							<li class="tsd-kind-event tsd-parent-kind-interface"><a href="_grid_types_print_interfaces_d_.printsettings.html#onafterprint" class="tsd-kind-icon">on<wbr>After<wbr>Print</a></li>
+							<li class="tsd-kind-event tsd-parent-kind-interface"><a href="_grid_types_print_interfaces_d_.printsettings.html#onbeforeprint" class="tsd-kind-icon">on<wbr>Before<wbr>Print</a></li>
+						</ul>
+					</section>
+					<section class="tsd-index-section ">
 						<h3>Properties</h3>
 						<ul class="tsd-index-list">
 							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_grid_types_print_interfaces_d_.printsettings.html#customrange" class="tsd-kind-icon">custom<wbr>Range</a></li>
 							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_grid_types_print_interfaces_d_.printsettings.html#maxrowswarningthreshold" class="tsd-kind-icon">max<wbr>Rows<wbr>Warning<wbr>Threshold</a></li>
-							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_grid_types_print_interfaces_d_.printsettings.html#onafterprint" class="tsd-kind-icon">on<wbr>After<wbr>Print</a></li>
-							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_grid_types_print_interfaces_d_.printsettings.html#onbeforeprint" class="tsd-kind-icon">on<wbr>Before<wbr>Print</a></li>
 							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_grid_types_print_interfaces_d_.printsettings.html#range" class="tsd-kind-icon">range</a></li>
 							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_grid_types_print_interfaces_d_.printsettings.html#title" class="tsd-kind-icon">title</a></li>
 							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_grid_types_print_interfaces_d_.printsettings.html#windowheight" class="tsd-kind-icon">window<wbr>Height</a></li>
 							<li class="tsd-kind-property tsd-parent-kind-interface"><a href="_grid_types_print_interfaces_d_.printsettings.html#windowwidth" class="tsd-kind-icon">window<wbr>Width</a></li>
 						</ul>
 					</section>
+				</div>
+			</section>
+		</section>
+		<section class="tsd-panel-group tsd-member-group ">
+			<h2>Events</h2>
+			<section class="tsd-panel tsd-member tsd-kind-event tsd-parent-kind-interface">
+				<a name="onafterprint" class="tsd-anchor"></a>
+				<h3><span class="tsd-flag ts-flagOptional">Optional</span> on<wbr>After<wbr>Print</h3>
+				<div class="tsd-signature tsd-kind-icon">on<wbr>After<wbr>Print<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>event<span class="tsd-signature-symbol">: </span><a href="_grid_types_print_interfaces_d_.printafterevent.html" class="tsd-signature-type">PrintAfterEvent</a><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
+				<aside class="tsd-sources">
+					<ul>
+						<li>Defined in src/grid/types/print.interfaces.d.ts:284</li>
+					</ul>
+				</aside>
+				<div class="tsd-comment tsd-typography">
+					<div class="lead">
+						<p>Callback function triggered after the print operation completes or fails.
+						Provides information about the outcome and applied settings for post-print actions.</p>
+					</div>
+					<dl class="tsd-comment-tags">
+						<dt>default</dt>
+						<dd><p>undefined</p>
+						</dd>
+					</dl>
+				</div>
+				<div class="tsd-type-declaration">
+					<h4>Type declaration</h4>
+					<ul class="tsd-parameters">
+						<li class="tsd-parameter-siganture">
+							<ul class="tsd-signatures tsd-kind-type-literal tsd-parent-kind-event">
+								<li class="tsd-signature tsd-kind-icon"><span class="tsd-signature-symbol">(</span>event<span class="tsd-signature-symbol">: </span><a href="_grid_types_print_interfaces_d_.printafterevent.html" class="tsd-signature-type">PrintAfterEvent</a><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">void</span></li>
+							</ul>
+							<ul class="tsd-descriptions">
+								<li class="tsd-description">
+									<h4 class="tsd-parameters-title">Parameters</h4>
+									<ul class="tsd-parameters">
+										<li>
+											<h5>event: <a href="_grid_types_print_interfaces_d_.printafterevent.html" class="tsd-signature-type">PrintAfterEvent</a></h5>
+										</li>
+									</ul>
+									<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4>
+								</li>
+							</ul>
+						</li>
+					</ul>
+				</div>
+			</section>
+			<section class="tsd-panel tsd-member tsd-kind-event tsd-parent-kind-interface">
+				<a name="onbeforeprint" class="tsd-anchor"></a>
+				<h3><span class="tsd-flag ts-flagOptional">Optional</span> on<wbr>Before<wbr>Print</h3>
+				<div class="tsd-signature tsd-kind-icon">on<wbr>Before<wbr>Print<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>event<span class="tsd-signature-symbol">: </span><a href="_grid_types_print_interfaces_d_.printbeforeevent.html" class="tsd-signature-type">PrintBeforeEvent</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
+				<aside class="tsd-sources">
+					<ul>
+						<li>Defined in src/grid/types/print.interfaces.d.ts:275</li>
+					</ul>
+				</aside>
+				<div class="tsd-comment tsd-typography">
+					<div class="lead">
+						<p>Callback function triggered before the print operation begins.
+						Provides access to columns, data, and configuration for customization or cancellation.</p>
+					</div>
+					<dl class="tsd-comment-tags">
+						<dt>default</dt>
+						<dd><p>undefined</p>
+						</dd>
+					</dl>
+				</div>
+				<div class="tsd-type-declaration">
+					<h4>Type declaration</h4>
+					<ul class="tsd-parameters">
+						<li class="tsd-parameter-siganture">
+							<ul class="tsd-signatures tsd-kind-type-literal tsd-parent-kind-event">
+								<li class="tsd-signature tsd-kind-icon"><span class="tsd-signature-symbol">(</span>event<span class="tsd-signature-symbol">: </span><a href="_grid_types_print_interfaces_d_.printbeforeevent.html" class="tsd-signature-type">PrintBeforeEvent</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">void</span></li>
+							</ul>
+							<ul class="tsd-descriptions">
+								<li class="tsd-description">
+									<h4 class="tsd-parameters-title">Parameters</h4>
+									<ul class="tsd-parameters">
+										<li>
+											<h5>event: <a href="_grid_types_print_interfaces_d_.printbeforeevent.html" class="tsd-signature-type">PrintBeforeEvent</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">&gt;</span></h5>
+										</li>
+									</ul>
+									<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4>
+								</li>
+							</ul>
+						</li>
+					</ul>
 				</div>
 			</section>
 		</section>
@@ -2496,7 +2591,7 @@ await print(config);</code></pre>
 				<div class="tsd-signature tsd-kind-icon">custom<wbr>Range<span class="tsd-signature-symbol">:</span> <a href="_grid_types_print_interfaces_d_.printcustomrange.html" class="tsd-signature-type">PrintCustomRange</a></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/print.interfaces.d.ts:210</li>
+						<li>Defined in src/grid/types/print.interfaces.d.ts:222</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2517,7 +2612,7 @@ await print(config);</code></pre>
 				<div class="tsd-signature tsd-kind-icon">max<wbr>Rows<wbr>Warning<wbr>Threshold<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/print.interfaces.d.ts:228</li>
+						<li>Defined in src/grid/types/print.interfaces.d.ts:241</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2541,96 +2636,12 @@ await print(config);</code></pre>
 				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
-				<a name="onafterprint" class="tsd-anchor"></a>
-				<h3><span class="tsd-flag ts-flagOptional">Optional</span> on<wbr>After<wbr>Print</h3>
-				<div class="tsd-signature tsd-kind-icon">on<wbr>After<wbr>Print<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>event<span class="tsd-signature-symbol">: </span><a href="_grid_types_print_interfaces_d_.printafterevent.html" class="tsd-signature-type">PrintAfterEvent</a><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
-				<aside class="tsd-sources">
-					<ul>
-						<li>Defined in src/grid/types/print.interfaces.d.ts:269</li>
-					</ul>
-				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Callback function triggered after the print operation completes or fails.
-						Provides information about the outcome and applied settings for post-print actions.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>undefined</p>
-						</dd>
-					</dl>
-				</div>
-				<div class="tsd-type-declaration">
-					<h4>Type declaration</h4>
-					<ul class="tsd-parameters">
-						<li class="tsd-parameter-siganture">
-							<ul class="tsd-signatures tsd-kind-type-literal tsd-parent-kind-property">
-								<li class="tsd-signature tsd-kind-icon"><span class="tsd-signature-symbol">(</span>event<span class="tsd-signature-symbol">: </span><a href="_grid_types_print_interfaces_d_.printafterevent.html" class="tsd-signature-type">PrintAfterEvent</a><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">void</span></li>
-							</ul>
-							<ul class="tsd-descriptions">
-								<li class="tsd-description">
-									<h4 class="tsd-parameters-title">Parameters</h4>
-									<ul class="tsd-parameters">
-										<li>
-											<h5>event: <a href="_grid_types_print_interfaces_d_.printafterevent.html" class="tsd-signature-type">PrintAfterEvent</a></h5>
-										</li>
-									</ul>
-									<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4>
-								</li>
-							</ul>
-						</li>
-					</ul>
-				</div>
-			</section>
-			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
-				<a name="onbeforeprint" class="tsd-anchor"></a>
-				<h3><span class="tsd-flag ts-flagOptional">Optional</span> on<wbr>Before<wbr>Print</h3>
-				<div class="tsd-signature tsd-kind-icon">on<wbr>Before<wbr>Print<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>event<span class="tsd-signature-symbol">: </span><a href="_grid_types_print_interfaces_d_.printbeforeevent.html" class="tsd-signature-type">PrintBeforeEvent</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
-				<aside class="tsd-sources">
-					<ul>
-						<li>Defined in src/grid/types/print.interfaces.d.ts:261</li>
-					</ul>
-				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Callback function triggered before the print operation begins.
-						Provides access to columns, data, and configuration for customization or cancellation.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>undefined</p>
-						</dd>
-					</dl>
-				</div>
-				<div class="tsd-type-declaration">
-					<h4>Type declaration</h4>
-					<ul class="tsd-parameters">
-						<li class="tsd-parameter-siganture">
-							<ul class="tsd-signatures tsd-kind-type-literal tsd-parent-kind-property">
-								<li class="tsd-signature tsd-kind-icon"><span class="tsd-signature-symbol">(</span>event<span class="tsd-signature-symbol">: </span><a href="_grid_types_print_interfaces_d_.printbeforeevent.html" class="tsd-signature-type">PrintBeforeEvent</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">void</span></li>
-							</ul>
-							<ul class="tsd-descriptions">
-								<li class="tsd-description">
-									<h4 class="tsd-parameters-title">Parameters</h4>
-									<ul class="tsd-parameters">
-										<li>
-											<h5>event: <a href="_grid_types_print_interfaces_d_.printbeforeevent.html" class="tsd-signature-type">PrintBeforeEvent</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">&gt;</span></h5>
-										</li>
-									</ul>
-									<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4>
-								</li>
-							</ul>
-						</li>
-					</ul>
-				</div>
-			</section>
-			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
 				<a name="range" class="tsd-anchor"></a>
 				<h3><span class="tsd-flag ts-flagOptional">Optional</span> range</h3>
 				<div class="tsd-signature tsd-kind-icon">range<span class="tsd-signature-symbol">:</span> <a href="../modules/_grid_types_enum_d_.html#printrange" class="tsd-signature-type">PrintRange</a></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/print.interfaces.d.ts:202</li>
+						<li>Defined in src/grid/types/print.interfaces.d.ts:214</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2657,7 +2668,7 @@ await print(config);</code></pre>
 				<div class="tsd-signature tsd-kind-icon">title<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/print.interfaces.d.ts:236</li>
+						<li>Defined in src/grid/types/print.interfaces.d.ts:249</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2678,7 +2689,7 @@ await print(config);</code></pre>
 				<div class="tsd-signature tsd-kind-icon">window<wbr>Height<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/print.interfaces.d.ts:253</li>
+						<li>Defined in src/grid/types/print.interfaces.d.ts:266</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2699,7 +2710,7 @@ await print(config);</code></pre>
 				<div class="tsd-signature tsd-kind-icon">window<wbr>Width<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/print.interfaces.d.ts:245</li>
+						<li>Defined in src/grid/types/print.interfaces.d.ts:258</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">

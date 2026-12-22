@@ -2383,11 +2383,29 @@ img {
 				</li>
 			</ul>
 		</li>
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private">
+			<a href="_grid_types_change_highlight_interfaces_d_.changehighlightmodule.html" class="tsd-kind-icon">Change<wbr>Highlight<wbr>Module</a>
+		</li>
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
 			<a href="_grid_types_change_highlight_interfaces_d_.changehighlightsettings.html" class="tsd-kind-icon">Change<wbr>Highlight<wbr>Settings</a>
 		</li>
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private">
+			<a href="_grid_types_change_highlight_interfaces_d_.datasourcehighlightsnapshot.html" class="tsd-kind-icon">Data<wbr>Source<wbr>Highlight<wbr>Snapshot</a>
+		</li>
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
 			<a href="_grid_types_change_highlight_interfaces_d_.highlightdatacellsoptions.html" class="tsd-kind-icon">Highlight<wbr>Data<wbr>Cells<wbr>Options</a>
+		</li>
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private">
+			<a href="_grid_types_change_highlight_interfaces_d_.pendingdatasourcehighlight.html" class="tsd-kind-icon">Pending<wbr>Data<wbr>Source<wbr>Highlight</a>
+		</li>
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private">
+			<a href="_grid_types_change_highlight_interfaces_d_.pendinghighlight.html" class="tsd-kind-icon">Pending<wbr>Highlight</a>
+		</li>
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
+			<a href="_grid_types_change_highlight_interfaces_d_.templatetransition.html" class="tsd-kind-icon">Template<wbr>Transition</a>
+		</li>
+		<li class=" tsd-kind-type-alias tsd-parent-kind-external-module tsd-is-private">
+			<a href="../modules/_grid_types_change_highlight_interfaces_d_.html#datasourcehighlightvalues" class="tsd-kind-icon">Data<wbr>Source<wbr>Highlight<wbr>Values</a>
 		</li>
 	</ul>
 </nav>
@@ -2396,8 +2414,8 @@ img {
 		<section class="tsd-panel tsd-comment">
 			<div class="tsd-comment tsd-typography">
 				<div class="lead">
-					<p>Event arguments fired before a cell change highlight presentation starts.
-					This event is cancelable; set <code>cancel = true</code> to skip the presentation for this cell.</p>
+					<p>Provides the changed cell details before its visual presentation starts.
+					Setting <code>cancel</code> to <code>true</code> skips the presentation without canceling the data update.</p>
 				</div>
 			</div>
 		</section>
@@ -2441,14 +2459,13 @@ img {
 				<div class="tsd-signature tsd-kind-icon">cancel<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/change-highlight.interfaces.d.ts:74</li>
+						<li>Defined in src/grid/types/change-highlight.interfaces.d.ts:82</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Set to <code>true</code> to cancel the presentation for this cell.
-							The underlying data update still occurs; only the visual highlight/animation is skipped.
-						Setting this to <code>true</code> also prevents <code>onCellChangeHighlightComplete</code> from firing.</p>
+						<p>Set to <code>true</code> to skip the visual presentation. The data update remains applied,
+						and <code>onCellChangeHighlightComplete</code> does not fire for this cell.</p>
 					</div>
 					<dl class="tsd-comment-tags">
 						<dt>default</dt>
@@ -2463,12 +2480,12 @@ img {
 				<div class="tsd-signature tsd-kind-icon">field<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/change-highlight.interfaces.d.ts:62</li>
+						<li>Defined in src/grid/types/change-highlight.interfaces.d.ts:68</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>The field name of the column containing the changed cell.</p>
+						<p>Field name of the column containing the changed cell.</p>
 					</div>
 				</div>
 			</section>
@@ -2478,12 +2495,12 @@ img {
 				<div class="tsd-signature tsd-kind-icon">row<wbr>Data<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">TData</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/change-highlight.interfaces.d.ts:66</li>
+						<li>Defined in src/grid/types/change-highlight.interfaces.d.ts:74</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>The full row data object.</p>
+						<p>Data for the row containing the changed cell.</p>
 					</div>
 				</div>
 			</section>
@@ -2493,12 +2510,12 @@ img {
 				<div class="tsd-signature tsd-kind-icon">row<wbr>Key<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">number</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/change-highlight.interfaces.d.ts:58</li>
+						<li>Defined in src/grid/types/change-highlight.interfaces.d.ts:62</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>The primary key value of the data row containing the changed cell, or a synthetic key for an aggregate row.</p>
+						<p>Primary key of the row containing the changed cell. Aggregate cells use a synthetic key.</p>
 					</div>
 				</div>
 			</section>

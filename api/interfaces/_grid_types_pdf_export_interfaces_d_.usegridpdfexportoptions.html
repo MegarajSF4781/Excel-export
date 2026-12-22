@@ -2375,7 +2375,7 @@ img {
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
 			<a href="_grid_types_pdf_export_interfaces_d_.pdfcellimage.html" class="tsd-kind-icon">Pdf<wbr>Cell<wbr>Image</a>
 		</li>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
 			<a href="_grid_types_pdf_export_interfaces_d_.pdfcellstyle.html" class="tsd-kind-icon">Pdf<wbr>Cell<wbr>Style</a>
 		</li>
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
@@ -2387,7 +2387,7 @@ img {
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter">
 			<a href="_grid_types_pdf_export_interfaces_d_.pdfexportbeforeevent.html" class="tsd-kind-icon">Pdf<wbr>Export<wbr>Before<wbr>Event</a>
 		</li>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
 			<a href="_grid_types_pdf_export_interfaces_d_.pdfexportcustomrange.html" class="tsd-kind-icon">Pdf<wbr>Export<wbr>Custom<wbr>Range</a>
 		</li>
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
@@ -2460,8 +2460,8 @@ img {
 			<div class="tsd-comment tsd-typography">
 				<div class="lead">
 					<p>Configuration options required by the <code>useGridPdfExport</code> hook.
-						Provides references to grid instance and data retrieval functions for PDF export operations.
-					Used to establish the data pipeline from grid to PDF generation.</p>
+						Provides the Grid reference and data retrieval functions required by PDF export.
+					Supplies column definitions and row data when exporting the complete data source.</p>
 				</div>
 				<dl class="tsd-comment-tags">
 					<dt>example</dt>
@@ -2478,6 +2478,9 @@ const pdfExportOptions: UseGridPdfExportOptions = {
 };
 
 const { pdfExport, isExporting } = useGridPdfExport(pdfExportOptions);</code></pre>
+					</dd>
+					<dt>template</dt>
+					<dd><p>T - The type of the grid&#39;s row data.</p>
 					</dd>
 				</dl>
 			</div>
@@ -2521,12 +2524,12 @@ const { pdfExport, isExporting } = useGridPdfExport(pdfExportOptions);</code></p
 				<div class="tsd-signature tsd-kind-icon">get<wbr>All<wbr>Data<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>state<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">object</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol">&gt;</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:1050</li>
+						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:1064</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Asynchronous function that retrieves all data required for exporting <code>All</code> rows.     *
+						<p>Asynchronous function that retrieves all data required for exporting <code>All</code> rows.
 							Receives the current grid state or query parameters for server-side operations.
 						Returns a promise that resolves to an array of data items of type <code>T</code>.</p>
 					</div>
@@ -2564,12 +2567,12 @@ const { pdfExport, isExporting } = useGridPdfExport(pdfExportOptions);</code></p
 				<div class="tsd-signature tsd-kind-icon">get<wbr>Columns<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><a href="_grid_types_column_interfaces_d_.columnprops.html" class="tsd-signature-type">ColumnProps</a><span class="tsd-signature-symbol">[]</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:1041</li>
+						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:1055</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Function that returns the complete column definitions from the grid.     *
+						<p>Function that returns the complete column definitions from the grid.
 						Returns column metadata including hidden columns and field mappings.</p>
 					</div>
 					<dl class="tsd-comment-tags">
@@ -2600,7 +2603,7 @@ const { pdfExport, isExporting } = useGridPdfExport(pdfExportOptions);</code></p
 				<div class="tsd-signature tsd-kind-icon">grid<wbr>Ref<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">RefObject</span><span class="tsd-signature-symbol">&lt;</span><a href="_grid_types_grid_interfaces_d_.gridref.html" class="tsd-signature-type">GridRef</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">&gt;</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:1033</li>
+						<li>Defined in src/grid/types/pdf-export.interfaces.d.ts:1046</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">

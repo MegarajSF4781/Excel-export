@@ -2363,7 +2363,7 @@ img {
 </header>
 <nav class="tsd-navigation secondary">
 	<ul>
-		<li class="current tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
+		<li class="current tsd-kind-interface tsd-parent-kind-external-module">
 			<a href="_grid_types_treedata_interfaces_d_.itreeaddoptions.html" class="tsd-kind-icon">ITree<wbr>Add<wbr>Options</a>
 			<ul>
 				<li class=" tsd-kind-property tsd-parent-kind-interface">
@@ -2377,25 +2377,25 @@ img {
 				</li>
 			</ul>
 		</li>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
 			<a href="_grid_types_treedata_interfaces_d_.itreeaddresult.html" class="tsd-kind-icon">ITree<wbr>Add<wbr>Result</a>
 		</li>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
 			<a href="_grid_types_treedata_interfaces_d_.itreecellcontext.html" class="tsd-kind-icon">ITree<wbr>Cell<wbr>Context</a>
 		</li>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
 			<a href="_grid_types_treedata_interfaces_d_.itreedataoperations.html" class="tsd-kind-icon">ITree<wbr>Data<wbr>Operations</a>
 		</li>
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
 			<a href="_grid_types_treedata_interfaces_d_.itreedataresult.html" class="tsd-kind-icon">ITree<wbr>Data<wbr>Result</a>
 		</li>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
 			<a href="_grid_types_treedata_interfaces_d_.itreedatasettings.html" class="tsd-kind-icon">ITree<wbr>Data<wbr>Settings</a>
 		</li>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
 			<a href="_grid_types_treedata_interfaces_d_.itreedatastate.html" class="tsd-kind-icon">ITree<wbr>Data<wbr>State</a>
 		</li>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
 			<a href="_grid_types_treedata_interfaces_d_.itreedeleteresult.html" class="tsd-kind-icon">ITree<wbr>Delete<wbr>Result</a>
 		</li>
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
@@ -2404,6 +2404,9 @@ img {
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter">
 			<a href="_grid_types_treedata_interfaces_d_.treerowmovecompleteevent.html" class="tsd-kind-icon">Tree<wbr>Row<wbr>Move<wbr>Complete<wbr>Event</a>
 		</li>
+		<li class=" tsd-kind-type-alias tsd-parent-kind-external-module tsd-is-private">
+			<a href="../modules/_grid_types_treedata_interfaces_d_.html#returntype" class="tsd-kind-icon">Return<wbr>Type</a>
+		</li>
 	</ul>
 </nav>
 <div class="container container-main">
@@ -2411,7 +2414,9 @@ img {
 		<section class="tsd-panel tsd-comment">
 			<div class="tsd-comment tsd-typography">
 				<div class="lead">
-					<p>Options that describe where a new record is inserted into a tree hierarchy.</p>
+					<p>Configures where a new record is inserted in a tree hierarchy.
+						Root positions insert at the start or end of the hierarchy; sibling and child positions use <code>anchorKey</code>.
+					<code>insertIndex</code> overrides the root position when specifying an exact index.</p>
 				</div>
 			</div>
 		</section>
@@ -2446,7 +2451,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">anchor<wbr>Key<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">null</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/treeData.interfaces.d.ts:179</li>
+						<li>Defined in src/grid/types/treeData.interfaces.d.ts:75</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2462,7 +2467,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">insert<wbr>Index<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/treeData.interfaces.d.ts:184</li>
+						<li>Defined in src/grid/types/treeData.interfaces.d.ts:82</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2478,7 +2483,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">position<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">"Top"</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">"Bottom"</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">"Above"</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">"Below"</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">"Child"</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/treeData.interfaces.d.ts:174</li>
+						<li>Defined in src/grid/types/treeData.interfaces.d.ts:68</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">

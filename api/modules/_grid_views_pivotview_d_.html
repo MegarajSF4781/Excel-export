@@ -2363,7 +2363,7 @@ img {
 </header>
 <nav class="tsd-navigation secondary">
 	<ul>
-		<li class=" tsd-kind-function tsd-parent-kind-external-module tsd-has-type-parameter">
+		<li class=" tsd-kind-function tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private">
 			<a href="_grid_views_pivotview_d_.html#pivotview" class="tsd-kind-icon">Pivot<wbr>View</a>
 		</li>
 	</ul>
@@ -2374,34 +2374,39 @@ img {
 			<h2>Index</h2>
 			<section class="tsd-panel tsd-index-panel">
 				<div class="tsd-index-content">
-					<section class="tsd-index-section ">
+					<section class="tsd-index-section tsd-is-private tsd-is-private-protected">
 						<h3>Functions</h3>
 						<ul class="tsd-index-list">
-							<li class="tsd-kind-function tsd-parent-kind-external-module tsd-has-type-parameter"><a href="_grid_views_pivotview_d_.html#pivotview" class="tsd-kind-icon">Pivot<wbr>View</a></li>
+							<li class="tsd-kind-function tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private"><a href="_grid_views_pivotview_d_.html#pivotview" class="tsd-kind-icon">Pivot<wbr>View</a></li>
 						</ul>
 					</section>
 				</div>
 			</section>
 		</section>
-		<section class="tsd-panel-group tsd-member-group ">
+		<section class="tsd-panel-group tsd-member-group tsd-is-private tsd-is-private-protected">
 			<h2>Functions</h2>
-			<section class="tsd-panel tsd-member tsd-kind-function tsd-parent-kind-external-module tsd-has-type-parameter">
+			<section class="tsd-panel tsd-member tsd-kind-function tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private">
 				<a name="pivotview" class="tsd-anchor"></a>
-				<h3>Pivot<wbr>View</h3>
-				<ul class="tsd-signatures tsd-kind-function tsd-parent-kind-external-module tsd-has-type-parameter">
+				<h3><span class="tsd-flag ts-flagPrivate">Private</span> Pivot<wbr>View</h3>
+				<ul class="tsd-signatures tsd-kind-function tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private">
 					<li class="tsd-signature tsd-kind-icon">Pivot<wbr>View&lt;T&gt;<span class="tsd-signature-symbol">(</span>__namedParameters<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">{ </span>gridRef<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">bivarianceHack</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">RefObject</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/_grid_types_grid_interfaces_d_.gridref.html" class="tsd-signature-type">GridRef</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">; </span>props<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">{}</span><span class="tsd-signature-symbol"> }</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">ReactElement</span></li>
 				</ul>
 				<ul class="tsd-descriptions">
 					<li class="tsd-description">
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/grid/views/PivotView.d.ts:11</li>
+								<li>Defined in src/grid/views/PivotView.d.ts:13</li>
 							</ul>
 						</aside>
 						<div class="tsd-comment tsd-typography">
 							<div class="lead">
-								<p>Composes source and derived Grid renderers without crossing their row-type boundaries. @private</p>
+								<p>Composes source and derived Grid renderers without crossing their row-type boundaries.</p>
 							</div>
+							<dl class="tsd-comment-tags">
+								<dt>template</dt>
+								<dd><p>T - Row data type</p>
+								</dd>
+							</dl>
 						</div>
 						<h4 class="tsd-type-parameters-title">Type parameters</h4>
 						<ul class="tsd-type-parameters">
@@ -2426,7 +2431,7 @@ img {
 							</li>
 						</ul>
 						<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">ReactElement</span></h4>
-						<p>Result.</p>
+						<p>The rendered pivot view.</p>
 					</li>
 				</ul>
 			</section>

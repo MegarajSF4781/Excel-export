@@ -2363,10 +2363,10 @@ img {
 </header>
 <nav class="tsd-navigation secondary">
 	<ul>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
 			<a href="_grid_types_search_interfaces_d_.datecolumnmetadata.html" class="tsd-kind-icon">Date<wbr>Column<wbr>Metadata</a>
 		</li>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
 			<a href="_grid_types_search_interfaces_d_.datesearchmetadata.html" class="tsd-kind-icon">Date<wbr>Search<wbr>Metadata</a>
 		</li>
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
@@ -2410,11 +2410,6 @@ img {
 	<div class="content-wrap">
 		<section class="tsd-panel tsd-comment">
 			<div class="tsd-comment tsd-typography">
-				<div class="lead">
-					<p>Defines the API for managing search operations in the Data Grid.
-						Provides methods and properties to control search behavior, state, and updates.
-					Used internally to handle search interactions and configuration.</p>
-				</div>
 			</div>
 		</section>
 		<section class="tsd-panel tsd-hierarchy">
@@ -2450,7 +2445,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">Toolbar<wbr>Module<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>config<span class="tsd-signature-symbol">: </span><a href="_grid_types_toolbar_interfaces_d_.toolbarconfig.html" class="tsd-signature-type">ToolbarConfig</a>, editModule<span class="tsd-signature-symbol">?: </span><a href="" class="tsd-signature-type">editModule</a>, selectionModule<span class="tsd-signature-symbol">?: </span><a href="_grid_types_selection_interfaces_d_.selectionmodel.html" class="tsd-signature-type">SelectionModel</a>, currentViewData<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-type">unknown</span><span class="tsd-signature-symbol">[]</span>, allowSearching<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-type">boolean</span>, commandColumnModule<span class="tsd-signature-symbol">?: </span><a href="_grid_types_command_interfaces_d_.usecommandcolumnresult.html" class="tsd-signature-type">UseCommandColumnResult</a>, selectionSettings<span class="tsd-signature-symbol">?: </span><a href="_grid_types_selection_interfaces_d_.selectionsettings.html" class="tsd-signature-type">SelectionSettings</a>, showColumnChooser<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-type">boolean</span>, virtualSettings<span class="tsd-signature-symbol">?: </span><a href="_grid_types_virtualization_interface_d_.virtualsettings.html" class="tsd-signature-type">VirtualSettings</a>, totalRecordsCount<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-type">number</span>, gridRef<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-type">RefObject</span><span class="tsd-signature-symbol">&lt;</span><a href="_grid_types_grid_interfaces_d_.gridref.html" class="tsd-signature-type">GridRef</a><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><a href="_grid_types_toolbar_interfaces_d_.toolbarapi.html" class="tsd-signature-type">ToolbarAPI</a></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/search.interfaces.d.ts:247</li>
+						<li>Defined in src/grid/types/search.interfaces.d.ts:151</li>
 					</ul>
 				</aside>
 				<div class="tsd-type-declaration">
@@ -2511,23 +2506,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">search<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>key<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/search.interfaces.d.ts:221</li>
+						<li>Defined in src/grid/types/search.interfaces.d.ts:147</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Initiates a search operation with the specified key to filter grid records.
-							Applies the search value across the configured fields using the specified operator and settings.
-						Triggers a grid refresh to display the filtered results.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>param</dt>
-						<dd><p>The search key to filter grid records.</p>
-						</dd>
-						<dt>returns</dt>
-						<dd></dd>
-					</dl>
-				</div>
 				<div class="tsd-type-declaration">
 					<h4>Type declaration</h4>
 					<ul class="tsd-parameters">
@@ -2556,23 +2537,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">search<wbr>Async<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>key<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">void</span><span class="tsd-signature-symbol">&gt;</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/search.interfaces.d.ts:229</li>
+						<li>Defined in src/grid/types/search.interfaces.d.ts:148</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Searches the grid and resolves once the grid&#39;s UI has committed the search results.
-						Resolves without rejecting when the search is vetoed by <code>onSearchStart</code> or is a no-op.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>param</dt>
-						<dd><p>The search key to filter grid records.</p>
-						</dd>
-						<dt>returns</dt>
-						<dd><p>Resolves after the search completes.</p>
-						</dd>
-					</dl>
-				</div>
 				<div class="tsd-type-declaration">
 					<h4>Type declaration</h4>
 					<ul class="tsd-parameters">
@@ -2601,21 +2568,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">search<wbr>Settings<span class="tsd-signature-symbol">:</span> <a href="_grid_types_search_interfaces_d_.searchsettings.html" class="tsd-signature-type">SearchSettings</a></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/search.interfaces.d.ts:237</li>
+						<li>Defined in src/grid/types/search.interfaces.d.ts:149</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Stores the current search settings configuration for the grid.
-							Contains properties like enabled state, fields, operator, and case/accent sensitivity.
-						Used to access or update the grid’s search configuration.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>{ enabled: false, caseSensitive: true, ignoreAccent: false, operator: &#39;contains&#39; }</p>
-						</dd>
-					</dl>
-				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
 				<a name="setsearchsetting" class="tsd-anchor"></a>
@@ -2623,23 +2578,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">set<wbr>Search<wbr>Setting<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Dispatch</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">SetStateAction</span><span class="tsd-signature-symbol">&lt;</span><a href="_grid_types_search_interfaces_d_.searchsettings.html" class="tsd-signature-type">SearchSettings</a><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">&gt;</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/search.interfaces.d.ts:246</li>
+						<li>Defined in src/grid/types/search.interfaces.d.ts:150</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Provides a function to update the search settings state.
-							Used with React’s useState to programmatically modify search configurations.
-						Enables dynamic updates to search behavior or UI.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>param</dt>
-						<dd><p>The new search settings or a function to update them.</p>
-						</dd>
-						<dt>returns</dt>
-						<dd></dd>
-					</dl>
-				</div>
 			</section>
 		</section>
 		<footer class="with-border-bottom">

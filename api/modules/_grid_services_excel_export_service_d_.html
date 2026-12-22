@@ -2366,10 +2366,10 @@ img {
 		<li class=" tsd-kind-function tsd-parent-kind-external-module tsd-has-type-parameter">
 			<a href="_grid_services_excel_export_service_d_.html#excelexportservice" class="tsd-kind-icon">excel<wbr>Export<wbr>Service</a>
 		</li>
-		<li class=" tsd-kind-function tsd-parent-kind-external-module">
+		<li class=" tsd-kind-function tsd-parent-kind-external-module tsd-is-private">
 			<a href="_grid_services_excel_export_service_d_.html#mapexcelimagestolibraryimages" class="tsd-kind-icon">map<wbr>Excel<wbr>Images<wbr>ToLibrary<wbr>Images</a>
 		</li>
-		<li class=" tsd-kind-function tsd-parent-kind-external-module tsd-has-type-parameter">
+		<li class=" tsd-kind-function tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private">
 			<a href="_grid_services_excel_export_service_d_.html#multiplegridexcelexportservice" class="tsd-kind-icon">multiple<wbr>Grid<wbr>Excel<wbr>Export<wbr>Service</a>
 		</li>
 	</ul>
@@ -2384,8 +2384,8 @@ img {
 						<h3>Functions</h3>
 						<ul class="tsd-index-list">
 							<li class="tsd-kind-function tsd-parent-kind-external-module tsd-has-type-parameter"><a href="_grid_services_excel_export_service_d_.html#excelexportservice" class="tsd-kind-icon">excel<wbr>Export<wbr>Service</a></li>
-							<li class="tsd-kind-function tsd-parent-kind-external-module"><a href="_grid_services_excel_export_service_d_.html#mapexcelimagestolibraryimages" class="tsd-kind-icon">map<wbr>Excel<wbr>Images<wbr>ToLibrary<wbr>Images</a></li>
-							<li class="tsd-kind-function tsd-parent-kind-external-module tsd-has-type-parameter"><a href="_grid_services_excel_export_service_d_.html#multiplegridexcelexportservice" class="tsd-kind-icon">multiple<wbr>Grid<wbr>Excel<wbr>Export<wbr>Service</a></li>
+							<li class="tsd-kind-function tsd-parent-kind-external-module tsd-is-private"><a href="_grid_services_excel_export_service_d_.html#mapexcelimagestolibraryimages" class="tsd-kind-icon">map<wbr>Excel<wbr>Images<wbr>ToLibrary<wbr>Images</a></li>
+							<li class="tsd-kind-function tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private"><a href="_grid_services_excel_export_service_d_.html#multiplegridexcelexportservice" class="tsd-kind-icon">multiple<wbr>Grid<wbr>Excel<wbr>Export<wbr>Service</a></li>
 						</ul>
 					</section>
 				</div>
@@ -2403,9 +2403,14 @@ img {
 					<li class="tsd-description">
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/grid/services/excel-export-service.d.ts:4</li>
+								<li>Defined in src/grid/services/excel-export-service.d.ts:19</li>
 							</ul>
 						</aside>
+						<div class="tsd-comment tsd-typography">
+							<div class="lead">
+								<p>Exports Grid data to an Excel workbook or CSV file.</p>
+							</div>
+						</div>
 						<h4 class="tsd-type-parameters-title">Type parameters</h4>
 						<ul class="tsd-type-parameters">
 							<li>
@@ -2416,6 +2421,9 @@ img {
 						<ul class="tsd-parameters">
 							<li>
 								<h5>settings: <a href="../interfaces/_grid_types_excel_export_interfaces_d_.excelexportsettings.html" class="tsd-signature-type">ExcelExportSettings</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol"> | </span><a href="../interfaces/_grid_types_csv_export_interfaces_d_.csvexportsettings.html" class="tsd-signature-type">CsvExportSettings</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">&gt;</span></h5>
+								<div class="tsd-comment tsd-typography">
+									<p>Export configuration.</p>
+								</div>
 							</li>
 							<li>
 								<h5><span class="tsd-flag ts-flagOptional">Optional</span> options: <a href="../interfaces/_grid_types_excel_export_interfaces_d_.usegridexcelexportoptions.html" class="tsd-signature-type">UseGridExcelExportOptions</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">&gt;</span></h5>
@@ -2425,45 +2433,65 @@ img {
 							</li>
 						</ul>
 						<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">Blob</span><span class="tsd-signature-symbol">&gt;</span></h4>
+						<p>Exported workbook or CSV blob.</p>
 					</li>
 				</ul>
 			</section>
-			<section class="tsd-panel tsd-member tsd-kind-function tsd-parent-kind-external-module">
+			<section class="tsd-panel tsd-member tsd-kind-function tsd-parent-kind-external-module tsd-is-private">
 				<a name="mapexcelimagestolibraryimages" class="tsd-anchor"></a>
-				<h3>map<wbr>Excel<wbr>Images<wbr>ToLibrary<wbr>Images</h3>
-				<ul class="tsd-signatures tsd-kind-function tsd-parent-kind-external-module">
+				<h3><span class="tsd-flag ts-flagPrivate">Private</span> map<wbr>Excel<wbr>Images<wbr>ToLibrary<wbr>Images</h3>
+				<ul class="tsd-signatures tsd-kind-function tsd-parent-kind-external-module tsd-is-private">
 					<li class="tsd-signature tsd-kind-icon">map<wbr>Excel<wbr>Images<wbr>ToLibrary<wbr>Images<span class="tsd-signature-symbol">(</span>images<span class="tsd-signature-symbol">: </span><a href="../interfaces/_grid_types_excel_export_interfaces_d_.excelimage.html" class="tsd-signature-type">ExcelImage</a><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">: </span><a href="../interfaces/_grid_types_excel_export_interfaces_d_.libraryimage.html" class="tsd-signature-type">LibraryImage</a><span class="tsd-signature-symbol">[]</span></li>
 				</ul>
 				<ul class="tsd-descriptions">
 					<li class="tsd-description">
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/grid/services/excel-export-service.d.ts:3</li>
+								<li>Defined in src/grid/services/excel-export-service.d.ts:10</li>
 							</ul>
 						</aside>
+						<div class="tsd-comment tsd-typography">
+							<div class="lead">
+								<p>Maps export images to the shape expected by the Excel library.</p>
+							</div>
+						</div>
 						<h4 class="tsd-parameters-title">Parameters</h4>
 						<ul class="tsd-parameters">
 							<li>
 								<h5>images: <a href="../interfaces/_grid_types_excel_export_interfaces_d_.excelimage.html" class="tsd-signature-type">ExcelImage</a><span class="tsd-signature-symbol">[]</span></h5>
+								<div class="tsd-comment tsd-typography">
+									<p>Images to map.</p>
+								</div>
 							</li>
 						</ul>
 						<h4 class="tsd-returns-title">Returns <a href="../interfaces/_grid_types_excel_export_interfaces_d_.libraryimage.html" class="tsd-signature-type">LibraryImage</a><span class="tsd-signature-symbol">[]</span></h4>
+						<p>Images in library format.</p>
 					</li>
 				</ul>
 			</section>
-			<section class="tsd-panel tsd-member tsd-kind-function tsd-parent-kind-external-module tsd-has-type-parameter">
+			<section class="tsd-panel tsd-member tsd-kind-function tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private">
 				<a name="multiplegridexcelexportservice" class="tsd-anchor"></a>
-				<h3>multiple<wbr>Grid<wbr>Excel<wbr>Export<wbr>Service</h3>
-				<ul class="tsd-signatures tsd-kind-function tsd-parent-kind-external-module tsd-has-type-parameter">
+				<h3><span class="tsd-flag ts-flagPrivate">Private</span> multiple<wbr>Grid<wbr>Excel<wbr>Export<wbr>Service</h3>
+				<ul class="tsd-signatures tsd-kind-function tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private">
 					<li class="tsd-signature tsd-kind-icon">multiple<wbr>Grid<wbr>Excel<wbr>Export<wbr>Service&lt;T&gt;<span class="tsd-signature-symbol">(</span>settings<span class="tsd-signature-symbol">: </span><a href="../interfaces/_grid_types_excel_export_interfaces_d_.excelexportsettings.html" class="tsd-signature-type">ExcelExportSettings</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">&gt;</span>, options<span class="tsd-signature-symbol">?: </span><a href="../interfaces/_grid_types_excel_export_interfaces_d_.usegridexcelexportoptions.html" class="tsd-signature-type">UseGridExcelExportOptions</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">Blob</span><span class="tsd-signature-symbol">&gt;</span></li>
 				</ul>
 				<ul class="tsd-descriptions">
 					<li class="tsd-description">
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/grid/services/excel-export-service.d.ts:5</li>
+								<li>Defined in src/grid/services/excel-export-service.d.ts:29</li>
 							</ul>
 						</aside>
+						<div class="tsd-comment tsd-typography">
+							<div class="lead">
+								<p>Exports several grids to Excel, as one sheet or as separate sheets.</p>
+							</div>
+							<dl class="tsd-comment-tags">
+								<dt>template</dt>
+								<dd><p>T</p>
+								</dd>
+							</dl>
+						</div>
 						<h4 class="tsd-type-parameters-title">Type parameters</h4>
 						<ul class="tsd-type-parameters">
 							<li>
@@ -2474,12 +2502,16 @@ img {
 						<ul class="tsd-parameters">
 							<li>
 								<h5>settings: <a href="../interfaces/_grid_types_excel_export_interfaces_d_.excelexportsettings.html" class="tsd-signature-type">ExcelExportSettings</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">&gt;</span></h5>
+								<div class="tsd-comment tsd-typography">
+									<p>Export settings that list the grids.</p>
+								</div>
 							</li>
 							<li>
 								<h5><span class="tsd-flag ts-flagOptional">Optional</span> options: <a href="../interfaces/_grid_types_excel_export_interfaces_d_.usegridexcelexportoptions.html" class="tsd-signature-type">UseGridExcelExportOptions</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">&gt;</span></h5>
 							</li>
 						</ul>
 						<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">Blob</span><span class="tsd-signature-symbol">&gt;</span></h4>
+						<p>Resolves to the exported workbook blob.</p>
 					</li>
 				</ul>
 			</section>

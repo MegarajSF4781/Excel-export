@@ -2419,11 +2419,6 @@ img {
 	<div class="content-wrap">
 		<section class="tsd-panel tsd-comment">
 			<div class="tsd-comment tsd-typography">
-				<div class="lead">
-					<p>Defines the contract for the column resize feature module.
-						Encapsulates the active resize settings, pointer and keyboard handlers wired to the resize handle, and the programmatic batch invocation.
-					Published through the grid mutable context and consumed by <code>useColumnResize</code>.</p>
-				</div>
 			</div>
 		</section>
 		<section class="tsd-panel tsd-hierarchy">
@@ -2461,22 +2456,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">on<wbr>Resize<wbr>Handle<wbr>Key<wbr>Down<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>e<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">KeyboardEvent</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/resize.interfaces.d.ts:146</li>
+						<li>Defined in src/grid/types/resize.interfaces.d.ts:139</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Handles keyboard activation of a focused resize handle.
-						Adjusts the column width by <code>resizeSettings.resizeKeyboardStep</code> per arrow-key press (Left/Right), then re-applies focus to the grid&#39;s focus module.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>param</dt>
-						<dd><p>The keyboard event originating from the resize handle.</p>
-						</dd>
-						<dt>returns</dt>
-						<dd></dd>
-					</dl>
-				</div>
 				<div class="tsd-type-declaration">
 					<h4>Type declaration</h4>
 					<ul class="tsd-parameters">
@@ -2505,22 +2487,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">on<wbr>Resize<wbr>Handle<wbr>Pointer<wbr>Down<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>e<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">PointerEvent</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/resize.interfaces.d.ts:122</li>
+						<li>Defined in src/grid/types/resize.interfaces.d.ts:136</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Initializes a resize interaction in response to a pointer event on the resize handle.
-						Invokes the cancelable <code>onColumnResizeStart</code> event, attaches <code>pointermove</code> and <code>pointerup</code> listeners on <code>document</code>, and seeds the drag delta state.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>param</dt>
-						<dd><p>The originating pointer event from the resize handle element.</p>
-						</dd>
-						<dt>returns</dt>
-						<dd></dd>
-					</dl>
-				</div>
 				<div class="tsd-type-declaration">
 					<h4>Type declaration</h4>
 					<ul class="tsd-parameters">
@@ -2549,22 +2518,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">on<wbr>Resize<wbr>Handle<wbr>Pointer<wbr>Move<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>e<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">PointerEvent</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/resize.interfaces.d.ts:130</li>
+						<li>Defined in src/grid/types/resize.interfaces.d.ts:137</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Handles a <code>document</code>-level <code>pointermove</code> event during an active resize.
-						Computes the pointer delta (inverted in RTL) and applies it to the active column&#39;s width.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>param</dt>
-						<dd><p>The pointer move event captured at the document level.</p>
-						</dd>
-						<dt>returns</dt>
-						<dd></dd>
-					</dl>
-				</div>
 				<div class="tsd-type-declaration">
 					<h4>Type declaration</h4>
 					<ul class="tsd-parameters">
@@ -2596,19 +2552,6 @@ img {
 						<li>Defined in src/grid/types/resize.interfaces.d.ts:138</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Handles a <code>document</code>-level <code>pointerup</code> event that ends the active resize interaction.
-						Invokes <code>onColumnResizeEnd</code>, detaches the move/up listeners, and clears the drag state.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>param</dt>
-						<dd><p>The pointer up event captured at the document level.</p>
-						</dd>
-						<dt>returns</dt>
-						<dd></dd>
-					</dl>
-				</div>
 				<div class="tsd-type-declaration">
 					<h4>Type declaration</h4>
 					<ul class="tsd-parameters">
@@ -2637,22 +2580,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">resize<wbr>Columns<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>columns<span class="tsd-signature-symbol">: </span><a href="_grid_types_resize_interfaces_d_.resizecolumn.html" class="tsd-signature-type">ResizeColumn</a><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/resize.interfaces.d.ts:154</li>
+						<li>Defined in src/grid/types/resize.interfaces.d.ts:140</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Programmatically resizes the supplied columns to their target widths.
-						Skips entries that target columns with <code>allowResize === false</code> or are canceled by <code>onColumnResizeStart</code>. No-op when <code>resizeSettings.enabled</code> is false.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>param</dt>
-						<dd><p>List of columns to resize with their target widths in pixels.</p>
-						</dd>
-						<dt>returns</dt>
-						<dd></dd>
-					</dl>
-				</div>
 				<div class="tsd-type-declaration">
 					<h4>Type declaration</h4>
 					<ul class="tsd-parameters">
@@ -2681,15 +2611,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">resize<wbr>Helper<span class="tsd-signature-symbol">:</span> <a href="_grid_types_resize_interfaces_d_.resizehelper.html" class="tsd-signature-type">ResizeHelper</a></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/resize.interfaces.d.ts:159</li>
+						<li>Defined in src/grid/types/resize.interfaces.d.ts:141</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Exposes the internal resize helper state used to render the drag indicator.
-						Includes <code>resizing</code> (true while a pointer drag is active), <code>left</code> (CSS left offset for the indicator), <code>top</code> (CSS top offset for the indicator), and <code>height</code> (CSS height for the indicator).</p>
-					</div>
-				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
 				<a name="resizesettings" class="tsd-anchor"></a>
@@ -2697,14 +2621,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">resize<wbr>Settings<span class="tsd-signature-symbol">:</span> <a href="_grid_types_resize_interfaces_d_.resizesettings.html" class="tsd-signature-type">ResizeSettings</a></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/resize.interfaces.d.ts:114</li>
+						<li>Defined in src/grid/types/resize.interfaces.d.ts:135</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Exposes the active resize settings used by the module, including enable, mode, throttle, and keyboard step.</p>
-					</div>
-				</div>
 			</section>
 		</section>
 		<footer class="with-border-bottom">

@@ -2366,10 +2366,10 @@ img {
 		<li class=" tsd-kind-reference tsd-parent-kind-external-module">
 			<a href="_grid_hooks_usetreedraganddrop_d_.html#usetreerowreorder" class="tsd-kind-icon">use<wbr>Tree<wbr>Row<wbr>Reorder</a>
 		</li>
-		<li class=" tsd-kind-variable tsd-parent-kind-external-module">
+		<li class=" tsd-kind-variable tsd-parent-kind-external-module tsd-is-private">
 			<a href="_grid_hooks_usetreedraganddrop_d_.html#usetreedraganddrop" class="tsd-kind-icon">use<wbr>Tree<wbr>Drag<wbr>And<wbr>Drop</a>
 		</li>
-		<li class=" tsd-kind-function tsd-parent-kind-external-module">
+		<li class=" tsd-kind-function tsd-parent-kind-external-module tsd-is-private">
 			<a href="_grid_hooks_usetreedraganddrop_d_.html#resolvetreedropposition" class="tsd-kind-icon">resolve<wbr>Tree<wbr>Drop<wbr>Position</a>
 		</li>
 	</ul>
@@ -2386,16 +2386,16 @@ img {
 							<li class="tsd-kind-reference tsd-parent-kind-external-module"><a href="_grid_hooks_usetreedraganddrop_d_.html#usetreerowreorder" class="tsd-kind-icon">use<wbr>Tree<wbr>Row<wbr>Reorder</a></li>
 						</ul>
 					</section>
-					<section class="tsd-index-section ">
+					<section class="tsd-index-section tsd-is-private tsd-is-private-protected">
 						<h3>Variables</h3>
 						<ul class="tsd-index-list">
-							<li class="tsd-kind-variable tsd-parent-kind-external-module"><a href="_grid_hooks_usetreedraganddrop_d_.html#usetreedraganddrop" class="tsd-kind-icon">use<wbr>Tree<wbr>Drag<wbr>And<wbr>Drop</a></li>
+							<li class="tsd-kind-variable tsd-parent-kind-external-module tsd-is-private"><a href="_grid_hooks_usetreedraganddrop_d_.html#usetreedraganddrop" class="tsd-kind-icon">use<wbr>Tree<wbr>Drag<wbr>And<wbr>Drop</a></li>
 						</ul>
 					</section>
-					<section class="tsd-index-section ">
+					<section class="tsd-index-section tsd-is-private tsd-is-private-protected">
 						<h3>Functions</h3>
 						<ul class="tsd-index-list">
-							<li class="tsd-kind-function tsd-parent-kind-external-module"><a href="_grid_hooks_usetreedraganddrop_d_.html#resolvetreedropposition" class="tsd-kind-icon">resolve<wbr>Tree<wbr>Drop<wbr>Position</a></li>
+							<li class="tsd-kind-function tsd-parent-kind-external-module tsd-is-private"><a href="_grid_hooks_usetreedraganddrop_d_.html#resolvetreedropposition" class="tsd-kind-icon">resolve<wbr>Tree<wbr>Drop<wbr>Position</a></li>
 						</ul>
 					</section>
 				</div>
@@ -2409,30 +2409,30 @@ img {
 				Renames and re-exports <a href="_grid_hooks_usetreedraganddrop_d_.html#usetreedraganddrop">useTreeDragAndDrop</a>
 			</section>
 		</section>
-		<section class="tsd-panel-group tsd-member-group ">
+		<section class="tsd-panel-group tsd-member-group tsd-is-private tsd-is-private-protected">
 			<h2>Variables</h2>
-			<section class="tsd-panel tsd-member tsd-kind-variable tsd-parent-kind-external-module">
+			<section class="tsd-panel tsd-member tsd-kind-variable tsd-parent-kind-external-module tsd-is-private">
 				<a name="usetreedraganddrop" class="tsd-anchor"></a>
-				<h3><span class="tsd-flag ts-flagConst">Const</span> use<wbr>Tree<wbr>Drag<wbr>And<wbr>Drop</h3>
+				<h3><span class="tsd-flag ts-flagPrivate">Private</span> <span class="tsd-flag ts-flagConst">Const</span> use<wbr>Tree<wbr>Drag<wbr>And<wbr>Drop</h3>
 				<div class="tsd-signature tsd-kind-icon">use<wbr>Tree<wbr>Drag<wbr>And<wbr>Drop<span class="tsd-signature-symbol">:</span> &lt;T&gt;<span class="tsd-signature-symbol">(</span>contentTableRef<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">RefObject</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/_grid_types_interfaces_d_.contenttableref.html" class="tsd-signature-type">ContentTableRef</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><a href="../interfaces/_grid_hooks_usedraganddrop_d_.draganddrophandlers.html" class="tsd-signature-type">DragAndDropHandlers</a></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/hooks/useTreeDragAndDrop.d.ts:45</li>
+						<li>Defined in src/grid/hooks/useTreeDragAndDrop.d.ts:43</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Supplies row drag-and-drop handlers for a TreeGrid.</p>
+						<p>Wires row drag-and-drop for tree grids, moving rows and changing parent-child relationships.</p>
 					</div>
 					<dl class="tsd-comment-tags">
 						<dt>template</dt>
-						<dd><p>T - Data type for grid rows</p>
+						<dd><p>T - Row data type.</p>
 						</dd>
 						<dt>param</dt>
-						<dd><p>Reference to the content table.</p>
+						<dd><p>Ref to the content table used to locate drop targets.</p>
 						</dd>
 						<dt>returns</dt>
-						<dd><p>Drag-and-drop handlers for hierarchical movement.</p>
+						<dd><p>Drag-and-drop handlers for the tree grid.</p>
 						</dd>
 					</dl>
 				</div>
@@ -2465,46 +2465,43 @@ img {
 				</div>
 			</section>
 		</section>
-		<section class="tsd-panel-group tsd-member-group ">
+		<section class="tsd-panel-group tsd-member-group tsd-is-private tsd-is-private-protected">
 			<h2>Functions</h2>
-			<section class="tsd-panel tsd-member tsd-kind-function tsd-parent-kind-external-module">
+			<section class="tsd-panel tsd-member tsd-kind-function tsd-parent-kind-external-module tsd-is-private">
 				<a name="resolvetreedropposition" class="tsd-anchor"></a>
-				<h3>resolve<wbr>Tree<wbr>Drop<wbr>Position</h3>
-				<ul class="tsd-signatures tsd-kind-function tsd-parent-kind-external-module">
+				<h3><span class="tsd-flag ts-flagPrivate">Private</span> resolve<wbr>Tree<wbr>Drop<wbr>Position</h3>
+				<ul class="tsd-signatures tsd-kind-function tsd-parent-kind-external-module tsd-is-private">
 					<li class="tsd-signature tsd-kind-icon">resolve<wbr>Tree<wbr>Drop<wbr>Position<span class="tsd-signature-symbol">(</span>clientY<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">number</span>, rect<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">DOMRect</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">: </span><a href="_grid_utils_treedatautils_d_.html#treedropposition" class="tsd-signature-type">TreeDropPosition</a></li>
 				</ul>
 				<ul class="tsd-descriptions">
 					<li class="tsd-description">
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/grid/hooks/useTreeDragAndDrop.d.ts:37</li>
+								<li>Defined in src/grid/hooks/useTreeDragAndDrop.d.ts:34</li>
 							</ul>
 						</aside>
 						<div class="tsd-comment tsd-typography">
 							<div class="lead">
-								<p>Resolves the drop position from the pointer&#39;s vertical offset within the target row.</p>
+								<p>Maps the pointer position inside a target row to a tree drop position.</p>
 							</div>
-							<p>The top 25% resolves to <code>Above</code>, the bottom 25% to <code>Below</code>, and the middle 50% to
-								<code>Child</code>. Boundaries are deterministic: a pointer exactly on either band edge resolves
-							to <code>Child</code>.</p>
 						</div>
 						<h4 class="tsd-parameters-title">Parameters</h4>
 						<ul class="tsd-parameters">
 							<li>
 								<h5>clientY: <span class="tsd-signature-type">number</span></h5>
 								<div class="tsd-comment tsd-typography">
-									<p>Pointer vertical coordinate.</p>
+									<p>Pointer vertical position in viewport coordinates.</p>
 								</div>
 							</li>
 							<li>
 								<h5>rect: <span class="tsd-signature-type">DOMRect</span></h5>
 								<div class="tsd-comment tsd-typography">
-									<p>Bounding rectangle of the target row.</p>
+									<p>Bounding box of the target row.</p>
 								</div>
 							</li>
 						</ul>
 						<h4 class="tsd-returns-title">Returns <a href="_grid_utils_treedatautils_d_.html#treedropposition" class="tsd-signature-type">TreeDropPosition</a></h4>
-						<p>The resolved drop position.</p>
+						<p>The drop position: above, child, or below.</p>
 					</li>
 				</ul>
 			</section>

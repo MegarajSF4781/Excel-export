@@ -2419,10 +2419,6 @@ img {
 	<div class="content-wrap">
 		<section class="tsd-panel tsd-comment">
 			<div class="tsd-comment tsd-typography">
-				<div class="lead">
-					<p>Internal state flags shared between the resize feature and the column preparation pipeline.
-					Used by <code>useRender</code> / <code>useColumns</code> to decide when to recompute the shared <code>&lt;col&gt;</code> width array and whether the content table should grow to fit the constrained widths.</p>
-				</div>
 			</div>
 		</section>
 		<section class="tsd-panel tsd-hierarchy">
@@ -2460,20 +2456,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">has<wbr>Auto<wbr>Fit<wbr>Width<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/resize.interfaces.d.ts:245</li>
+						<li>Defined in src/grid/types/resize.interfaces.d.ts:160</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Marks that one or more columns have been auto-fitted to their content and the table needs to be re-evaluated.
-						Reset by the resize hook after a successful re-render.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>false</p>
-						</dd>
-					</dl>
-				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
 				<a name="hasdynamicwidth" class="tsd-anchor"></a>
@@ -2481,20 +2466,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">has<wbr>Dynamic<wbr>Width<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/resize.interfaces.d.ts:239</li>
+						<li>Defined in src/grid/types/resize.interfaces.d.ts:159</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Marks that one or more columns use a dynamic width value such as <code>auto</code>, an empty string, or a percentage.
-						Used by the column preparation and resize logic when deriving the rendered table width.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>false</p>
-						</dd>
-					</dl>
-				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
 				<a name="iscolumnwidthchanged" class="tsd-anchor"></a>
@@ -2502,20 +2476,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">is<wbr>Column<wbr>Width<wbr>Changed<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/resize.interfaces.d.ts:204</li>
+						<li>Defined in src/grid/types/resize.interfaces.d.ts:154</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Marks that the column widths have changed since the last prepare pass.
-						Set by <code>useColumns</code> when the width state counter changes; consumed by <code>prepareColumns</code> to re-derive <code>&lt;col&gt;</code> widths.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>false</p>
-						</dd>
-					</dl>
-				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
 				<a name="maxtablewidth" class="tsd-anchor"></a>
@@ -2523,20 +2486,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">max<wbr>Table<wbr>Width<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/resize.interfaces.d.ts:225</li>
+						<li>Defined in src/grid/types/resize.interfaces.d.ts:157</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Marks that at least one column has reached its <code>maxWidth</code> during the current pass.
-						When true, header / content / footer tables grow their <code>style.width</code> to <code>totalWidth</code> to keep alignment.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>false</p>
-						</dd>
-					</dl>
-				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
 				<a name="renderinitialwidth" class="tsd-anchor"></a>
@@ -2544,20 +2496,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">render<wbr>Initial<wbr>Width<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/resize.interfaces.d.ts:211</li>
+						<li>Defined in src/grid/types/resize.interfaces.d.ts:155</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Marks the initial render pass before the first user interaction or programmatic resize.
-						Once cleared, <code>useRender</code> no longer rewrites <code>column.width</code> from rendered DOM measurements.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>true</p>
-						</dd>
-					</dl>
-				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
 				<a name="resizetablewidth" class="tsd-anchor"></a>
@@ -2565,20 +2506,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">resize<wbr>Table<wbr>Width<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/resize.interfaces.d.ts:232</li>
+						<li>Defined in src/grid/types/resize.interfaces.d.ts:158</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Marks that the active resize interaction has updated one or more column widths and the table needs to be re-evaluated.
-						Reset by the resize hook after a successful re-render.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>false</p>
-						</dd>
-					</dl>
-				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
 				<a name="widthprocess" class="tsd-anchor"></a>
@@ -2586,20 +2516,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">width<wbr>Process<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/resize.interfaces.d.ts:218</li>
+						<li>Defined in src/grid/types/resize.interfaces.d.ts:156</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Tracks whether <code>useColumns</code> is currently processing a width reconciliation pass.
-						Prevents re-entrance when <code>setColumnWidthState</code> is invoked from within the width effect.</p>
-					</div>
-					<dl class="tsd-comment-tags">
-						<dt>default</dt>
-						<dd><p>false</p>
-						</dd>
-					</dl>
-				</div>
 			</section>
 		</section>
 		<footer class="with-border-bottom">

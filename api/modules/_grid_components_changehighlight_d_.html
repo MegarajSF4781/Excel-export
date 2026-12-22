@@ -2395,9 +2395,27 @@ img {
 				<div class="tsd-signature tsd-kind-icon">Show<wbr>Change<wbr>Template<span class="tsd-signature-symbol">:</span> &lt;T&gt;<span class="tsd-signature-symbol">(</span>props<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">ChangeTemplateProps</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">ReactElement</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/components/ChangeHighlight.d.ts:4</li>
+						<li>Defined in src/grid/components/ChangeHighlight.d.ts:14</li>
 					</ul>
 				</aside>
+				<div class="tsd-comment tsd-typography">
+					<div class="lead">
+						<p>Displays changed column values with a visual highlight.
+							Shows the current value and, for finite numeric changes, an increase or decrease indicator.
+						Intended for assignment through a column&#39;s <code>template</code> property.</p>
+					</div>
+					<dl class="tsd-comment-tags">
+						<dt>template</dt>
+						<dd><p>T - Data row type.</p>
+						</dd>
+						<dt>param</dt>
+						<dd><p>Column template data and change-highlight context.</p>
+						</dd>
+						<dt>returns</dt>
+						<dd><p>The rendered changed-value template.</p>
+						</dd>
+					</dl>
+				</div>
 				<div class="tsd-type-declaration">
 					<h4>Type declaration</h4>
 					<ul class="tsd-parameters">
@@ -2432,9 +2450,27 @@ img {
 				<div class="tsd-signature tsd-kind-icon">Slide<wbr>Change<wbr>Template<span class="tsd-signature-symbol">:</span> &lt;T&gt;<span class="tsd-signature-symbol">(</span>props<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">ChangeTemplateProps</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">ReactElement</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/components/ChangeHighlight.d.ts:5</li>
+						<li>Defined in src/grid/components/ChangeHighlight.d.ts:25</li>
 					</ul>
 				</aside>
+				<div class="tsd-comment tsd-typography">
+					<div class="lead">
+						<p>Displays a transition between the previous and current column values.
+							Slides the previous value away while presenting the latest value.
+						Intended for assignment through a column&#39;s <code>template</code> property.</p>
+					</div>
+					<dl class="tsd-comment-tags">
+						<dt>template</dt>
+						<dd><p>T - Data row type.</p>
+						</dd>
+						<dt>param</dt>
+						<dd><p>Column template data and change-highlight context.</p>
+						</dd>
+						<dt>returns</dt>
+						<dd><p>The rendered sliding change template.</p>
+						</dd>
+					</dl>
+				</div>
 				<div class="tsd-type-declaration">
 					<h4>Type declaration</h4>
 					<ul class="tsd-parameters">

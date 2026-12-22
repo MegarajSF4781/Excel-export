@@ -2363,13 +2363,13 @@ img {
 </header>
 <nav class="tsd-navigation secondary">
 	<ul>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
 			<a href="_grid_types_undoredo_interfaces_d_.redocompleteevent.html" class="tsd-kind-icon">Redo<wbr>Complete<wbr>Event</a>
 		</li>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
 			<a href="_grid_types_undoredo_interfaces_d_.redostartevent.html" class="tsd-kind-icon">Redo<wbr>Start<wbr>Event</a>
 		</li>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
 			<a href="_grid_types_undoredo_interfaces_d_.undocompleteevent.html" class="tsd-kind-icon">Undo<wbr>Complete<wbr>Event</a>
 		</li>
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-has-type-parameter tsd-is-private">
@@ -2404,7 +2404,7 @@ img {
 				</li>
 			</ul>
 		</li>
-		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module">
 			<a href="_grid_types_undoredo_interfaces_d_.undostartevent.html" class="tsd-kind-icon">Undo<wbr>Start<wbr>Event</a>
 		</li>
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
@@ -2419,10 +2419,6 @@ img {
 	<div class="content-wrap">
 		<section class="tsd-panel tsd-comment">
 			<div class="tsd-comment tsd-typography">
-				<div class="lead">
-					<p>Represents the grid state at a point in history.
-					Captures affected rows and their data before/after an action.</p>
-				</div>
 			</div>
 		</section>
 		<section class="tsd-panel tsd-type-parameters">
@@ -2468,14 +2464,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">cell<wbr>Current<wbr>Value<span class="tsd-signature-symbol">:</span> <a href="../modules/_grid_types_interfaces_d_.html#valuetype" class="tsd-signature-type">ValueType</a></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/undoredo.interfaces.d.ts:43</li>
+						<li>Defined in src/grid/types/undoredo.interfaces.d.ts:20</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>For cell edits, the new cell value.</p>
-					</div>
-				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
 				<a name="cellfield" class="tsd-anchor"></a>
@@ -2483,14 +2474,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">cell<wbr>Field<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/undoredo.interfaces.d.ts:39</li>
+						<li>Defined in src/grid/types/undoredo.interfaces.d.ts:18</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>For cell edits, identifies the specific cell field that changed.</p>
-					</div>
-				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
 				<a name="cellpreviousvalue" class="tsd-anchor"></a>
@@ -2498,14 +2484,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">cell<wbr>Previous<wbr>Value<span class="tsd-signature-symbol">:</span> <a href="../modules/_grid_types_interfaces_d_.html#valuetype" class="tsd-signature-type">ValueType</a></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/undoredo.interfaces.d.ts:41</li>
+						<li>Defined in src/grid/types/undoredo.interfaces.d.ts:19</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>For cell edits, the previous cell value.</p>
-					</div>
-				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
 				<a name="changedfields" class="tsd-anchor"></a>
@@ -2513,14 +2494,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">changed<wbr>Fields<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">[]</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/undoredo.interfaces.d.ts:45</li>
+						<li>Defined in src/grid/types/undoredo.interfaces.d.ts:21</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>For row edits, identifies which fields were changed in the row.</p>
-					</div>
-				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
 				<a name="rowindices" class="tsd-anchor"></a>
@@ -2528,14 +2504,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">row<wbr>Indices<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">[]</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/undoredo.interfaces.d.ts:35</li>
+						<li>Defined in src/grid/types/undoredo.interfaces.d.ts:16</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Row indices affected by the action in the canonical data source.</p>
-					</div>
-				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
 				<a name="rowkeys" class="tsd-anchor"></a>
@@ -2543,14 +2514,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">row<wbr>Keys<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">[]</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/undoredo.interfaces.d.ts:37</li>
+						<li>Defined in src/grid/types/undoredo.interfaces.d.ts:17</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Primary keys of affected rows for identity preservation.</p>
-					</div>
-				</div>
 			</section>
 			<section class="tsd-panel tsd-member tsd-kind-property tsd-parent-kind-interface">
 				<a name="rows" class="tsd-anchor"></a>
@@ -2558,14 +2524,9 @@ img {
 				<div class="tsd-signature tsd-kind-icon">rows<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">[]</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/undoredo.interfaces.d.ts:33</li>
+						<li>Defined in src/grid/types/undoredo.interfaces.d.ts:15</li>
 					</ul>
 				</aside>
-				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Affected row data for the action.</p>
-					</div>
-				</div>
 			</section>
 		</section>
 		<footer class="with-border-bottom">

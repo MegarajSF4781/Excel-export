@@ -2422,19 +2422,6 @@ img {
 	<div class="content-wrap">
 		<section class="tsd-panel tsd-comment">
 			<div class="tsd-comment tsd-typography">
-				<div class="lead">
-					<p>Group module API methods exposed on grid ref.
-					Methods are called directly on gridRef (NOT nested in groupModule object).</p>
-				</div>
-				<dl class="tsd-comment-tags">
-					<dt>example</dt>
-					<dd><pre><code class="language-tsx">// Add column to grouping
-gridRef.current.groupColumn(&#39;ShipCountry&#39;);
-
-// Remove column from grouping
-gridRef.current.ungroupColumn(&#39;ShipCountry&#39;);</code></pre>
-					</dd>
-				</dl>
 			</div>
 		</section>
 		<section class="tsd-panel tsd-hierarchy">
@@ -2478,7 +2465,7 @@ gridRef.current.ungroupColumn(&#39;ShipCountry&#39;);</code></pre>
 				<div class="tsd-signature tsd-kind-icon">clear<wbr>Grouping<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/grouping.interfaces.d.ts:222</li>
+						<li>Defined in src/grid/types/grouping.interfaces.d.ts:253</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2513,7 +2500,7 @@ gridRef.current.ungroupColumn(&#39;ShipCountry&#39;);</code></pre>
 				<div class="tsd-signature tsd-kind-icon">clear<wbr>Grouping<wbr>Async<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">void</span><span class="tsd-signature-symbol">&gt;</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/grouping.interfaces.d.ts:244</li>
+						<li>Defined in src/grid/types/grouping.interfaces.d.ts:275</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2548,7 +2535,7 @@ gridRef.current.ungroupColumn(&#39;ShipCountry&#39;);</code></pre>
 				<div class="tsd-signature tsd-kind-icon">collapse<wbr>All<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/grouping.interfaces.d.ts:256</li>
+						<li>Defined in src/grid/types/grouping.interfaces.d.ts:287</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2583,7 +2570,7 @@ gridRef.current.ungroupColumn(&#39;ShipCountry&#39;);</code></pre>
 				<div class="tsd-signature tsd-kind-icon">expand<wbr>All<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/grouping.interfaces.d.ts:250</li>
+						<li>Defined in src/grid/types/grouping.interfaces.d.ts:281</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2618,7 +2605,7 @@ gridRef.current.ungroupColumn(&#39;ShipCountry&#39;);</code></pre>
 				<div class="tsd-signature tsd-kind-icon">group<wbr>Column<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>fields<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">[]</span>, isResetRequired<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/grouping.interfaces.d.ts:209</li>
+						<li>Defined in src/grid/types/grouping.interfaces.d.ts:240</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2668,7 +2655,7 @@ gridRef.current.ungroupColumn(&#39;ShipCountry&#39;);</code></pre>
 				<div class="tsd-signature tsd-kind-icon">group<wbr>Column<wbr>Async<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>fields<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">[]</span>, isResetRequired<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">void</span><span class="tsd-signature-symbol">&gt;</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/grouping.interfaces.d.ts:231</li>
+						<li>Defined in src/grid/types/grouping.interfaces.d.ts:262</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2719,7 +2706,7 @@ gridRef.current.ungroupColumn(&#39;ShipCountry&#39;);</code></pre>
 				<div class="tsd-signature tsd-kind-icon">ungroup<wbr>Column<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>fields<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/grouping.interfaces.d.ts:216</li>
+						<li>Defined in src/grid/types/grouping.interfaces.d.ts:247</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2763,7 +2750,7 @@ gridRef.current.ungroupColumn(&#39;ShipCountry&#39;);</code></pre>
 				<div class="tsd-signature tsd-kind-icon">ungroup<wbr>Column<wbr>Async<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>fields<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">void</span><span class="tsd-signature-symbol">&gt;</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/grouping.interfaces.d.ts:238</li>
+						<li>Defined in src/grid/types/grouping.interfaces.d.ts:269</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">

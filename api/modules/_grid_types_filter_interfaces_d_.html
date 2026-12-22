@@ -2364,6 +2364,9 @@ img {
 <nav class="tsd-navigation secondary">
 	<ul>
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
+			<a href="../interfaces/_grid_types_filter_interfaces_d_.customoperators.html" class="tsd-kind-icon">Custom<wbr>Operators</a>
+		</li>
+		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
 			<a href="../interfaces/_grid_types_filter_interfaces_d_.excelfilterargs.html" class="tsd-kind-icon">Excel<wbr>Filter<wbr>Args</a>
 		</li>
 		<li class=" tsd-kind-interface tsd-parent-kind-external-module tsd-is-private">
@@ -2410,6 +2413,7 @@ img {
 					<section class="tsd-index-section ">
 						<h3>Interfaces</h3>
 						<ul class="tsd-index-list">
+							<li class="tsd-kind-interface tsd-parent-kind-external-module tsd-is-private"><a href="../interfaces/_grid_types_filter_interfaces_d_.customoperators.html" class="tsd-kind-icon">Custom<wbr>Operators</a></li>
 							<li class="tsd-kind-interface tsd-parent-kind-external-module tsd-is-private"><a href="../interfaces/_grid_types_filter_interfaces_d_.excelfilterargs.html" class="tsd-kind-icon">Excel<wbr>Filter<wbr>Args</a></li>
 							<li class="tsd-kind-interface tsd-parent-kind-external-module tsd-is-private"><a href="../interfaces/_grid_types_filter_interfaces_d_.filterapi.html" class="tsd-kind-icon">FilterAPI</a></li>
 							<li class="tsd-kind-interface tsd-parent-kind-external-module"><a href="../interfaces/_grid_types_filter_interfaces_d_.filterdialogafteropenevent.html" class="tsd-kind-icon">Filter<wbr>Dialog<wbr>After<wbr>Open<wbr>Event</a></li>
@@ -2440,7 +2444,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">Excel<wbr>Filter<wbr>Dialog<wbr>Props<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{ </span>applyRef<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-type">MutableRefObject</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">null</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">; </span>embedded<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">; </span>hideFooter<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">; </span>initialOperator<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">; </span>isOpen<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">; </span>onApply<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span><span class="tsd-signature-symbol">; </span>onCancel<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span><span class="tsd-signature-symbol">; </span>options<span class="tsd-signature-symbol">?: </span><a href="../interfaces/_grid_types_filter_interfaces_d_.excelfilterargs.html" class="tsd-signature-type">ExcelFilterArgs</a><span class="tsd-signature-symbol">; </span>startInAdvanced<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol"> }</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/filter.interfaces.d.ts:857</li>
+						<li>Defined in src/grid/types/filter.interfaces.d.ts:774</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2449,45 +2453,22 @@ img {
 					<h4>Type declaration</h4>
 					<ul class="tsd-parameters">
 						<li class="tsd-parameter">
-							<h5><span class="tsd-flag ts-flagOptional">Optional</span> <span class="tsd-flag ts-flagPrivate">Private</span> apply<wbr>Ref<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-type">MutableRefObject</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">null</span><span class="tsd-signature-symbol">&gt;</span></h5>
-							<div class="tsd-comment tsd-typography">
-								<div class="lead">
-									<p>When provided, the filter registers its apply (OK) handler on this ref
-									so a host header action can invoke it without DOM traversal.</p>
-								</div>
-							</div>
+							<h5><span class="tsd-flag ts-flagOptional">Optional</span> apply<wbr>Ref<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-type">MutableRefObject</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">null</span><span class="tsd-signature-symbol">&gt;</span></h5>
 						</li>
 						<li class="tsd-parameter">
 							<h5><span class="tsd-flag ts-flagOptional">Optional</span> embedded<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-type">boolean</span></h5>
 						</li>
 						<li class="tsd-parameter">
-							<h5><span class="tsd-flag ts-flagOptional">Optional</span> <span class="tsd-flag ts-flagPrivate">Private</span> hide<wbr>Footer<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-type">boolean</span></h5>
-							<div class="tsd-comment tsd-typography">
-								<div class="lead">
-									<p>When true, the embedded filter renders without its own footer action
-									buttons (used by the adaptive filter dialog, which owns the actions).</p>
-								</div>
-							</div>
+							<h5><span class="tsd-flag ts-flagOptional">Optional</span> hide<wbr>Footer<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-type">boolean</span></h5>
 						</li>
 						<li class="tsd-parameter">
-							<h5><span class="tsd-flag ts-flagOptional">Optional</span> <span class="tsd-flag ts-flagPrivate">Private</span> initial<wbr>Operator<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-type">string</span></h5>
-							<div class="tsd-comment tsd-typography">
-								<div class="lead">
-									<p>Operator to pre-select in the custom filter&#39;s first operator dropdown;
-									omitting it keeps the column&#39;s default operator.</p>
-								</div>
-							</div>
+							<h5><span class="tsd-flag ts-flagOptional">Optional</span> initial<wbr>Operator<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-type">string</span></h5>
 						</li>
 						<li class="tsd-parameter">
 							<h5>is<wbr>Open<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">boolean</span></h5>
 						</li>
 						<li class="tsd-parameter">
-							<h5><span class="tsd-flag ts-flagOptional">Optional</span> <span class="tsd-flag ts-flagPrivate">Private</span> on<wbr>Apply<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></h5>
-							<div class="tsd-comment tsd-typography">
-								<div class="lead">
-									<p>Invoked when the user activates the filter&#39;s apply (OK) action.</p>
-								</div>
-							</div>
+							<h5><span class="tsd-flag ts-flagOptional">Optional</span> on<wbr>Apply<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-symbol">(</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">void</span></h5>
 							<ul class="tsd-parameters">
 								<li class="tsd-parameter-siganture">
 									<ul class="tsd-signatures tsd-kind-type-literal tsd-parent-kind-variable">
@@ -2520,13 +2501,7 @@ img {
 							<h5><span class="tsd-flag ts-flagOptional">Optional</span> options<span class="tsd-signature-symbol">?: </span><a href="../interfaces/_grid_types_filter_interfaces_d_.excelfilterargs.html" class="tsd-signature-type">ExcelFilterArgs</a></h5>
 						</li>
 						<li class="tsd-parameter">
-							<h5><span class="tsd-flag ts-flagOptional">Optional</span> <span class="tsd-flag ts-flagPrivate">Private</span> start<wbr>InAdvanced<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-type">boolean</span></h5>
-							<div class="tsd-comment tsd-typography">
-								<div class="lead">
-									<p>When true, the embedded filter starts in the advanced (custom filter)
-									operator/value view instead of the checkbox value list.</p>
-								</div>
-							</div>
+							<h5><span class="tsd-flag ts-flagOptional">Optional</span> start<wbr>InAdvanced<span class="tsd-signature-symbol">?: </span><span class="tsd-signature-type">boolean</span></h5>
 						</li>
 					</ul>
 				</div>
@@ -2537,15 +2512,10 @@ img {
 				<div class="tsd-signature tsd-kind-icon">filter<wbr>Module<span class="tsd-signature-symbol">:</span> <a href="../interfaces/_grid_types_filter_interfaces_d_.filterapi.html" class="tsd-signature-type">FilterAPI</a></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/filter.interfaces.d.ts:1023</li>
+						<li>Defined in src/grid/types/filter.interfaces.d.ts:889</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
-					<div class="lead">
-						<p>Represents the FilterAPI interface for filter operations in the Data Grid.
-							Defines the contract for the Filter module’s functionality and state management.
-						Used internally to encapsulate filtering logic.</p>
-					</div>
 				</div>
 			</section>
 		</section>

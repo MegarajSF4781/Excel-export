@@ -2408,12 +2408,12 @@ img {
 		<section class="tsd-panel tsd-comment">
 			<div class="tsd-comment tsd-typography">
 				<div class="lead">
-					<p>Event arguments for group operations (add, remove, reorder, expand, collapse).</p>
+					<p>Describes a completed grouping operation and the affected columns or group data.</p>
 				</div>
 				<dl class="tsd-comment-tags">
 					<dt>example</dt>
 					<dd><pre><code class="language-tsx">const handleGroup = (args: OnGroupArgs) =&gt; {
-  console.log(`Operation: ${args.operation}, Columns: ${args.columns.join(&#39;, &#39;)}`);
+  console.log(`Action: ${args.action}, Columns: ${args.columns?.join(&#39;, &#39;)}`);
 };</code></pre>
 					</dd>
 				</dl>
@@ -2432,6 +2432,11 @@ img {
 			<ul class="tsd-hierarchy">
 				<li>
 					<span class="target">OnGroupArgs</span>
+					<ul class="tsd-hierarchy">
+						<li>
+							<a href="_grid_types_grid_interfaces_d_.gridgroupaction.html" class="tsd-signature-type">GridGroupAction</a>
+						</li>
+					</ul>
 				</li>
 			</ul>
 		</section>
@@ -2458,7 +2463,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">action<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">"add"</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">"remove"</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">"removeall"</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">"expand"</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">"collapse"</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">"expandall"</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">"collapseall"</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">"refresh"</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/grouping.interfaces.d.ts:117</li>
+						<li>Defined in src/grid/types/grouping.interfaces.d.ts:131</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2473,7 +2478,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">columns<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">[]</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/grouping.interfaces.d.ts:121</li>
+						<li>Defined in src/grid/types/grouping.interfaces.d.ts:137</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
@@ -2488,7 +2493,7 @@ img {
 				<div class="tsd-signature tsd-kind-icon">row<wbr>Data<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">T</span><span class="tsd-signature-symbol"> | </span><a href="_grid_types_grouping_interfaces_d_.groupeddata.html" class="tsd-signature-type">GroupedData</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">&gt;</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/grouping.interfaces.d.ts:125</li>
+						<li>Defined in src/grid/types/grouping.interfaces.d.ts:143</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">

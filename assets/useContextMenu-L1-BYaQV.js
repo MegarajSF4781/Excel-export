@@ -1,0 +1,1 @@
+import{B as t,F as n}from"./useGridTheme-C-3e9qFr.js";import{r}from"./index-D5jfS-9e.js";const o=()=>({PagerPanelBase:t}),u=()=>{const e=r.useRef(null);return{ContextMenuPanelBase:n,contextMenuRef:e}};export{u as a,o as u};

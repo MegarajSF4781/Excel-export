@@ -2393,7 +2393,7 @@ img {
 		<section class="tsd-panel tsd-comment">
 			<div class="tsd-comment tsd-typography">
 				<div class="lead">
-					<p>Return type for the <code>useGridCsvExport</code> hook.</p>
+					<p>Describes the CSV export operation and its current status.</p>
 				</div>
 				<dl class="tsd-comment-tags">
 					<dt>interface</dt>
@@ -2445,12 +2445,12 @@ img {
 				<div class="tsd-signature tsd-kind-icon">csv<wbr>Export<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span>settings<span class="tsd-signature-symbol">?: </span><a href="_grid_types_csv_export_interfaces_d_.csvexportsettings.html" class="tsd-signature-type">CsvExportSettings</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">T</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol"> =&gt; </span><span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">Blob</span><span class="tsd-signature-symbol">&gt;</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/csv-export.interfaces.d.ts:61</li>
+						<li>Defined in src/grid/types/csv-export.interfaces.d.ts:73</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Export the grid data to CSV and return a Blob.</p>
+						<p>Exports Grid data using the supplied CSV settings and resolves with the generated file as a Blob.</p>
 					</div>
 				</div>
 				<div class="tsd-type-declaration">
@@ -2481,12 +2481,12 @@ img {
 				<div class="tsd-signature tsd-kind-icon">error<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> | </span><span class="tsd-signature-type">null</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/csv-export.interfaces.d.ts:67</li>
+						<li>Defined in src/grid/types/csv-export.interfaces.d.ts:91</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Last error message, or null if no error occurred.</p>
+						<p>Contains the latest export error message, or null when the last operation did not fail.</p>
 					</div>
 				</div>
 			</section>
@@ -2496,12 +2496,12 @@ img {
 				<div class="tsd-signature tsd-kind-icon">is<wbr>Exporting<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/csv-export.interfaces.d.ts:65</li>
+						<li>Defined in src/grid/types/csv-export.interfaces.d.ts:85</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>True while the export operation is active.</p>
+						<p>Indicates whether a CSV export operation is currently active.</p>
 					</div>
 				</div>
 			</section>
@@ -2511,12 +2511,12 @@ img {
 				<div class="tsd-signature tsd-kind-icon">progress<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span></div>
 				<aside class="tsd-sources">
 					<ul>
-						<li>Defined in src/grid/types/csv-export.interfaces.d.ts:63</li>
+						<li>Defined in src/grid/types/csv-export.interfaces.d.ts:79</li>
 					</ul>
 				</aside>
 				<div class="tsd-comment tsd-typography">
 					<div class="lead">
-						<p>Progress as a percentage from 0 to 100.</p>
+						<p>Reports the export progress as a percentage from 0 through 100.</p>
 					</div>
 				</div>
 			</section>
